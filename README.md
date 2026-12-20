@@ -1,6 +1,4 @@
 # <img src="VerifAI-Logo-128.png" alt="VerifAI]" width="90">  ⚡ testguru-picorv32 (2.0+ GHz)
-# <img src="PicoRV32-Testguru.png" alt="VerifAI] width=200"> 
-
 
 #### A heavily optimized, high-frequency fork of Claire Wolf's famous [picorv32](https://github.com/YosysHQ/picorv32) RISC-V core, achieving **2.0+ GHz $F_{max}$**.
 
@@ -15,6 +13,9 @@
 Go from Spec to RTL, Spec-to-UVM test plans, testbench generation, run simulations autonomously, root-cause debugging, close coverage, run physical design and execute entire chip design workflows autonomously.
 
 Connect with us: https://www.verifai.ai email: hello@verifai.ai
+
+<img src="PicoRV32-Testguru.png" alt="VerifAI] width="200"> 
+
 
 # TestGuru Achieved 2.0 GHz (500 ps Clock Period) on picorv32:
 
