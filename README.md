@@ -19,7 +19,7 @@ Connect with us: https://www.verifai.ai email: hello@verifai.ai
 # TestGuru Achieved 2.0 GHz (500 ps Clock Period) on picorv32:
 # 
 <p align="center">
-    <img src="PicoRV32-Testguru.png" alt="VerifAI" width="300"> 
+    <img src="PicoRV32-Testguru.png" alt="VerifAI" width="200"> 
   </p>
 
 
