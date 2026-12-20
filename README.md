@@ -118,8 +118,31 @@ A clean pre-packaged deliverable bundle containing the signoff physical database
 * **`README.md`**: Manifest and verification steps.
 
 ---
+The `verification_coverage_suite` directory is a comprehensive functional and code coverage verification environment designed to drive, measure, and analyze coverage 
+on the PicoRV32 RISC-V processor core across various architectural parameter configurations.
 
-## 3. `scripts/asap7_2ghz/` (Standalone Flow & Analysis Scripts)
+---
+
+## 3. `verification_coverage_suite` (Coverage closure regressions)
+
+```
+verification_coverage_suite/
+├── coverage_wrapper.cpp         # C++ Verilator testbench wrapper/driver
+├── run_coverage.sh              # Top-level automation script for building, running, and reporting
+├── README.md                    # Quickstart guide and overview
+├── hex_tests/                   # Firmware hex binaries (82 tests)
+├── directed_sv/                 # Directed SystemVerilog / Verilog testbenches (119 tests)
+└── reports/                     # Generated coverage databases, rankings, and annotated source
+    ├── merged_coverage.dat      # Aggregated binary coverage database
+    ├── coverage.info            # LCOV/info coverage format
+    ├── coverage_rank.txt        # Test ranking by marginal coverage contribution
+    ├── coverage_summary.txt     # Functional area breakdown and summary
+    └── annotated/
+        └── picorv32.v           # Line-by-line hit-annotated Verilog source
+```
+
+
+## 4. `scripts/asap7_2ghz/` (Standalone Flow & Analysis Scripts)
 Modular scripts for each stage of the 2 GHz flow:
 * **`synth.ys`**: Yosys synthesis script using Kogge-Stone fast adders and SLVT library mapping.
 * **`pnr_2ghz.tcl`**: OpenROAD script (placement, CTS with useful skew, hold buffering, detailed routing, and RCX).
@@ -132,7 +155,7 @@ Modular scripts for each stage of the 2 GHz flow:
 
 ---
 
-## 4. Formal Reachability & Coverage (`scripts/sby_cover/`)
+## 5. Formal Reachability & Coverage (`scripts/sby_cover/`)
 
 The `scripts/sby_cover/` directory contains a formal verification suite built on **SymbiYosys (Sby)** and SMT solving (Yices / smtbmc). It targets reachability and corner-case coverage closure for internal branches, multiplexer expressions, and state-machine transitions in `picorv32.v` that are difficult or impractical to trigger via dynamic Verilator/Icarus simulation alone.
 
