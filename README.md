@@ -1,9 +1,8 @@
 # ⚡ testguru-picorv32 (2.0+ GHz)
-[TestGuru](https://testguru.ai) is a tireless hardware coding agent from [VerifAI Inc](https://www.verifai.ai) that works autonomously or with humans to solve complex problems in ChipDesign and Verification.
+# [TestGuru](https://testguru.ai) is a tireless hardware coding agent from [VerifAI Inc](https://www.verifai.ai) that works autonomously or with humans to solve complex problems in ChipDesign and Verification.
 Go from Spec to RTL, write UVM tests, run simulations, run physical design and execute entire chip design workflows autonomously.
 Connect with us: https://www.verifai.ai email: hello@verifai.ai
 
-# testguru-picorv32
 # Achieving 2.0 GHz (500 ps Clock Period) on PicoRV32: 
 
 TestGuru closed timing on the 32-bit RISC-V core (**PicoRV32**) at **2.00 GHz** (**500.00 ps** clock period, with **100 ps** I/O budget) in the **ASAP7 7.5T (7nm predictive)** technology.
