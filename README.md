@@ -1,5 +1,5 @@
 # ⚡ testguru-picorv32 (2.0+ GHz)
-TestGuru is a tireless hardware coding agent that works autonomously or with humans to solve complex problems in ChipDesign and Verification.
+[TestGuru[(https://testguru.ai) is a tireless hardware coding agent from [VerifAI Inc](https://www.verifai.ai) that works autonomously or with humans to solve complex problems in ChipDesign and Verification.
 
 Go from Spec to RTL, write UVM tests, run simulations, run physical design and execute entire chip design workflows autonomously.
 https://www.verifai.ai email: hello@verifai.ai
