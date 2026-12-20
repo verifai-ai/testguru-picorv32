@@ -1,5 +1,13 @@
 # ⚡ testguru-picorv32 (2.0+ GHz)
 #### A heavily optimized, high-frequency fork of Claire Wolf's famous [picorv32](https://github.com/YosysHQ/picorv32) RISC-V core, achieving **2.0+ GHz $F_{max}$**.
+### ⚡ testguru-picorv32 (2.0+ GHz)
+
+[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
+[![Toolchain: OpenROAD](https://img.shields.io/badge/Flow-OpenROAD-orange.svg)](https://theopenroadproject.org/)
+[![Synthesis: Yosys](https://img.shields.io/badge/Synthesis-Yosys-red.svg)](https://yosyshq.net/yosys/)
+[![Sim: Verilator](https://img.shields.io/badge/Simulation-Verilator-green.svg)](https://www.veripool.org/verilator/)
+[![Target: 2.0GHz](https://img.shields.io/badge/Timing-Fmax%20%3E%202.0GHz-brightgreen.svg)]()
+
 
 [TestGuru](https://testguru.ai) is a tireless hardware coding agent from [VerifAI Inc](https://www.verifai.ai) that works autonomously and with humans to solve complex problems in ChipDesign and Verification.
 
@@ -16,16 +24,6 @@ TestGuru closed timing on the 32-bit RISC-V core (**Picorv32**) at **2.00 GHz** 
 * **Physical Implementation:** **10,554** instances, **1,440 µm²** standard-cell area (**47%** core utilization), **0 DRC violations**, **0 antenna violations**, **0 electrical DRV violations**
 * **Formal Verification:** **100% equivalence match** (1,616/1,616 `$equiv` cells proven in Yosys) between pre-PnR and post-routed netlists; **100% byte-for-byte gate-level simulation match**.
 
-
-### ⚡ testguru-picorv32 (2.0+ GHz)
-
-[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
-[![Toolchain: OpenROAD](https://img.shields.io/badge/Flow-OpenROAD-orange.svg)](https://theopenroadproject.org/)
-[![Synthesis: Yosys](https://img.shields.io/badge/Synthesis-Yosys-red.svg)](https://yosyshq.net/yosys/)
-[![Sim: Verilator](https://img.shields.io/badge/Simulation-Verilator-green.svg)](https://www.veripool.org/verilator/)
-[![Target: 2.0GHz](https://img.shields.io/badge/Timing-Fmax%20%3E%202.0GHz-brightgreen.svg)]()
-
-A heavily optimized, high-frequency fork of Claire Wolf's famous [PicoRV32](https://github.com/YosysHQ/picorv32) RISC-V core, achieving **2.0+ GHz $F_{max}$**.
 
 # PicoRV32 @ 2.0 GHz (500 ps) — TestGuru Project Structure
 
