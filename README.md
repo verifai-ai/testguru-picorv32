@@ -2,7 +2,6 @@
 #### A heavily optimized, high-frequency fork of Claire Wolf's famous [picorv32](https://github.com/YosysHQ/picorv32) RISC-V core, achieving **2.0+ GHz $F_{max}$**.
 ### ⚡ testguru-picorv32 (2.0+ GHz)
 
-[![TestGuru:](https://img.shields.io/badge/License-ISC-blue.svg)](https://testguru,.ai)
 [![Toolchain: OpenROAD](https://img.shields.io/badge/Flow-OpenROAD-orange.svg)](https://theopenroadproject.org/)
 [![Synthesis: Yosys](https://img.shields.io/badge/Synthesis-Yosys-red.svg)](https://yosyshq.net/yosys/)
 [![Sim: Verilator](https://img.shields.io/badge/Simulation-Verilator-green.svg)](https://www.veripool.org/verilator/)
