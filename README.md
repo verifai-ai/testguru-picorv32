@@ -31,7 +31,7 @@ TestGuru closed timing on the 32-bit RISC-V core (**Picorv32**) at **2.00 GHz** 
 * **Formal Verification:** **100% equivalence match** (1,616/1,616 `$equiv` cells proven in Yosys) between pre-PnR and post-routed netlists; **100% byte-for-byte gate-level simulation match**.
 
 
-# PicoRV32 @ 2.0 GHz (500 ps) — TestGuru Project Structure
+# picorv32 @ 2.0 GHz (500 ps) — TestGuru Project Structure
 
 This document summarizes the directories created in this repository to package, reproduce, and publish the **PicoRV32 @ 2.0 GHz (500 ps clock period)** implementation using the ASAP7 7.5T predictive PDK (OpenROAD + Yosys flow).
 
