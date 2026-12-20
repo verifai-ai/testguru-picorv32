@@ -63,7 +63,7 @@ on the PicoRV32 RISC-V processor core across various architectural parameter con
 
 ---
 
-## 3. `verification_coverage_suite` (Coverage closure regressions)
+## 3. `verification_coverage_suite/` (Coverage closure regressions)
 
 ```
 verification_coverage_suite/
