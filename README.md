@@ -14,13 +14,14 @@ Go from Spec to RTL, Spec-to-UVM test plans, testbench generation, run simulatio
 
 Connect with us: https://www.verifai.ai email: hello@verifai.ai
 
+
+
+# TestGuru Achieved 2.0 GHz (500 ps Clock Period) on picorv32:
 # 
 <p align="center">
     <img src="PicoRV32-Testguru.png" alt="VerifAI" width="300"> 
   </p>
 
-
-# TestGuru Achieved 2.0 GHz (500 ps Clock Period) on picorv32:
 
 TestGuru closed timing on the 32-bit RISC-V core (**Picorv32**) at **2.00 GHz** (**500.00 ps** clock period, with **100 ps** I/O budget) in the **ASAP7 7.5T (7nm predictive)** technology.
 
