@@ -194,8 +194,9 @@ export KOGGE_STONE=<path>oss-cad-suite/share/yosys/choices/kogge-stone.v
 
 ---
 
-
 # How TestGuru achieved 2.0+Ghz on PicoRV32
+
+----
 
 Achieving a 500 ps target cycle in a multicycle RISC-V CPU requires tackling the long arithmetic/branch evaluate paths (ALU carry chains, register operand forwarding, and comparator trees) while maintaining strict hold integrity and low clock skew. TestGuru achieved this through four coupled physical and synthesis techniques:
 
