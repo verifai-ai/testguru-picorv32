@@ -145,11 +145,11 @@ sby -f -j 4 cover.sby
 Successful runs generate witness traces (`trace*.vcd`, `trace*.yw`, and Verilog testbenches `trace*_tb.v`) under `cover_<task>/engine_0/` proving reachability of every designated cover point.
 
 --- 
-## 6 Prerequisites & Required Dependencies
+## 6. Prerequisites & Required Dependencies
 
 To reproduce synthesis, place-and-route (PnR), signoff static timing analysis (STA), equivalence checking, and verification/simulation of the PicoRV32 2.0 GHz implementation, the following tools and libraries are required:
 
-### 1. ASIC Implementation & Physical Design
+### 6.1. ASIC Implementation & Physical Design
 * **OpenROAD** (v2.0+):
   * Required for floorplanning, placement, clock tree synthesis (CTS with useful skew), detailed routing, parasitic extraction (OpenRCX), and signoff STA.
   * Executable: `openroad` (e.g. `/home/sandeep/src/install/OpenROAD/bin/openroad`).
@@ -158,7 +158,7 @@ To reproduce synthesis, place-and-route (PnR), signoff static timing analysis (S
   * Architecture mapping files: Kogge-Stone fast adder module (`kogge-stone.v` from `yosys/choices/`).
   * Executable: `yosys` (e.g. `/home/sandeep/src/oss-cad-suite/bin/yosys`).
 
-### 2. PDK & Standard Cell Libraries
+### 6.2. PDK & Standard Cell Libraries
 * **ASAP7 7.5T Predictive PDK** (v1.x / OpenROAD ASAP7 PDK bundle):
   * Standard cell technology: 7nm FinFET Predictive Model, 7.5-track library.
   * Technology files: Technology LEF (`asap7_tech_1x.lef` or `asap7_tech_4x.lef`), cell LEF (`asap7sc7p5t_27_SL_1x.lef`, `asap7sc7p5t_27_L_1x.lef`, `asap7sc7p5t_27_R_1x.lef`).
@@ -166,7 +166,7 @@ To reproduce synthesis, place-and-route (PnR), signoff static timing analysis (S
   * RC extraction rules: OpenRCX extraction models for ASAP7 routing layers.
   * Default path: `ASAP7_PDK` or local unpacked bundle (`asap7_2ghz/lib/`, `asap7_2ghz_corners/lib/`).
 
-### 3. Simulation & Functional Verification
+### 6.3. Simulation & Functional Verification
 * **Verilator** (v4.x / v5.x):
   * Required for cycle-accurate C++ co-simulation, multi-configuration regression testing, and code/functional coverage collection (`--coverage`).
   * Executables: `verilator`, `verilator_coverage`.
@@ -174,7 +174,7 @@ To reproduce synthesis, place-and-route (PnR), signoff static timing analysis (S
   * Required for RTL behavioral simulation, directed testbench verification, and VCD waveform generation.
   * Executables: `iverilog`, `vvp`.
 
-### 4. Compilers & Toolchains
+### 6.4. Compilers & Toolchains
 * **RISC-V GCC Toolchain (`riscv32-unknown-elf-*` or `riscv64-unknown-elf-*`)**:
   * Required for compiling directed assembly test programs (`.S`) and C firmware into test `.hex` image files (`rv32i` / `rv32imc` target).
 * **C++ Compiler (`g++` / `clang++`)**:
