@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-18T23:47:38" hostname="instance-20250820-061301" package="cover" id="0" name="nopcpi" tests="61" errors="0" failures="22" time="7" skipped="23">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="FAIL"/>
+</properties>
+<testcase classname="nopcpi" name="build execution" time="0">
+<failure type="FAIL" message="Task returned status FAIL." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2163.3-2163.102" time="0" type="COVER" location="picorv32_fv.v:2163.3-2163.102" id="L1020_slli_bit12_set">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2163.3-2163.102 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2164.3-2164.101" time="0" type="COVER" location="picorv32_fv.v:2164.3-2164.101" id="L1028_lwsp_rd_b2">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2164.3-2164.101 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2165.3-2165.102" time="0" type="COVER" location="picorv32_fv.v:2165.3-2165.102" id="L1028_lwsp_rd_b4">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2165.3-2165.102 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2168.3-2168.126" time="0" type="COVER" location="picorv32_fv.v:2168.3-2168.126" id="L1112_rdtime" tracefile="engine_0/trace1.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2169.3-2169.147" time="0" type="COVER" location="picorv32_fv.v:2169.3-2169.147" id="L1114_rdtimeh" tracefile="engine_0/trace2.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2172.3-2172.87" time="0" type="COVER" location="picorv32_fv.v:2172.3-2172.87" id="L1384_dualport_rs1_x0">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2172.3-2172.87 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2173.3-2173.136" time="0" type="COVER" location="picorv32_fv.v:2173.3-2173.136" id="L1393_singleport_rs_x0" tracefile="engine_0/trace0.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2176.3-2176.142" time="0" type="COVER" location="picorv32_fv.v:2176.3-2176.142" id="L1578_irqstate0_noq" tracefile="engine_0/trace6.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2177.3-2177.142" time="0" type="COVER" location="picorv32_fv.v:2177.3-2177.142" id="L1578_irqstate1_noq" tracefile="engine_0/trace7.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2178.3-2178.176" time="0" type="COVER" location="picorv32_fv.v:2178.3-2178.176" id="L1584_waitirq_compressed">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2178.3-2178.176 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2187.3-2187.121" time="0" type="COVER" location="picorv32_fv.v:2187.3-2187.121" id="L1637_unsupported_noill">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2187.3-2187.121 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2182.3-2182.113" time="0" type="COVER" location="picorv32_fv.v:2182.3-2182.113" id="L1640_ebreak_irq_active" tracefile="engine_0/trace12.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2183.3-2183.98" time="0" type="COVER" location="picorv32_fv.v:2183.3-2183.98" id="L1640_ebreak_irq_masked" tracefile="engine_0/trace3.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2181.3-2181.113" time="0" type="COVER" location="picorv32_fv.v:2181.3-2181.113" id="L1640_ebreak_irq_taken" tracefile="engine_0/trace8.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2184.3-2184.74" time="0" type="COVER" location="picorv32_fv.v:2184.3-2184.74" id="L1640_ebreak_trap_noirq">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2184.3-2184.74 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2186.3-2186.132" time="0" type="COVER" location="picorv32_fv.v:2186.3-2186.132" id="L1651_ebreak_nopcpi_act" tracefile="engine_0/trace11.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2185.3-2185.158" time="0" type="COVER" location="picorv32_fv.v:2185.3-2185.158" id="L1651_ebreak_nopcpi_irq" tracefile="engine_0/trace8.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2190.3-2190.125" time="0" type="COVER" location="picorv32_fv.v:2190.3-2190.125" id="L1705_retirq_nomisalign">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2190.3-2190.125 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2193.3-2193.57" time="0" type="COVER" location="picorv32_fv.v:2193.3-2193.57" id="L1778_alu_wait_2">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2193.3-2193.57 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2194.3-2194.109" time="0" type="COVER" location="picorv32_fv.v:2194.3-2194.109" id="L1778_cmp_only_wait">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2194.3-2194.109 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2195.3-2195.114" time="0" type="COVER" location="picorv32_fv.v:2195.3-2195.114" id="L1827_plain_exec" tracefile="engine_0/trace5.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2199.3-2199.75" time="0" type="COVER" location="picorv32_fv.v:2199.3-2199.75" id="L1957_misal_data_active" tracefile="engine_0/trace14.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2198.3-2198.103" time="0" type="COVER" location="picorv32_fv.v:2198.3-2198.103" id="L1957_misal_data_irq" tracefile="engine_0/trace10.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2203.3-2203.106" time="0" type="COVER" location="picorv32_fv.v:2203.3-2203.106" id="L1970_misal_insn_trap" tracefile="engine_0/trace4.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2201.3-2201.75" time="0" type="COVER" location="picorv32_fv.v:2201.3-2201.75" id="L1972_misal_insn_active" tracefile="engine_0/trace13.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2200.3-2200.103" time="0" type="COVER" location="picorv32_fv.v:2200.3-2200.103" id="L1972_misal_insn_irq" tracefile="engine_0/trace9.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2202.3-2202.87" time="0" type="COVER" location="picorv32_fv.v:2202.3-2202.87" id="L1972_misal_insn_masked" tracefile="engine_0/trace4.vcd">
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2206.3-2206.112" time="0" type="COVER" location="picorv32_fv.v:2206.3-2206.112" id="L1998_nomisalign_rvc">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2206.3-2206.112 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2152.3-2152.99" time="0" type="COVER" location="picorv32_fv.v:2152.3-2152.99" id="L412_prefetched_and_2nd">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2152.3-2152.99 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2154.3-2154.97" time="0" type="COVER" location="picorv32_fv.v:2154.3-2154.97" id="L412_prefetched_no_rvc">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2154.3-2154.97 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2151.3-2151.136" time="0" type="COVER" location="picorv32_fv.v:2151.3-2151.136" id="L412_secondword_no_req">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2151.3-2151.136 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2153.3-2153.80" time="0" type="COVER" location="picorv32_fv.v:2153.3-2153.80" id="L412_state1_and_2nd">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2153.3-2153.80 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2157.3-2157.101" time="0" type="COVER" location="picorv32_fv.v:2157.3-2157.101" id="L938_addi4spn_imm_b3">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2157.3-2157.101 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2158.3-2158.101" time="0" type="COVER" location="picorv32_fv.v:2158.3-2158.101" id="L938_addi4spn_imm_b4">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2158.3-2158.101 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2159.3-2159.102" time="0" type="COVER" location="picorv32_fv.v:2159.3-2159.102" id="L938_addi4spn_imm_b5">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2159.3-2159.102 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2161.3-2161.101" time="0" type="COVER" location="picorv32_fv.v:2161.3-2161.101" id="L971_lui_imm_b4">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2161.3-2161.101 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2160.3-2160.121" time="0" type="COVER" location="picorv32_fv.v:2160.3-2160.121" id="L971_lui_reserved_zero">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2160.3-2160.121 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property COVER in cov_top/cpu at picorv32_fv.v:2162.3-2162.115" time="0" type="COVER" location="picorv32_fv.v:2162.3-2162.115" id="L984_srli_bit12_set">
+<failure type="COVER" message="Property COVER in cov_top/cpu at picorv32_fv.v:2162.3-2162.115 failed." />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2229.5-2229.28" time="0" type="ASSERT" location="picorv32_fv.v:2229.5-2229.28" id="_witness_.check_assert_picorv32_fv_v_2229_915">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2241.4-2241.15" time="0" type="ASSERT" location="picorv32_fv.v:2241.4-2241.15" id="_witness_.check_assert_picorv32_fv_v_2241_925">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2259.4-2259.21" time="0" type="ASSERT" location="picorv32_fv.v:2259.4-2259.21" id="_witness_.check_assert_picorv32_fv_v_2259_927">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2260.4-2260.40" time="0" type="ASSERT" location="picorv32_fv.v:2260.4-2260.40" id="_witness_.check_assert_picorv32_fv_v_2260_928">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2261.4-2261.26" time="0" type="ASSERT" location="picorv32_fv.v:2261.4-2261.26" id="_witness_.check_assert_picorv32_fv_v_2261_930">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2264.4-2264.21" time="0" type="ASSERT" location="picorv32_fv.v:2264.4-2264.21" id="_witness_.check_assert_picorv32_fv_v_2264_932">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2265.4-2265.40" time="0" type="ASSERT" location="picorv32_fv.v:2265.4-2265.40" id="_witness_.check_assert_picorv32_fv_v_2265_933">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2266.4-2266.42" time="0" type="ASSERT" location="picorv32_fv.v:2266.4-2266.42" id="_witness_.check_assert_picorv32_fv_v_2266_935">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2267.4-2267.42" time="0" type="ASSERT" location="picorv32_fv.v:2267.4-2267.42" id="_witness_.check_assert_picorv32_fv_v_2267_937">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:2270.4-2270.35" time="0" type="ASSERT" location="picorv32_fv.v:2270.4-2270.35" id="_witness_.check_assert_picorv32_fv_v_2270_940">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:581.5-581.26" time="0" type="ASSERT" location="picorv32_fv.v:581.5-581.26" id="_witness_.check_assert_picorv32_fv_v_581_124">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:584.5-584.26" time="0" type="ASSERT" location="picorv32_fv.v:584.5-584.26" id="_witness_.check_assert_picorv32_fv_v_584_127">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:587.5-587.46" time="0" type="ASSERT" location="picorv32_fv.v:587.5-587.46" id="_witness_.check_assert_picorv32_fv_v_587_129">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:590.5-590.63" time="0" type="ASSERT" location="picorv32_fv.v:590.5-590.63" id="_witness_.check_assert_picorv32_fv_v_590_133">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:593.5-593.41" time="0" type="ASSERT" location="picorv32_fv.v:593.5-593.41" id="_witness_.check_assert_picorv32_fv_v_593_140">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:628.6-628.28" time="0" type="ASSERT" location="picorv32_fv.v:628.6-628.28" id="_witness_.check_assert_picorv32_fv_v_628_154">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:629.6-629.61" time="0" type="ASSERT" location="picorv32_fv.v:629.6-629.61" id="_witness_.check_assert_picorv32_fv_v_629_156">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:630.6-630.59" time="0" type="ASSERT" location="picorv32_fv.v:630.6-630.59" id="_witness_.check_assert_picorv32_fv_v_630_159">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:631.6-631.60" time="0" type="ASSERT" location="picorv32_fv.v:631.6-631.60" id="_witness_.check_assert_picorv32_fv_v_631_162">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:654.6-654.28" time="0" type="ASSERT" location="picorv32_fv.v:654.6-654.28" id="_witness_.check_assert_picorv32_fv_v_654_174">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:655.6-655.26" time="0" type="ASSERT" location="picorv32_fv.v:655.6-655.26" id="_witness_.check_assert_picorv32_fv_v_655_176">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:662.6-662.28" time="0" type="ASSERT" location="picorv32_fv.v:662.6-662.28" id="_witness_.check_assert_picorv32_fv_v_662_177">
+<skipped />
+</testcase>
+<testcase classname="nopcpi" name="Property ASSERT in cov_top/cpu at picorv32_fv.v:663.6-663.29" time="0" type="ASSERT" location="picorv32_fv.v:663.6-663.29" id="_witness_.check_assert_picorv32_fv_v_663_179">
+<skipped />
+</testcase>
+<system-out>SBY 23:47:33 [cover_full] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_full'.
+SBY 23:47:33 [cover_nodual] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nodual'.
+SBY 23:47:33 [cover_norvc] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_norvc'.
+SBY 23:47:33 [cover_nopcpi] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nopcpi'.
+SBY 23:47:33 [cover_nopcpi] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nopcpi/src/picorv32_fv.v'.
+SBY 23:47:33 [cover_nopcpi] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nopcpi/src/cov_top.v'.
+SBY 23:47:33 [cover_nopcpi] engine_0: smtbmc yices
+SBY 23:47:33 [cover_nopcpi] base: starting process &quot;cd cover_nopcpi/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 23:47:33 [cover_nopcpi] base: Warning: Latch inferred for signal `$paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32.\ok' from process `$paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32.$proc$picorv32_fv.v:2225$913': $auto$proc_dlatch.cc:559:proc_dlatch$3759
+SBY 23:47:33 [cover_nopcpi] base: finished (returncode=0)
+SBY 23:47:34 [cover_nopcpi] prep: starting process &quot;cd cover_nopcpi/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 23:47:34 [cover_nopcpi] prep: finished (returncode=0)
+SBY 23:47:34 [cover_nopcpi] smt2: starting process &quot;cd cover_nopcpi/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 23:47:34 [cover_nopcpi] smt2: finished (returncode=0)
+SBY 23:47:34 [cover_nopcpi] engine_0: starting process &quot;cd cover_nopcpi; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Solver: yices
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1393_singleport_rs_x0
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 6 at cov_top.cpu: L1640_ebreak_irq_masked
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1970_misal_insn_trap
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1972_misal_insn_masked
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1827_plain_exec
+SBY 23:47:34 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 9 at cov_top.cpu: L1578_irqstate0_noq
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 10 at cov_top.cpu: L1578_irqstate1_noq
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 10 at cov_top.cpu: L1640_ebreak_irq_taken
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 10 at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace8.smtc
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Reached cover statement in step 11 at cov_top.cpu: L1972_misal_insn_irq
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace9.vcd
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace9.smtc
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Reached cover statement in step 12 at cov_top.cpu: L1957_misal_data_irq
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace10.vcd
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+SBY 23:47:35 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 13..
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 14..
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Reached cover statement in step 14 at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 14..
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Reached cover statement in step 14 at cov_top.cpu: L1640_ebreak_irq_active
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace12.smtc
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 14..
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 15..
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Reached cover statement in step 15 at cov_top.cpu: L1972_misal_insn_active
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace13.vcd
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace13.smtc
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 15..
+SBY 23:47:36 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 16..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Reached cover statement in step 16 at cov_top.cpu: L1957_misal_data_active
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace14.vcd
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace14.smtc
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 16..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 17..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 18..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 19..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 20..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 21..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 22..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 23..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 24..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 25..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 26..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 27..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 28..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 29..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 30..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 31..
+SBY 23:47:37 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 32..
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 33..
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 34..
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 35..
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 36..
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 37..
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 38..
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 39..
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1020_slli_bit12_set
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b2
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b4
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1384_dualport_rs1_x0
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1637_unsupported_noill
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1705_retirq_nomisalign
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L1998_nomisalign_rvc
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b3
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b4
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b5
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L971_lui_imm_b4
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L971_lui_reserved_zero
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:03  Unreached cover statement at cov_top.cpu: L984_srli_bit12_set
+SBY 23:47:38 [cover_nopcpi] engine_0: ##   0:00:04  Status: failed
+SBY 23:47:38 [cover_nopcpi] engine_0: finished (returncode=1)
+SBY 23:47:38 [cover_nopcpi] engine_0: Status returned by engine: FAIL
+SBY 23:47:38 [cover_nopcpi] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY 23:47:38 [cover_nopcpi] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:07 (7)
+SBY 23:47:38 [cover_nopcpi] summary: engine_0 (smtbmc yices) returned FAIL
+SBY 23:47:38 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace0.vcd
+SBY 23:47:38 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136 step 2
+SBY 23:47:38 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace1.vcd
+SBY 23:47:38 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY 23:47:38 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace10.vcd
+SBY 23:47:38 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1957_misal_data_irq at picorv32_fv.v:2198.3-2198.103 step 12
+SBY 23:47:38 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace11.vcd
+SBY 23:47:38 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1651_ebreak_nopcpi_act at picorv32_fv.v:2186.3-2186.132 step 14
+SBY 23:47:38 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace12.vcd
+SBY 23:47:38 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1640_ebreak_irq_active at picorv32_fv.v:2182.3-2182.113 step 14
+SBY 23:47:38 [cover_nopcpi] summary: and 10 further traces
+SBY 23:47:38 [cover_nopcpi] summary: unreached cover statements:
+SBY 23:47:38 [cover_nopcpi] summary:   cov_top.cpu.L1020_slli_bit12_set at picorv32_fv.v:2163.3-2163.102
+SBY 23:47:38 [cover_nopcpi] summary:   cov_top.cpu.L1028_lwsp_rd_b2 at picorv32_fv.v:2164.3-2164.101
+SBY 23:47:38 [cover_nopcpi] summary:   cov_top.cpu.L1028_lwsp_rd_b4 at picorv32_fv.v:2165.3-2165.102
+SBY 23:47:38 [cover_nopcpi] summary:   cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87
+SBY 23:47:38 [cover_nopcpi] summary:   cov_top.cpu.L1584_waitirq_compressed at picorv32_fv.v:2178.3-2178.176
+SBY 23:47:38 [cover_nopcpi] summary:   and 16 further properties
+SBY 23:47:38 [cover_nopcpi] summary: see cover_nopcpi/FAIL for a complete summary
+SBY 23:47:38 [cover_nopcpi] DONE (FAIL, rc=2)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

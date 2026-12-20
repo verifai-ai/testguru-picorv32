@@ -1,0 +1,115 @@
+// Comprehensive IRQ Coverage Test - Raw Hex Format
+// Tests all IRQ logic paths to improve coverage
+
+// Test 1: Clear interrupt mask (enable all IRQs)
+66401073  // csrw maskirq, x0 (0x664 = maskirq)
+
+// Test 2: Set timer to trigger interrupt  
+00100093  // addi x1, x0, 1
+c0109073  // csrw timer, x1 (0xc01 = timer)
+
+// Test 3: Read timer back
+c0102173  // csrr x2, timer
+
+// Test 4: Set specific mask pattern
+01010113  // addi x2, x0, 16  
+66411073  // csrw maskirq, x2
+
+// Test 5: Read maskirq
+66402273  // csrr x4, maskirq
+
+// Test 6: Test latched IRQ register  
+01000293  // addi x5, x0, 16
+66529073  // csrw 0x665, x5  (latched)
+
+// Test 7: Read latched IRQ
+66502373  // csrr x6, 0x665
+
+// Test 8: Clear all masks
+66401073  // csrw maskirq, x0
+
+// Test 9: Set timer to small value
+00200093  // addi x1, x0, 2
+c0109073  // csrw timer, x1
+
+// Test 10: Waitirq instruction (custom)
+66600073  // waitirq (custom instruction 0x666)
+
+// Test 11: Set timer to zero (disable)
+c0101073  // csrw timer, x0
+
+// Test 12: Test getq/setq (IRQ queue operations)
+// getq q0, x7
+02000333  // getq q0, x7 (custom picorv32 instruction)
+
+// setq q0, x8  
+02040333  // setq q0, x8 (custom instruction)
+
+// Test 13: Test retirq
+// retirq x9
+66800073  // retirq (return from IRQ)
+
+// Test 14: Mask all interrupts
+fff00413  // addi x8, x0, -1
+66441073  // csrw maskirq, x8
+
+// Test 15: Read maskirq to verify
+66402473  // csrr x8, maskirq
+
+// Test 16: Set different mask patterns
+55500493  // addi x9, x0, 0x555
+66449073  // csrw maskirq, x9
+
+// Test 17: Alternate mask pattern
+2aa00513  // addi x10, x0, 0x2aa  
+66451073  // csrw maskirq, x10
+
+// Test 18: Clear mask
+66401073  // csrw maskirq, x0
+
+// Test 19: Set timer to large value
+06400593  // addi x11, x0, 100
+c0159073  // csrw timer, x11
+
+// Test 20: Wait a bit (NOP loop)
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+
+// Test 21: Read timer after countdown
+c0102173  // csrr x2, timer
+
+// Test 22: Disable timer
+c0101073  // csrw timer, x0
+
+// Test 23: Test IRQ priority by setting multiple latched bits
+0ff00613  // addi x12, x0, 0xff
+66561073  // csrw 0x665, x12  (latched)
+
+// Test 24: Read it back
+66502673  // csrr x12, 0x665
+
+// Test 25: Clear latched
+66501073  // csrw 0x665, x0
+
+// Test 26: Verify cleared
+66502673  // csrr x12, 0x665
+
+// Test 27: Set single bit latched  
+00800693  // addi x13, x0, 8
+66569073  // csrw 0x665, x13
+
+// Test 28: Mask that bit
+00800713  // addi x14, x0, 8  
+66471073  // csrw maskirq, x14
+
+// Test 29: Clear mask
+66401073  // csrw maskirq, x0
+
+// Test 30: Clear latched
+66501073  // csrw 0x665, x0
+
+// Final: ebreak to signal done
+00100073  // ebreak

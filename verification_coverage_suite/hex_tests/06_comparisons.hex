@@ -1,0 +1,53 @@
+// Test 6: Comparison and Set Instructions
+// Tests: SLT, SLTU, SLTI, SLTIU
+// Target coverage: Comparison logic, signed/unsigned operations
+
+// Positive values
+00500093  // addi x1, x0, 5       # x1 = 5
+00a00113  // addi x2, x0, 10      # x2 = 10
+
+// Negative values
+ffb00193  // addi x3, x0, -5      # x3 = -5 (0xfffffffb)
+ff600213  // addi x4, x0, -10     # x4 = -10 (0xfffffff6)
+
+// SLT - signed comparison
+00212293  // slt  x5, x2, x2      # x5 = (10 < 10) = 0
+0020a313  // slt  x6, x1, x2      # x6 = (5 < 10) = 1
+00112393  // slt  x7, x2, x1      # x7 = (10 < 5) = 0
+0041a413  // slt  x8, x3, x4      # x8 = (-5 < -10) = 0
+00322493  // slt  x9, x4, x3      # x9 = (-10 < -5) = 1
+0010a513  // slt  x10, x1, x1     # x10 = (5 < 5) = 0
+
+// Signed vs unsigned interpretation
+0041a5b3  // slt  x11, x3, x4     # x11 = (-5 < -10 signed) = 0
+0011a633  // slt  x12, x3, x1     # x12 = (-5 < 5 signed) = 1
+
+// SLTU - unsigned comparison
+00213693  // sltu x13, x2, x2     # x13 = (10 < 10) = 0
+0020b713  // sltu x14, x1, x2     # x14 = (5 < 10) = 1
+00113793  // sltu x15, x2, x1     # x15 = (10 < 5) = 0
+0041b813  // sltu x16, x3, x4     # x16 = (0xfb < 0xf6 unsigned) = 0
+00323893  // sltu x17, x4, x3     # x17 = (0xf6 < 0xfb unsigned) = 1
+
+// Mixed signed/unsigned
+0011b913  // sltu x18, x3, x1     # x18 = (0xfffffffb < 5 unsigned) = 0
+0030b993  // sltu x19, x1, x3     # x19 = (5 < 0xfffffffb unsigned) = 1
+
+// SLTI - signed immediate comparison
+00a0aa13  // slti x20, x1, 10     # x20 = (5 < 10) = 1
+00412a93  // slti x21, x2, 4      # x21 = (10 < 4) = 0
+ffb0ab13  // slti x22, x1, -5     # x22 = (5 < -5) = 0
+0050ab93  // slti x23, x1, 5      # x23 = (5 < 5) = 0
+
+// SLTIU - unsigned immediate comparison
+00a0bc13  // sltiu x24, x1, 10    # x24 = (5 < 10) = 1
+00413c93  // sltiu x25, x2, 4     # x25 = (10 < 4) = 0
+ffb0bd13  // sltiu x26, x1, -5    # x26 = (5 < 0xfffffffb unsigned) = 1
+0050bd93  // sltiu x27, x1, 5     # x27 = (5 < 5) = 0
+
+// Edge case: compare with zero
+0000ae13  // slti x28, x1, 0      # x28 = (5 < 0) = 0
+00022e93  // slti x29, x4, 0      # x29 = (-10 < 0) = 1
+
+// Success
+00100073  // ebreak

@@ -1,0 +1,46 @@
+// Test 16: CSR Access and Memory Ordering (FENCE, FENCE.I)
+// Additional system instructions
+
+// Read performance counters (CSRs)
+c00020f3  // rdcycle x1           # CSR 0xC00 -> x1
+c80021f3  // rdcycleh x3          # CSR 0xC80 -> x3
+c0202173  // rdinstret x2         # CSR 0xC02 -> x2
+
+// Some computation to advance counters
+00100293  // addi x5, x0, 1
+00200313  // addi x6, x0, 2
+006282b3  // add x5, x5, x6
+
+// FENCE instruction (memory barrier)
+0ff0000f  // fence iorw, iorw     # Full memory fence
+00000000  // nop
+0330000f  // fence rw, rw         # Fence reads/writes only
+00000000  // nop
+
+// FENCE.I (instruction fetch fence)
+0000100f  // fence.i              # Instruction fence
+
+// More operations after fence
+00300393  // addi x7, x0, 3
+00400413  // addi x8, x0, 4
+00838433  // add x8, x7, x8
+
+// Store and load with fence between
+00000493  // addi x9, x0, 0       # Base address
+12345537  // lui x10, 0x12345
+00a4a223  // sw x10, 4(x9)        # Store word
+
+0ff0000f  // fence iorw, iorw     # Fence
+00000000  // nop
+
+0044a583  // lw x11, 4(x9)        # Load word after fence
+
+// More CSR reads
+c0002673  // rdcycle x12
+c0202773  // rdinstret x14
+
+// Final fence.i
+0000100f  // fence.i
+
+00000000  // nop
+00000013  // nop

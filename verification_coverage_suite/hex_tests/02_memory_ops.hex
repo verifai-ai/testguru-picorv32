@@ -1,0 +1,46 @@
+// Test 2: Memory Load/Store Operations
+// Tests: LW, SW, LH, LHU, LB, LBU, SH, SB
+// Target coverage: Memory interface, load/store states
+
+// Base address for memory operations
+10000093  // addi x1, x0, 256    # x1 = 256 (base address)
+
+// Store word
+12345537  // lui  x10, 0x12345   # x10 = 0x12345000
+67850513  // addi x10, x10, 0x678 # x10 = 0x12345678
+00a0a023  // sw   x10, 0(x1)      # mem[256] = 0x12345678
+
+// Load word
+0000a583  // lw   x11, 0(x1)      # x11 = mem[256] = 0x12345678
+
+// Store halfword
+0ff00613  // addi x12, x0, 255    # x12 = 255
+00c09123  // sh   x12, 2(x1)      # mem[258] = 0x00ff
+
+// Load halfword (signed)
+00209683  // lh   x13, 2(x1)      # x13 = sign_ext(mem[258])
+
+// Load halfword (unsigned)
+00209703  // lhu  x14, 2(x1)      # x14 = zero_ext(mem[258])
+
+// Store byte
+0ab00793  // addi x15, x0, 0xab   # x15 = 0xab
+00f08223  // sb   x15, 4(x1)      # mem[260] = 0xab
+
+// Load byte (signed)
+00408803  // lb   x16, 4(x1)      # x16 = sign_ext(mem[260])
+
+// Load byte (unsigned)
+00408883  // lbu  x17, 4(x1)      # x17 = zero_ext(mem[260])
+
+// Multiple stores
+00100913  // addi x18, x0, 1
+01209423  // sh   x18, 8(x1)
+00209523  // sh   x2, 10(x1)
+
+// Multiple loads
+00809983  // lh   x19, 8(x1)
+00a09a03  // lh   x20, 10(x1)
+
+// Success - trap
+00100073  // ebreak

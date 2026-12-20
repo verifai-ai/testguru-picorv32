@@ -1,0 +1,32 @@
+// Test 12: RDCYCLE/RDCYCLEH/RDINSTR/RDINSTRH Performance Counters
+// CSR reads from cycle and instruction counters
+
+c00020f3  // rdcycle x1           # Read cycle counter low into x1
+c80021f3  // rdcycleh x3          # Read cycle counter high into x3
+c0202173  // rdinstret x2         # Read instruction counter low into x2
+c82022f3  // rdinstreth x5        # Read instruction counter high into x5
+
+// Do some work to advance counters
+00100293  // addi x5, x0, 1
+00200313  // addi x6, x0, 2
+006283b3  // add x7, x5, x6
+00738433  // add x8, x7, x7
+
+// Read again to see they incremented
+c00024f3  // rdcycle x9           # Read cycle again
+c0202573  // rdinstret x10        # Read instret again
+c80025f3  // rdcycleh x11         # Read cycleh again
+c82026f3  // rdinstreth x13       # Read instreth again
+
+// More operations
+fff00693  // addi x13, x0, -1
+00d00713  // addi x14, x0, 13
+00e687b3  // add x15, x13, x14
+
+// Final reads
+c0002073  // rdcycle x0           # Read but discard (to x0)
+c0202073  // rdinstret x0         # Read but discard
+
+00000000  // nop
+00000000  // nop
+00000013  // nop

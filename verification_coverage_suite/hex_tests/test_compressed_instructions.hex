@@ -1,0 +1,125 @@
+// Test: Compressed (RV32C) Instructions
+// Target: Lines 470-551 (compressed instruction decoder)
+// All compressed instructions use 16-bit encoding (lower 2 bits != 11)
+
+// C.ADDI4SPN (Quadrant 0, funct3=000) - Add immediate scaled by 4 to SP
+// Format: 000 nzuimm[5:4|9:6|2|3] rd' 00
+// C.ADDI4SPN x8, sp, 64 -> 0x1820 (nzuimm=64 -> bits: 010000 -> 5:4=01, 9:6=0000, 2=0, 3=0)
+00001820
+
+// C.LW (Quadrant 0, funct3=010) - Load word
+// Format: 010 uimm[5:3] rs1' uimm[2|6] rd' 00
+// Prepare base address first (use full instruction)
+20000537  // lui x10, 0x20000 (x10 = base address)
+
+// C.LW x9, 0(x10) -> need rs1'=x10 (encoded as 2), rd'=x9 (encoded as 1), offset=0
+// 010 000 010 00 001 00 = 0x4288
+00004288
+
+// C.SW (Quadrant 0, funct3=110) - Store word  
+// C.SW x9, 0(x10) -> 110 000 010 00 001 00 = 0xc288
+0000c288
+
+// C.ADDI (Quadrant 1, funct3=000) - Add immediate
+// Format: 000 imm[5] rs1/rd imm[4:0] 01
+// C.ADDI x11, 5 -> 000 0 01011 00101 01 = 0x0595
+00000595
+
+// C.LI (Quadrant 1, funct3=010) - Load immediate
+// Format: 010 imm[5] rd imm[4:0] 01
+// C.LI x12, 10 -> 010 0 01100 01010 01 = 0x4629
+00004629
+
+// C.ADDI16SP (Quadrant 1, funct3=011, rd=x2)
+// Format: 011 nzimm[9] 00010 nzimm[4|6|8:7|5] 01
+// C.ADDI16SP 16 -> 011 0 00010 10000 01 = 0x6101
+00006101
+
+// C.LUI (Quadrant 1, funct3=011, rd!=x0,x2)
+// Format: 011 nzimm[17] rd nzimm[16:12] 01
+// C.LUI x13, 1 -> 011 0 01101 00001 01 = 0x6685
+00006685
+
+// C.SRLI (Quadrant 1, funct3=100, funct2=00)
+// Format: 100 nzuimm[5] 00 rs1'/rd' nzuimm[4:0] 01
+// C.SRLI x8, 2 -> 100 0 00 000 00010 01 = 0x8009
+00008009
+
+// C.SRAI (Quadrant 1, funct3=100, funct2=01)
+// C.SRAI x9, 3 -> 100 0 01 001 00011 01 = 0x848d
+0000848d
+
+// C.ANDI (Quadrant 1, funct3=100, funct2=10)
+// C.ANDI x10, 15 -> 100 0 10 010 01111 01 = 0x8911
+00008911
+
+// C.SUB (Quadrant 1, funct3=100, funct2=11, bit[12:10]=000, bit[6:5]=00)
+// Format: 100 0 11 rs1'/rd' 00 rs2' 01
+// C.SUB x8, x9 -> 100 0 11 000 00 001 01 = 0x8c05
+00008c05
+
+// C.XOR (Quadrant 1, funct2=11, bits[12:10]=000, bits[6:5]=01)
+// C.XOR x8, x10 -> 100 0 11 000 01 010 01 = 0x8c29
+00008c29
+
+// C.OR (Quadrant 1, funct2=11, bits[12:10]=000, bits[6:5]=10)
+// C.OR x9, x11 -> 100 0 11 001 10 011 01 = 0x8ccd
+00008ccd
+
+// C.AND (Quadrant 1, funct2=11, bits[12:10]=000, bits[6:5]=11)
+// C.AND x10, x12 -> 100 0 11 010 11 100 01 = 0x8d71
+00008d71
+
+// C.J (Quadrant 1, funct3=101) - Jump
+// Format: 101 imm[11|4|9:8|10|6|7|3:1|5] 01
+// C.J .+8 (skip next instruction) -> offset=8
+// 101 00000010000 01 = 0xa001
+0000a001
+00000013  // nop (skipped)
+
+// C.BEQZ (Quadrant 1, funct3=110) - Branch if equal zero
+// Format: 110 imm[8|4:3] rs1' imm[7:6|2:1|5] 01
+// C.BEQZ x8, .+4 -> 110 000 000 00001 01 = 0xc001
+0000c001
+00000013  // nop
+
+// C.BNEZ (Quadrant 1, funct3=111) - Branch if not equal zero
+// Format: 111 imm[8|4:3] rs1' imm[7:6|2:1|5] 01
+// C.BNEZ x9, .+4 -> 111 000 001 00001 01 = 0xe005
+0000e005
+00000013  // nop
+
+// C.SLLI (Quadrant 2, funct3=000)
+// Format: 000 nzuimm[5] rs1/rd nzuimm[4:0] 10
+// C.SLLI x13, 4 -> 000 0 01101 00100 10 = 0x0692
+00000692
+
+// C.LWSP (Quadrant 2, funct3=010) - Load word from stack pointer
+// Format: 010 uimm[5] rd uimm[4:2|7:6] 10
+// C.LWSP x14, 8(sp) -> 010 0 01110 01000 10 = 0x4722
+00004722
+
+// C.JR (Quadrant 2, funct3=100, bit[12]=0, rd!=0, rs2=0)
+// Setup: load return address
+// C.JR x15 -> 100 0 01111 00000 10 = 0x8782
+// Skip for now, complex control flow
+
+// C.MV (Quadrant 2, funct3=100, bit[12]=0, rs2!=0)
+// Format: 100 0 rd rs2 10
+// C.MV x14, x13 -> 100 0 01110 01101 10 = 0x8736
+00008736
+
+// C.ADD (Quadrant 2, funct3=100, bit[12]=1, rs2!=0)
+// Format: 100 1 rs1/rd rs2 10
+// C.ADD x14, x13 -> 100 1 01110 01101 10 = 0x9736
+00009736
+
+// C.SWSP (Quadrant 2, funct3=110) - Store word to stack pointer
+// Format: 110 uimm[5:2|7:6] rs2 10
+// C.SWSP x14, 12(sp) -> 110 001100 01110 10 = 0xc732
+0000c732
+
+// End with infinite loop using compressed jump
+// C.J .-2 (jump to itself) -> offset = -2
+// imm encoding for -2: 11|4|9:8|10|6|7|3:1|5
+0000bffd  // C.J .-2

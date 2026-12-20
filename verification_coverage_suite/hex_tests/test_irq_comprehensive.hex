@@ -1,0 +1,135 @@
+// Comprehensive IRQ coverage test
+// Tests IRQ mask/unmask, timer, waitirq, retirq, IRQ handler transitions
+
+// Setup: Initialize stack and enable IRQ
+00004137  // lui  x2, 0x4         # x2 = sp = 0x4000
+00010093  // addi x1, x0, 1       # x1 = 1
+00a00113  // addi x2, x0, 10      # x2 = 10
+
+// Test 1: Read IRQ mask (getq q2 -> x3)
+0200800b  // getq x0, q2          # read current irq mask -> x3
+
+// Test 2: Set IRQ mask to enable IRQ 0 (setq q2, x1)
+0200850b  // setq q2, x1          # enable IRQ bit 0
+
+// Test 3: Read back IRQ mask
+0200860b  // getq x4, q2          # x4 should = x1 = 1
+
+// Test 4: Set IRQ timer (timer insn)
+00500193  // addi x3, x0, 5       # x3 = 5 cycles
+0200018b  // timer x3, x3         # set timer to 5 cycles
+
+// Test 5: Read timer value
+0200020b  // timer x4, x0         # read timer -> x4
+
+// Test 6: Disable all IRQs temporarily
+00000213  // addi x4, x0, 0       # x4 = 0
+0202050b  // setq q2, x4          # disable all IRQs
+
+// Test 7: Re-enable IRQ 0
+0200850b  // setq q2, x1          # re-enable IRQ bit 0
+
+// Test 8: Set up IRQ handler address in q0 (epc)
+00000297  // auipc x5, 0          # x5 = PC
+02028293  // addi  x5, x5, 32     # x5 = PC + 32 (skip ahead)
+0200558b  // setq q0, x5          # q0 = return address
+
+// Test 9: Trigger timer-based IRQ
+00a00313  // addi x6, x0, 10      # x6 = 10
+0200030b  // timer x6, x6         # set timer to 10 cycles
+
+// Wait loop - let timer expire
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+
+// Test 10: Wait for IRQ (waitirq)
+0200000b  // waitirq              # wait for IRQ
+
+// Test 11: IRQ handler entry - save state to IRQ q-registers
+// Handler should use getq/setq for q1, q3
+0200460b  // getq x1, q1          # read q1 (saved state)
+0201c70b  // setq q3, x7          # save x7 to q3
+
+// Test 12: Mask manipulation in handler
+ffffffb7  // lui  x31, 0xfffff    # x31 = 0xfffff000
+0200f80b  // maskirq x0, x31      # mask all IRQs temporarily
+
+// Test 13: Read current mask
+0200008b  // maskirq x1, x0       # read mask -> x1
+
+// Test 14: Restore some IRQs
+00300393  // addi x7, x0, 3       # x7 = 3 (enable IRQ 0,1)
+0203880b  // maskirq x0, x7       # set mask = 3
+
+// Test 15: Restore q-register state
+0200c78b  // getq x15, q3         # restore from q3
+
+// Test 16: Return from IRQ (retirq)
+0200200b  // retirq               # return from IRQ handler
+
+// Post-IRQ code
+00f00413  // addi x8, x0, 15      # x8 = 15
+01000493  // addi x9, x0, 16      # x9 = 16
+
+// Test 17: Multiple IRQ scenarios - set different timer
+01400513  // addi x10, x0, 20     # x10 = 20
+0200050b  // timer x10, x10       # timer = 20 cycles
+
+// Test 18: Use IRQ q-registers for state preservation
+0201658b  // setq q1, x12         # save x12 to q1
+0201a60b  // setq q2, x13         # save x13 to q2
+0201e70b  // setq q3, x14         # save x14 to q3
+
+// Test 19: Read back all q-registers
+0200478b  // getq x15, q1         # x15 = q1
+0200880b  // getq x16, q2         # x16 = q2
+0200c88b  // getq x17, q3         # x17 = q3
+
+// Test 20: Nested IRQ preparation - mask changes
+00700593  // addi x11, x0, 7      # x11 = 7 (enable IRQ 0,1,2)
+0205b80b  // maskirq x0, x11      # set mask = 7
+
+// Test 21: Timer with longer delay
+03200613  // addi x12, x0, 50     # x12 = 50
+0200060b  // timer x12, x12       # timer = 50 cycles
+
+// Delay loop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+00000013  // nop
+
+// Test 22: Another waitirq
+0200000b  // waitirq              # wait for IRQ
+
+// Second handler entry
+0200068b  // getq x13, q0         # read return address
+00d68693  // addi x13, x13, 13    # modify return
+0200d58b  // setq q0, x13         # update return address
+
+// Test 23: Clear all IRQ masks
+00000713  // addi x14, x0, 0      # x14 = 0
+0207080b  // maskirq x0, x14      # clear all masks
+
+// Test 24: Return from second IRQ
+0200200b  // retirq               # return
+
+// Final test - disable timer
+00000793  // addi x15, x0, 0      # x15 = 0
+0200078b  // timer x0, x15        # timer = 0 (disable)
+
+// Test 25: One more q-register round-trip
+0201f80b  // setq q3, x31         # save x31
+0200c80b  // getq x16, q3         # restore to x16
+
+// Done - infinite loop
+00000013  // nop
+00000013  // nop
+0000006f  // j 0                  # infinite loop

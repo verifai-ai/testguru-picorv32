@@ -1,0 +1,38 @@
+// Comprehensive ALU operations test - hand-coded hex
+// This tests arithmetic, logical, and shift operations
+
+// Initialize registers
+@00000000 13 00 00 00  // addi x0, x0, 0   (NOP)
+@00000004 93 00 50 00  // addi x1, x0, 5   (x1 = 5)
+@00000008 13 01 30 00  // addi x2, x0, 3   (x2 = 3)
+@0000000C 93 01 80 00  // addi x3, x0, 8   (x3 = 8)
+
+// Arithmetic operations
+@00000010 33 02 20 00  // add  x4, x0, x2  (x4 = 0 + 3 = 3)
+@00000014 B3 02 30 40  // sub  x5, x0, x3  (x5 = 0 - 8 = -8)
+@00000018 33 83 10 00  // add  x6, x1, x1  (x6 = 5 + 5 = 10)
+@0000001C B3 03 20 00  // add  x7, x0, x2  (x7 = 0 + 3 = 3)
+
+// Logical operations  
+@00000020 33 44 21 00  // xor  x8, x2, x2  (x8 = 3 ^ 3 = 0)
+@00000024 B3 64 30 00  // or   x9, x0, x3  (x9 = 0 | 8 = 8)
+@00000028 33 75 11 00  // and  x10, x2, x1 (x10 = 3 & 5 = 1)
+
+// Shift operations
+@0000002C B3 15 20 00  // sll  x11, x0, x2 (x11 = 0 << 3 = 0)
+@00000030 33 56 10 00  // srl  x12, x0, x1 (x12 = 0 >> 5 = 0)
+@00000034 B3 D6 10 00  // sra  x13, x1, x1 (x13 = 5 >>> 5 = 0)
+
+// Comparison operations
+@00000038 33 27 20 00  // slt  x14, x0, x2 (x14 = 0 < 3 = 1)
+@0000003C B3 37 30 00  // sltu x15, x0, x3 (x15 = 0 <u 8 = 1)
+
+// Immediate operations
+@00000040 13 08 A0 00  // addi x16, x0, 10
+@00000044 93 C8 F0 0F  // xori x17, x1, 0xFF
+@00000048 13 E9 70 00  // ori  x18, x1, 7
+@0000004C 93 F9 30 00  // andi x19, x1, 3
+
+// Success marker
+@00000050 13 0A 10 00  // addi x20, x0, 1  (success flag)
+@00000054 6F 00 00 00  // jal  x0, 0       (infinite loop/halt)

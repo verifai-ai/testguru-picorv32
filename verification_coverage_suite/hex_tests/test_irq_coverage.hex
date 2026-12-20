@@ -1,0 +1,26 @@
+// Interrupt coverage test program
+// Tests: irq_state transitions, timer, maskirq, retirq, getq/setq
+
+// Entry point - jump to start
+00000000_00c00093  // addi x1, x0, 12      # IRQ handler offset
+00000004_30509073  // csrw mtvec, x1        # Set interrupt vector
+
+// Wait for interrupt with wfi-like loop
+00000008_00000013  // nop
+0000000c_00000013  // nop
+00000010_00000013  // nop
+00000014_fedff06f  // jal x0, -20          # Loop back
+
+// Interrupt handler (offset 12 from start)
+00000018_00100093  // addi x1, x0, 1       # Test getq
+0000001c_0030000b  // getq x0, x1
+00000020_00200093  // addi x1, x0, 2       # Test setq  
+00000024_0230008b  // setq x1, x0
+00000028_00300093  // addi x1, x0, 3       # Test maskirq
+0000002c_0600000b  // maskirq x0, x0
+00000030_07f00093  // addi x1, x0, 127     # Mask some IRQs
+00000034_0610008b  // maskirq x1, x0
+00000038_00000013  // nop
+0000003c_00000013  // nop
+00000040_0200000b  // retirq               # Return from interrupt
+00000044_00000013  // nop

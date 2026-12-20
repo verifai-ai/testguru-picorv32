@@ -1,0 +1,31 @@
+
+================================================================================
+PICORV32 VERILATOR COVERAGE REPORT
+================================================================================
+
+OVERALL COVERAGE: 1201/1310 lines (91.7%)
+Target: 80% (need -153 more lines)
+
+
+COVERAGE BY FUNCTIONAL AREA:
+--------------------------------------------------------------------------------
+Functional Area              Covered      Total        %     Status
+--------------------------------------------------------------------------------
+Register File                      3          3   100.0%          ✓
+Decoder Logic                    208        208   100.0%          ✓
+CPU State Machine                184        184   100.0%          ✓
+ALU Operations                   207        207   100.0%          ✓
+Trap Handling                    139        148    93.9%          ✓
+Memory Interface                 162        176    92.0%          ✓
+Core Parameters                   32         36    88.9%          ✓
+Interrupt Logic                   18         21    85.7%          ✓
+Control Logic                     35         47    74.5%          ✗
+PCPI Interface                    79        142    55.6%          ✗
+--------------------------------------------------------------------------------
+
+TOP COVERAGE GAPS (areas needing improvement):
+--------------------------------------------------------------------------------
+1. Control Logic: 12 uncovered lines (74.5%)
+2. PCPI Interface: 63 uncovered lines (55.6%)
+
+================================================================================

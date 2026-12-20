@@ -1,0 +1,168 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+260 (git sha1 dcd59343b, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `cov_top'. Setting top module to cov_top.
+
+2.1. Analyzing design hierarchy..
+Top module:  \cov_top
+Used module:     $paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32
+Used module:         \picorv32_regs
+
+2.2. Analyzing design hierarchy..
+Top module:  \cov_top
+Used module:     $paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32
+Used module:         \picorv32_regs
+Removed 0 unused modules.
+Module $paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32 directly or indirectly contains formal properties -> setting "keep" attribute.
+Module cov_top directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== $paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1013 wires
+    11473 wire bits
+      282 public wires
+     3063 public wire bits
+       27 ports
+      409 port bits
+      996 cells
+        8   $add
+        4   $and
+      133   $anyinit
+       38   $anyseq
+        3   $assume
+       38   $cover
+       49   $eq
+       22   $ff
+        1   $ge
+        1   $initstate
+      130   $logic_and
+       31   $logic_not
+       31   $logic_or
+        2   $lt
+      412   $mux
+        1   $ne
+        3   $not
+        3   $or
+       47   $pmux
+        1   $reduce_and
+        3   $reduce_bool
+       29   $reduce_or
+        1   $shl
+        4   $sub
+        1   $xor
+        1 submodules
+        1   picorv32_regs
+
+=== cov_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       21 wires
+      303 wire bits
+       20 public wires
+      302 public wire bits
+        8 ports
+      101 port bits
+        3 cells
+        1   $assume
+        1   $ff
+        1   $not
+        1 submodules
+        1   $paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32
+
+=== picorv32_regs ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+      237 wire bits
+       10 public wires
+      153 public wire bits
+        8 ports
+      116 port bits
+        9 cells
+        2   $anyseq
+        1   $mem_v2
+        3   $mux
+        3   $not
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     1008 cov_top
+      996 $paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32
+        9   picorv32_regs
+
+        +----------Count including submodules.
+        | 
+     1050 wires
+    12013 wire bits
+      312 public wires
+     3518 public wire bits
+       43 ports
+      626 port bits
+        - memories
+        - memory bits
+        - processes
+     1008 cells
+        8   $add
+        4   $and
+      133   $anyinit
+       40   $anyseq
+        4   $assume
+       38   $cover
+       49   $eq
+       23   $ff
+        1   $ge
+        1   $initstate
+      130   $logic_and
+       31   $logic_not
+       31   $logic_or
+        2   $lt
+        1   $mem_v2
+      415   $mux
+        1   $ne
+        7   $not
+        3   $or
+       47   $pmux
+        1   $reduce_and
+        3   $reduce_bool
+       29   $reduce_or
+        1   $shl
+        4   $sub
+        1   $xor
+        1 submodules
+        1   $paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module picorv32_regs.
+Creating SMT-LIBv2 representation of module $paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32.
+Creating SMT-LIBv2 representation of module cov_top.
+
+End of script. Logfile hash: dd041bfa22, time: 0.02s, user: 0.02s, system: 0.00s, MEM: 23.11 MB peak
+Yosys 0.69+260 (git sha1 dcd59343b, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 79% 2x write_smt2 (0 sec), 12% 2x read_rtlil (0 sec), ...

@@ -1,0 +1,65 @@
+// Test 9: Exercise All CPU States
+// Tests: Ensure transitions through fetch, ld_rs1, ld_rs2, exec, shift, stmem
+// Target coverage: cpu_state_* transitions, complete instruction pipeline
+
+// Simple ALU (exec state)
+00500093  // addi x1, x0, 5
+00a00113  // addi x2, x0, 10
+002081b3  // add  x3, x1, x2      # cpu_state_exec
+
+// Shift (shift state - multi-cycle)
+01f09213  // slli x4, x1, 31      # cpu_state_shift
+00511293  // slli x5, x2, 5       # cpu_state_shift
+
+// Memory base
+20000337  // lui  x6, 0x20000     # x6 = 0x20000000
+10030313  // addi x6, x6, 256     # x6 = 0x20000100
+
+// Store (stmem state)
+00132023  // sw   x1, 0(x6)       # cpu_state_stmem
+00232223  // sw   x2, 4(x6)       # cpu_state_stmem
+00332423  // sw   x3, 8(x6)       # cpu_state_stmem
+
+// Load (multiple register loads - ld_rs1, ld_rs2 states)
+00032383  // lw   x7, 0(x6)       # cpu_state_ld_rs1
+00432403  // lw   x8, 4(x6)       # cpu_state_ld_rs1
+00832483  // lw   x9, 8(x6)       # cpu_state_ld_rs1
+
+// ALU with loaded values (exec after loads)
+00840533  // add  x10, x8, x8     # cpu_state_exec
+408405b3  // sub  x11, x8, x8     # cpu_state_exec
+
+// More shifts
+01051613  // slli x12, x10, 16    # cpu_state_shift
+40855693  // srai x13, x10, 8     # cpu_state_shift
+00a3d713  // srli x14, x7, 10     # cpu_state_shift
+
+// Store results
+00c32623  // sw   x12, 12(x6)     # cpu_state_stmem
+00d32823  // sw   x13, 16(x6)     # cpu_state_stmem
+
+// Branch (fetch state on target)
+00000463  // beq  x0, x0, +8      # cpu_state_fetch of target
+00000013  // nop
+00000013  // nop
+
+// Jump (fetch state on target)
+008000ef  // jal  x1, +8          # cpu_state_fetch of target
+00000013  // nop
+00000013  // nop
+
+// Byte/halfword stores
+00030793  // addi x15, x6, 0
+00f30823  // sb   x15, 16(x6)     # cpu_state_stmem
+01031923  // sh   x16, 18(x6)     # cpu_state_stmem
+
+// Byte/halfword loads
+01034803  // lbu  x16, 16(x6)     # cpu_state_ld_rs1
+01235883  // lhu  x17, 18(x6)     # cpu_state_ld_rs1
+
+// Final computation
+01180933  // add  x18, x16, x17
+012989b3  // add  x19, x19, x18
+
+// Success
+00100073  // ebreak

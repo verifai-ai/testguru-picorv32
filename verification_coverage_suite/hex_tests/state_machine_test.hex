@@ -1,0 +1,28 @@
+// CPU state machine coverage test
+// Exercises fetch, decode, ld_rs1, ld_rs2, exec, shift states
+
+@00000000 13 00 00 00  // addi x0, x0, 0   (NOP - fetch/decode/exec)
+@00000004 93 00 A0 00  // addi x1, x0, 10  (x1 = 10)
+@00000008 13 01 50 00  // addi x2, x0, 5   (x2 = 5)
+
+// Operations requiring ld_rs1, ld_rs2, exec states
+@0000000C 93 01 21 00  // addi x3, x2, 2   (ld_rs1, exec)
+@00000010 33 02 20 00  // add  x4, x0, x2  (ld_rs1, ld_rs2, exec)
+@00000014 B3 02 31 00  // add  x5, x2, x3  (ld_rs1, ld_rs2, exec)
+
+// Shift operations (enter shift state)
+@00000018 13 13 31 00  // slli x6, x2, 3   (ld_rs1, shift)
+@0000001C 93 53 11 00  // srli x7, x2, 1   (ld_rs1, shift)
+@00000020 13 D4 21 00  // srai x8, x3, 2   (ld_rs1, shift)
+
+// Multi-cycle shift (if TWO_STAGE_SHIFT=0)
+@00000024 93 94 F1 00  // slli x9, x3, 15  (long shift)
+
+// Load to force memory state machine
+@00000028 93 04 00 10  // addi x9, x0, 256 (memory base)
+@0000002C 23 20 24 00  // sw   x2, 0(x9)   (store - stmem state)
+@00000030 03 25 04 00  // lw   x10, 0(x9)  (load - ldmem state)
+
+// Success
+@00000034 13 0F 10 00  // addi x30, x0, 1  (success)
+@00000038 6F 00 00 00  // jal  x0, 0       (halt)

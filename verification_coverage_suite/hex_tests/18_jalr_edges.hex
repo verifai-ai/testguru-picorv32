@@ -1,0 +1,47 @@
+// Test 18: JALR Edge Cases and Return Address Stack
+// Tests indirect jumps, link register usage, return patterns
+
+00000093  // addi x1, x0, 0       # x1 = 0
+
+// Simple JALR - jump and link
+00000097  // auipc x1, 0          # x1 = PC
+020080e7  // jalr x1, 32(x1)      # Jump to PC+32, link in x1
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+
+// Target: PC+32 from jalr
+00200193  // addi x3, x0, 2       # Landed here
+
+// JALR with offset
+00000217  // auipc x4, 0          # x4 = PC  
+00c20267  // jalr x4, 12(x4)      # Jump to PC+12, link in x4
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+
+// Target: PC+12
+00300293  // addi x5, x0, 3       # x5 = 3
+
+// Return-style JALR (ret pattern)
+000080e7  // jalr x1, 0(x1)       # Jump to address in x1
+
+// JALR to x0 (no link)
+00000317  // auipc x6, 0          # x6 = PC
+01030067  // jalr x0, 16(x6)      # Jump without linking
+00000000  // nop (skipped)
+00000000  // nop (skipped)
+
+// Target
+00400393  // addi x7, x0, 4       # x7 = 4
+
+// JALR with negative offset
+00000417  // auipc x8, 0          # x8 = PC
+ffc40413  // addi x8, x8, -4      # x8 = PC - 4
+00040467  // jalr x8, 0(x8)       # Jump back
+
+00000013  // nop

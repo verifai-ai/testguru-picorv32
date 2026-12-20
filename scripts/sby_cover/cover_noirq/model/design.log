@@ -1,0 +1,1514 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+260 (git sha1 dcd59343b, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: picorv32_fv.v
+Parsing formal SystemVerilog input from `picorv32_fv.v' to AST representation.
+Storing AST representation for module `$abstract\picorv32_regs'.
+Storing AST representation for module `$abstract\picorv32'.
+Storing AST representation for module `$abstract\picorv32_pcpi_mul'.
+Storing AST representation for module `$abstract\picorv32_pcpi_fast_mul'.
+Storing AST representation for module `$abstract\picorv32_pcpi_div'.
+Storing AST representation for module `$abstract\picorv32_axi'.
+Storing AST representation for module `$abstract\picorv32_axi_adapter'.
+Storing AST representation for module `$abstract\picorv32_wb'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: cov_top.v
+Parsing formal SystemVerilog input from `cov_top.v' to AST representation.
+Storing AST representation for module `$abstract\cov_top'.
+Successfully finished Verilog frontend.
+Parameter \RVC = 1
+Parameter \IRQ = 0
+Parameter \QREGS = 0
+Parameter \DUAL = 1
+Parameter \PCPI = 1
+Parameter \MUL = 0
+Parameter \DIV = 0
+
+3. Executing AST frontend in derive mode using pre-parsed AST for module `\cov_top'.
+Parameter \RVC = 1
+Parameter \IRQ = 0
+Parameter \QREGS = 0
+Parameter \DUAL = 1
+Parameter \PCPI = 1
+Parameter \MUL = 0
+Parameter \DIV = 0
+Generating RTLIL representation for module `$paramod$3545a5e582c5d7f29a539627042f3bacb4778be8\cov_top'.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\cov_top'.
+Generating RTLIL representation for module `\cov_top'.
+
+4.2.1. Analyzing design hierarchy..
+Top module:  \cov_top
+Parameter \ENABLE_COUNTERS = 1
+Parameter \ENABLE_COUNTERS64 = 1
+Parameter \ENABLE_REGS_DUALPORT = 1
+Parameter \TWO_CYCLE_COMPARE = 0
+Parameter \TWO_CYCLE_ALU = 0
+Parameter \COMPRESSED_ISA = 1
+Parameter \CATCH_MISALIGN = 1
+Parameter \CATCH_ILLINSN = 1
+Parameter \ENABLE_PCPI = 1
+Parameter \ENABLE_MUL = 0
+Parameter \ENABLE_DIV = 0
+Parameter \ENABLE_IRQ = 0
+Parameter \ENABLE_IRQ_QREGS = 0
+Parameter \STACKADDR = 61440
+
+4.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\picorv32'.
+Parameter \ENABLE_COUNTERS = 1
+Parameter \ENABLE_COUNTERS64 = 1
+Parameter \ENABLE_REGS_DUALPORT = 1
+Parameter \TWO_CYCLE_COMPARE = 0
+Parameter \TWO_CYCLE_ALU = 0
+Parameter \COMPRESSED_ISA = 1
+Parameter \CATCH_MISALIGN = 1
+Parameter \CATCH_ILLINSN = 1
+Parameter \ENABLE_PCPI = 1
+Parameter \ENABLE_MUL = 0
+Parameter \ENABLE_DIV = 0
+Parameter \ENABLE_IRQ = 0
+Parameter \ENABLE_IRQ_QREGS = 0
+Parameter \STACKADDR = 61440
+Generating RTLIL representation for module `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+
+4.2.3. Analyzing design hierarchy..
+Top module:  \cov_top
+Used module:     $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32
+
+4.2.4. Executing AST frontend in derive mode using pre-parsed AST for module `\picorv32_regs'.
+Generating RTLIL representation for module `\picorv32_regs'.
+
+4.2.5. Analyzing design hierarchy..
+Top module:  \cov_top
+Used module:     $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32
+Used module:         \picorv32_regs
+
+4.2.6. Analyzing design hierarchy..
+Top module:  \cov_top
+Used module:     $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32
+Used module:         \picorv32_regs
+Removing unused module `$abstract\cov_top'.
+Removing unused module `$abstract\picorv32_wb'.
+Removing unused module `$abstract\picorv32_axi_adapter'.
+Removing unused module `$abstract\picorv32_axi'.
+Removing unused module `$abstract\picorv32_pcpi_div'.
+Removing unused module `$abstract\picorv32_pcpi_fast_mul'.
+Removing unused module `$abstract\picorv32_pcpi_mul'.
+Removing unused module `$abstract\picorv32'.
+Removing unused module `$abstract\picorv32_regs'.
+Removed 9 unused modules.
+Module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32 directly or indirectly contains formal properties -> setting "keep" attribute.
+Module cov_top directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4.3. Executing PROC pass (convert processes to netlists).
+
+4.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 17 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+Found and cleaned up 1 empty switch in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1419$507'.
+Cleaned up 18 empty switches.
+
+4.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$picorv32_fv.v:82$968 in module picorv32_regs.
+Marked 9 switch rules as full_case in process $proc$picorv32_fv.v:2225$923 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 38 switch rules as full_case in process $proc$picorv32_fv.v:1434$521 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 2 switch rules as full_case in process $proc$picorv32_fv.v:1341$493 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 2 switch rules as full_case in process $proc$picorv32_fv.v:1327$488 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 8 switch rules as full_case in process $proc$picorv32_fv.v:1218$453 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 3 switch rules as full_case in process $proc$picorv32_fv.v:890$190 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 3 switch rules as full_case in process $proc$picorv32_fv.v:841$188 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 2 switch rules as full_case in process $proc$picorv32_fv.v:810$184 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 48 switch rules as full_case in process $proc$picorv32_fv.v:733$183 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 4 switch rules as full_case in process $proc$picorv32_fv.v:597$142 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 1 switch rules as full_case in process $proc$picorv32_fv.v:462$90 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Removed 2 dead cases from process $proc$picorv32_fv.v:433$87 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 2 switch rules as full_case in process $proc$picorv32_fv.v:433$87 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 1 switch rules as full_case in process $proc$picorv32_fv.v:422$82 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Marked 1 switch rules as full_case in process $proc$picorv32_fv.v:357$8 in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Removed a total of 2 dead cases.
+
+4.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 43 redundant assignments.
+Promoted 107 assignments to connections.
+
+4.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2249$966'.
+  Set init value: \last_mem_la_wstrb = 4'0000
+Found init rule in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2246$965'.
+  Set init value: \last_mem_la_write = 1'0
+Found init rule in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2245$964'.
+  Set init value: \last_mem_la_read = 1'0
+Found init rule in `\cov_top.$proc$cov_top.v:15$6'.
+  Set init value: \resetn = 1'0
+
+4.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~211 debug messages>
+
+4.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\picorv32_regs.$proc$picorv32_fv.v:82$968'.
+     1/3: $1$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$974
+     2/3: $1$memwr$\regs$picorv32_fv.v:83$967_DATA[31:0]$973
+     3/3: $1$memwr$\regs$picorv32_fv.v:83$967_ADDR[4:0]$972
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2249$966'.
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2246$965'.
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2245$964'.
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1271$953'.
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2251$936'.
+     1/8: $assert$picorv32_fv.v:2270$950_EN
+     2/8: $assert$picorv32_fv.v:2267$947_EN
+     3/8: $assert$picorv32_fv.v:2266$945_EN
+     4/8: $assert$picorv32_fv.v:2265$943_EN
+     5/8: $assert$picorv32_fv.v:2264$942_EN
+     6/8: $assert$picorv32_fv.v:2261$940_EN
+     7/8: $assert$picorv32_fv.v:2260$938_EN
+     8/8: $assert$picorv32_fv.v:2259$937_EN
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2225$923'.
+     1/11: $9\ok[0:0]
+     2/11: $8\ok[0:0]
+     3/11: $7\ok[0:0]
+     4/11: $6\ok[0:0]
+     5/11: $5\ok[0:0]
+     6/11: $4\ok[0:0]
+     7/11: $3\ok[0:0]
+     8/11: $2\ok[0:0]
+     9/11: $1\ok[0:0]
+    10/11: $assert$picorv32_fv.v:2241$935_EN
+    11/11: $assert$picorv32_fv.v:2229$925_EN
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2212$913'.
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2149$733'.
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+     1/82: $20\next_irq_pending[2:2]
+     2/82: $19\next_irq_pending[2:2]
+     3/82: $18\next_irq_pending[2:2]
+     4/82: $17\next_irq_pending[2:2]
+     5/82: $16\next_irq_pending[2:2]
+     6/82: $15\next_irq_pending[2:2]
+     7/82: $14\next_irq_pending[2:2]
+     8/82: $2\next_irq_pending[31:0] [31:2]
+     9/82: $3\set_mem_do_rdata[0:0]
+    10/82: $2\next_irq_pending[31:0] [1]
+    11/82: $3\set_mem_do_wdata[0:0]
+    12/82: $2\next_irq_pending[31:0] [0]
+    13/82: $4\set_mem_do_rinst[0:0]
+    14/82: $3\set_mem_do_rinst[0:0]
+    15/82: $4\set_mem_do_wdata[0:0]
+    16/82: $12\next_irq_pending[1:1]
+    17/82: $11\next_irq_pending[1:1]
+    18/82: $10\next_irq_pending[1:1]
+    19/82: $4\set_mem_do_rdata[0:0]
+    20/82: $8\next_irq_pending[1:1]
+    21/82: $7\next_irq_pending[1:1]
+    22/82: $6\next_irq_pending[1:1]
+    23/82: $5\next_irq_pending[1:1]
+    24/82: $4\next_irq_pending[1:1]
+    25/82: $13\next_irq_pending[1:1]
+    26/82: $5\set_mem_do_rinst[0:0]
+    27/82: $9\next_irq_pending[1:1]
+    28/82: $3\next_irq_pending[31:0]
+    29/82: $3\current_pc[31:0]
+    30/82: $2\current_pc[31:0]
+    31/82: $2\set_mem_do_wdata[0:0]
+    32/82: $2\set_mem_do_rdata[0:0]
+    33/82: $2\set_mem_do_rinst[0:0]
+    34/82: $1\next_irq_pending[31:0]
+    35/82: $1\current_pc[31:0]
+    36/82: $1\set_mem_do_wdata[0:0]
+    37/82: $1\set_mem_do_rdata[0:0]
+    38/82: $1\set_mem_do_rinst[0:0]
+    39/82: $0\trace_data[35:0]
+    40/82: $0\count_cycle[63:0]
+    41/82: $0\pcpi_timeout[0:0]
+    42/82: $0\trace_valid[0:0]
+    43/82: $0\do_waitirq[0:0]
+    44/82: $0\decoder_pseudo_trigger[0:0]
+    45/82: $0\decoder_trigger[0:0]
+    46/82: $0\alu_wait_2[0:0]
+    47/82: $0\alu_wait[0:0]
+    48/82: $0\reg_out[31:0]
+    49/82: $0\reg_sh[4:0]
+    50/82: $0\trap[0:0]
+    51/82: $0\pcpi_timeout_counter[3:0]
+    52/82: $0\latched_rd[4:0]
+    53/82: $0\latched_is_lb[0:0]
+    54/82: $0\latched_is_lh[0:0]
+    55/82: $0\latched_is_lu[0:0]
+    56/82: $0\latched_trace[0:0]
+    57/82: $0\latched_compr[0:0]
+    58/82: $0\latched_branch[0:0]
+    59/82: $0\latched_stalu[0:0]
+    60/82: $0\latched_store[0:0]
+    61/82: $0\irq_state[1:0]
+    62/82: $0\cpu_state[7:0]
+    63/82: $0\dbg_rs2val_valid[0:0]
+    64/82: $0\dbg_rs1val_valid[0:0]
+    65/82: $0\dbg_rs2val[31:0]
+    66/82: $0\dbg_rs1val[31:0]
+    67/82: $0\mem_do_wdata[0:0]
+    68/82: $0\mem_do_rdata[0:0]
+    69/82: $0\mem_do_rinst[0:0]
+    70/82: $0\mem_do_prefetch[0:0]
+    71/82: $0\mem_wordsize[1:0]
+    72/82: $0\timer[31:0]
+    73/82: $0\irq_mask[31:0]
+    74/82: $0\irq_active[0:0]
+    75/82: $0\irq_delay[0:0]
+    76/82: $0\reg_op2[31:0]
+    77/82: $0\reg_op1[31:0]
+    78/82: $0\reg_next_pc[31:0]
+    79/82: $0\reg_pc[31:0]
+    80/82: $0\count_instr[63:0]
+    81/82: $0\pcpi_valid[0:0]
+    82/82: $0\eoi[31:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1419$507'.
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1341$493'.
+     1/4: $2\cpuregs_write[0:0]
+     2/4: $2\cpuregs_wrdata[31:0]
+     3/4: $1\cpuregs_wrdata[31:0]
+     4/4: $1\cpuregs_write[0:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1327$488'.
+     1/2: $2\clear_prefetched_high_word[0:0]
+     2/2: $1\clear_prefetched_high_word[0:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1325$487'.
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1281$465'.
+     1/2: $1\alu_out[31:0]
+     2/2: $1\alu_out_0[0:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1218$453'.
+     1/8: $8\dbg_ascii_state[127:0]
+     2/8: $7\dbg_ascii_state[127:0]
+     3/8: $6\dbg_ascii_state[127:0]
+     4/8: $5\dbg_ascii_state[127:0]
+     5/8: $4\dbg_ascii_state[127:0]
+     6/8: $3\dbg_ascii_state[127:0]
+     7/8: $2\dbg_ascii_state[127:0]
+     8/8: $1\dbg_ascii_state[127:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+     1/77: $0\decoded_rs1[4:0] [4]
+     2/77: $0\decoded_imm_j[31:0] [10]
+     3/77: $0\decoded_imm_j[31:0] [7]
+     4/77: $0\decoded_imm_j[31:0] [6]
+     5/77: $0\decoded_imm_j[31:0] [3:1]
+     6/77: $0\decoded_imm_j[31:0] [5]
+     7/77: $0\decoded_imm_j[31:0] [9:8]
+     8/77: $0\decoded_imm_j[31:0] [31:20]
+     9/77: $0\decoded_imm_j[31:0] [4]
+    10/77: $0\decoded_imm_j[31:0] [11]
+    11/77: $0\decoded_imm_j[31:0] [0]
+    12/77: $0\decoded_rs1[4:0] [3:0]
+    13/77: $0\is_lui_auipc_jal_jalr_addi_add_sub[0:0]
+    14/77: $0\is_alu_reg_reg[0:0]
+    15/77: $0\is_alu_reg_imm[0:0]
+    16/77: $0\is_beq_bne_blt_bge_bltu_bgeu[0:0]
+    17/77: $0\is_sll_srl_sra[0:0]
+    18/77: $0\is_sb_sh_sw[0:0]
+    19/77: $0\is_jalr_addi_slti_sltiu_xori_ori_andi[0:0]
+    20/77: $0\is_slli_srli_srai[0:0]
+    21/77: $0\is_lb_lh_lw_lbu_lhu[0:0]
+    22/77: $0\compressed_instr[0:0]
+    23/77: $0\is_compare[0:0]
+    24/77: $0\decoded_imm[31:0]
+    25/77: $0\decoded_rs2[4:0]
+    26/77: $0\decoded_imm_j[31:0] [19:12]
+    27/77: $0\decoded_rd[4:0]
+    28/77: $0\instr_timer[0:0]
+    29/77: $0\instr_waitirq[0:0]
+    30/77: $0\instr_maskirq[0:0]
+    31/77: $0\instr_retirq[0:0]
+    32/77: $0\instr_setq[0:0]
+    33/77: $0\instr_getq[0:0]
+    34/77: $0\instr_fence[0:0]
+    35/77: $0\instr_ecall_ebreak[0:0]
+    36/77: $0\instr_rdinstrh[0:0]
+    37/77: $0\instr_rdinstr[0:0]
+    38/77: $0\instr_rdcycleh[0:0]
+    39/77: $0\instr_rdcycle[0:0]
+    40/77: $0\instr_and[0:0]
+    41/77: $0\instr_or[0:0]
+    42/77: $0\instr_sra[0:0]
+    43/77: $0\instr_srl[0:0]
+    44/77: $0\instr_xor[0:0]
+    45/77: $0\instr_sltu[0:0]
+    46/77: $0\instr_slt[0:0]
+    47/77: $0\instr_sll[0:0]
+    48/77: $0\instr_sub[0:0]
+    49/77: $0\instr_add[0:0]
+    50/77: $0\instr_srai[0:0]
+    51/77: $0\instr_srli[0:0]
+    52/77: $0\instr_slli[0:0]
+    53/77: $0\instr_andi[0:0]
+    54/77: $0\instr_ori[0:0]
+    55/77: $0\instr_xori[0:0]
+    56/77: $0\instr_sltiu[0:0]
+    57/77: $0\instr_slti[0:0]
+    58/77: $0\instr_addi[0:0]
+    59/77: $0\instr_sw[0:0]
+    60/77: $0\instr_sh[0:0]
+    61/77: $0\instr_sb[0:0]
+    62/77: $0\instr_lhu[0:0]
+    63/77: $0\instr_lbu[0:0]
+    64/77: $0\instr_lw[0:0]
+    65/77: $0\instr_lh[0:0]
+    66/77: $0\instr_lb[0:0]
+    67/77: $0\instr_bgeu[0:0]
+    68/77: $0\instr_bltu[0:0]
+    69/77: $0\instr_bge[0:0]
+    70/77: $0\instr_blt[0:0]
+    71/77: $0\instr_bne[0:0]
+    72/77: $0\instr_beq[0:0]
+    73/77: $0\instr_jalr[0:0]
+    74/77: $0\instr_jal[0:0]
+    75/77: $0\instr_auipc[0:0]
+    76/77: $0\instr_lui[0:0]
+    77/77: $0\pcpi_insn[31:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+     1/13: $3\dbg_insn_opcode[31:0]
+     2/13: $2\dbg_insn_rd[4:0]
+     3/13: $2\dbg_insn_rs2[4:0]
+     4/13: $2\dbg_insn_rs1[4:0]
+     5/13: $2\dbg_insn_opcode[31:0]
+     6/13: $2\dbg_insn_imm[31:0]
+     7/13: $2\dbg_ascii_instr[63:0]
+     8/13: $1\dbg_insn_rd[4:0]
+     9/13: $1\dbg_insn_rs2[4:0]
+    10/13: $1\dbg_insn_rs1[4:0]
+    11/13: $1\dbg_insn_imm[31:0]
+    12/13: $1\dbg_ascii_instr[63:0]
+    13/13: $1\dbg_insn_opcode[31:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+     1/8: $0\cached_insn_rd[4:0]
+     2/8: $0\cached_insn_rs2[4:0]
+     3/8: $0\cached_insn_rs1[4:0]
+     4/8: $0\cached_insn_opcode[31:0]
+     5/8: $0\cached_insn_imm[31:0]
+     6/8: $0\cached_ascii_instr[63:0]
+     7/8: $0\dbg_valid_insn[0:0]
+     8/8: $0\dbg_insn_addr[31:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:733$183'.
+     1/48: $48\new_ascii_instr[63:0]
+     2/48: $47\new_ascii_instr[63:0]
+     3/48: $46\new_ascii_instr[63:0]
+     4/48: $45\new_ascii_instr[63:0]
+     5/48: $44\new_ascii_instr[63:0]
+     6/48: $43\new_ascii_instr[63:0]
+     7/48: $42\new_ascii_instr[63:0]
+     8/48: $41\new_ascii_instr[63:0]
+     9/48: $40\new_ascii_instr[63:0]
+    10/48: $39\new_ascii_instr[63:0]
+    11/48: $38\new_ascii_instr[63:0]
+    12/48: $37\new_ascii_instr[63:0]
+    13/48: $36\new_ascii_instr[63:0]
+    14/48: $35\new_ascii_instr[63:0]
+    15/48: $34\new_ascii_instr[63:0]
+    16/48: $33\new_ascii_instr[63:0]
+    17/48: $32\new_ascii_instr[63:0]
+    18/48: $31\new_ascii_instr[63:0]
+    19/48: $30\new_ascii_instr[63:0]
+    20/48: $29\new_ascii_instr[63:0]
+    21/48: $28\new_ascii_instr[63:0]
+    22/48: $27\new_ascii_instr[63:0]
+    23/48: $26\new_ascii_instr[63:0]
+    24/48: $25\new_ascii_instr[63:0]
+    25/48: $24\new_ascii_instr[63:0]
+    26/48: $23\new_ascii_instr[63:0]
+    27/48: $22\new_ascii_instr[63:0]
+    28/48: $21\new_ascii_instr[63:0]
+    29/48: $20\new_ascii_instr[63:0]
+    30/48: $19\new_ascii_instr[63:0]
+    31/48: $18\new_ascii_instr[63:0]
+    32/48: $17\new_ascii_instr[63:0]
+    33/48: $16\new_ascii_instr[63:0]
+    34/48: $15\new_ascii_instr[63:0]
+    35/48: $14\new_ascii_instr[63:0]
+    36/48: $13\new_ascii_instr[63:0]
+    37/48: $12\new_ascii_instr[63:0]
+    38/48: $11\new_ascii_instr[63:0]
+    39/48: $10\new_ascii_instr[63:0]
+    40/48: $9\new_ascii_instr[63:0]
+    41/48: $8\new_ascii_instr[63:0]
+    42/48: $7\new_ascii_instr[63:0]
+    43/48: $6\new_ascii_instr[63:0]
+    44/48: $5\new_ascii_instr[63:0]
+    45/48: $4\new_ascii_instr[63:0]
+    46/48: $3\new_ascii_instr[63:0]
+    47/48: $2\new_ascii_instr[63:0]
+    48/48: $1\new_ascii_instr[63:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+     1/17: $assert$picorv32_fv.v:663$179_EN
+     2/17: $assert$picorv32_fv.v:662$177_EN
+     3/17: $assert$picorv32_fv.v:655$176_EN
+     4/17: $assert$picorv32_fv.v:654$174_EN
+     5/17: $assert$picorv32_fv.v:631$162_EN
+     6/17: $assert$picorv32_fv.v:630$159_EN
+     7/17: $assert$picorv32_fv.v:629$156_EN
+     8/17: $assert$picorv32_fv.v:628$154_EN
+     9/17: $0\mem_16bit_buffer[15:0]
+    10/17: $0\prefetched_high_word[0:0]
+    11/17: $0\mem_la_secondword[0:0]
+    12/17: $0\mem_state[1:0]
+    13/17: $0\mem_wstrb[3:0]
+    14/17: $0\mem_wdata[31:0]
+    15/17: $0\mem_addr[31:0]
+    16/17: $0\mem_instr[0:0]
+    17/17: $0\mem_valid[0:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:578$119'.
+     1/5: $assert$picorv32_fv.v:593$140_EN
+     2/5: $assert$picorv32_fv.v:590$133_EN
+     3/5: $assert$picorv32_fv.v:587$129_EN
+     4/5: $assert$picorv32_fv.v:584$127_EN
+     5/5: $assert$picorv32_fv.v:581$124_EN
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:462$90'.
+     1/9: $0\mem_rdata_q[31:0] [31]
+     2/9: $0\mem_rdata_q[31:0] [7]
+     3/9: $0\mem_rdata_q[31:0] [24:20]
+     4/9: $0\mem_rdata_q[31:0] [19:15]
+     5/9: $0\mem_rdata_q[31:0] [6:0]
+     6/9: $0\mem_rdata_q[31:0] [14:12]
+     7/9: $0\mem_rdata_q[31:0] [11:8]
+     8/9: $0\mem_rdata_q[31:0] [30:25]
+     9/9: $0\next_insn_opcode[31:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:433$87'.
+     1/5: $3\mem_rdata_word[31:0]
+     2/5: $2\mem_rdata_word[31:0]
+     3/5: $1\mem_rdata_word[31:0]
+     4/5: $1\mem_la_wstrb[3:0]
+     5/5: $1\mem_la_wdata[31:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:422$82'.
+     1/2: $0\last_mem_valid[0:0]
+     2/2: $0\mem_la_firstword_reg[0:0]
+Creating decoders for process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:357$8'.
+     1/2: $1\pcpi_int_rd[31:0]
+     2/2: $1\pcpi_int_wr[0:0]
+Creating decoders for process `\cov_top.$proc$cov_top.v:15$6'.
+Creating decoders for process `\cov_top.$proc$cov_top.v:16$5'.
+
+4.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_add_sub' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1271$953'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_shl' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1271$953'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_shr' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1271$953'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_eq' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1271$953'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_ltu' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1271$953'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_lts' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1271$953'.
+Warning: Latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\ok' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2225$923': $auto$proc_dlatch.cc:559:proc_dlatch$3985
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cpuregs_rs1' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1419$507'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cpuregs_rs2' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1419$507'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoded_rs' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1419$507'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cpuregs_write' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1341$493'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cpuregs_wrdata' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1341$493'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\clear_prefetched_high_word' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1327$488'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_out' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1281$465'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_out_0' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1281$465'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_ascii_state' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1218$453'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_insn_opcode' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_ascii_instr' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_insn_imm' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_insn_rs1' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_insn_rs2' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_insn_rd' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\new_ascii_instr' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:733$183'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_la_wdata' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:433$87'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_la_wstrb' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:433$87'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_rdata_word' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:433$87'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\pcpi_int_wr' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:357$8'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\pcpi_int_rd' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:357$8'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\pcpi_int_wait' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:357$8'.
+No latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\pcpi_int_ready' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:357$8'.
+
+4.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\picorv32_regs.$memwr$\regs$picorv32_fv.v:83$967_ADDR' using process `\picorv32_regs.$proc$picorv32_fv.v:82$968'.
+  created $dff cell `$procdff$3986' with positive edge clock.
+Creating register for signal `\picorv32_regs.$memwr$\regs$picorv32_fv.v:83$967_DATA' using process `\picorv32_regs.$proc$picorv32_fv.v:82$968'.
+  created $dff cell `$procdff$3987' with positive edge clock.
+Creating register for signal `\picorv32_regs.$memwr$\regs$picorv32_fv.v:83$967_EN' using process `\picorv32_regs.$proc$picorv32_fv.v:82$968'.
+  created $dff cell `$procdff$3988' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\last_mem_la_read' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2251$936'.
+  created $dff cell `$procdff$3989' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\last_mem_la_write' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2251$936'.
+  created $dff cell `$procdff$3990' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\last_mem_la_addr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2251$936'.
+  created $dff cell `$procdff$3991' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\last_mem_la_wdata' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2251$936'.
+  created $dff cell `$procdff$3992' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\last_mem_la_wstrb' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2251$936'.
+  created $dff cell `$procdff$3993' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\last_mem_nowait' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2212$913'.
+  created $dff cell `$procdff$3994' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\trap' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$3995' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\eoi' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$3996' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\pcpi_valid' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$3997' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\trace_valid' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$3998' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\trace_data' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$3999' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\count_cycle' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4000' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\count_instr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4001' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\reg_pc' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4002' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\reg_next_pc' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4003' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\reg_op1' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4004' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\reg_op2' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4005' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\reg_out' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4006' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\reg_sh' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4007' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\irq_delay' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4008' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\irq_active' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4009' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\irq_mask' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4010' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\irq_pending' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4011' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\timer' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4012' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_wordsize' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4013' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_do_prefetch' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4014' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_do_rinst' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4015' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_do_rdata' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4016' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_do_wdata' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4017' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoder_trigger' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4018' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoder_trigger_q' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4019' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoder_pseudo_trigger' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4020' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoder_pseudo_trigger_q' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4021' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_rs1val' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4022' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_rs2val' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4023' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_rs1val_valid' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4024' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_rs2val_valid' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4025' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cpu_state' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4026' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\irq_state' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4027' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\set_mem_do_rinst' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4028' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\set_mem_do_rdata' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4029' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\set_mem_do_wdata' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4030' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_store' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4031' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_stalu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4032' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_branch' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4033' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_compr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4034' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_trace' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4035' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_is_lu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4036' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_is_lh' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4037' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_is_lb' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4038' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\latched_rd' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4039' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\current_pc' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4040' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\pcpi_timeout_counter' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4041' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\pcpi_timeout' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4042' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\next_irq_pending' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4043' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\do_waitirq' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4044' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_out_q' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4045' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_out_0_q' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4046' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_wait' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4047' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\alu_wait_2' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+  created $dff cell `$procdff$4048' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\clear_prefetched_high_word_q' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1325$487'.
+  created $dff cell `$procdff$4049' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\pcpi_insn' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4050' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_lui' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4051' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_auipc' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4052' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_jal' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4053' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_jalr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4054' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_beq' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4055' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_bne' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4056' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_blt' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4057' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_bge' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4058' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_bltu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4059' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_bgeu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4060' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_lb' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4061' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_lh' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4062' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_lw' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4063' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_lbu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4064' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_lhu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4065' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_sb' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4066' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_sh' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4067' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_sw' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4068' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_addi' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4069' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_slti' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4070' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_sltiu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4071' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_xori' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4072' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_ori' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4073' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_andi' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4074' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_slli' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4075' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_srli' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4076' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_srai' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4077' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_add' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4078' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_sub' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4079' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_sll' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4080' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_slt' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4081' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_sltu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4082' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_xor' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4083' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_srl' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4084' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_sra' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4085' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_or' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4086' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_and' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4087' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_rdcycle' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4088' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_rdcycleh' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4089' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_rdinstr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4090' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_rdinstrh' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4091' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_ecall_ebreak' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4092' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_fence' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4093' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_getq' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4094' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_setq' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4095' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_retirq' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4096' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_maskirq' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4097' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_waitirq' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4098' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\instr_timer' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4099' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoded_rd' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4100' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoded_rs1' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4101' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoded_rs2' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4102' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoded_imm' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4103' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\decoded_imm_j' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4104' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\compressed_instr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4105' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_lui_auipc_jal' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4106' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_lb_lh_lw_lbu_lhu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4107' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_slli_srli_srai' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4108' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_jalr_addi_slti_sltiu_xori_ori_andi' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4109' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_sb_sh_sw' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4110' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_sll_srl_sra' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4111' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_lui_auipc_jal_jalr_addi_add_sub' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4112' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_slti_blt_slt' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4113' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_sltiu_bltu_sltu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4114' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_beq_bne_blt_bge_bltu_bgeu' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4115' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_lbu_lhu_lw' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4116' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_alu_reg_imm' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4117' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_alu_reg_reg' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4118' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\is_compare' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+  created $dff cell `$procdff$4119' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_insn_addr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4120' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\q_ascii_instr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4121' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\q_insn_imm' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4122' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\q_insn_opcode' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4123' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\q_insn_rs1' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4124' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\q_insn_rs2' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4125' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\q_insn_rd' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4126' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_next' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4127' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\dbg_valid_insn' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4128' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cached_ascii_instr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4129' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cached_insn_imm' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4130' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cached_insn_opcode' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4131' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cached_insn_rs1' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4132' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cached_insn_rs2' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4133' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\cached_insn_rd' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+  created $dff cell `$procdff$4134' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_valid' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4135' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_instr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4136' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_addr' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4137' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_wdata' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4138' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_wstrb' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4139' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_state' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4140' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_la_secondword' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4141' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\prefetched_high_word' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4142' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_16bit_buffer' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+  created $dff cell `$procdff$4143' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\next_insn_opcode' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:462$90'.
+  created $dff cell `$procdff$4144' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_rdata_q' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:462$90'.
+  created $dff cell `$procdff$4145' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\mem_la_firstword_reg' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:422$82'.
+  created $dff cell `$procdff$4146' with positive edge clock.
+Creating register for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\last_mem_valid' using process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:422$82'.
+  created $dff cell `$procdff$4147' with positive edge clock.
+Creating register for signal `\cov_top.\resetn' using process `\cov_top.$proc$cov_top.v:16$5'.
+  created $dff cell `$procdff$4148' with positive edge clock.
+
+4.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\picorv32_regs.$proc$picorv32_fv.v:82$968'.
+Removing empty process `picorv32_regs.$proc$picorv32_fv.v:82$968'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2249$966'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2246$965'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2245$964'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1271$953'.
+Found and cleaned up 3 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2251$936'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2251$936'.
+Found and cleaned up 10 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2225$923'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2225$923'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2212$913'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2149$733'.
+Found and cleaned up 58 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1434$521'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1419$507'.
+Found and cleaned up 2 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1341$493'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1341$493'.
+Found and cleaned up 2 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1327$488'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1327$488'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1325$487'.
+Found and cleaned up 2 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1281$465'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1281$465'.
+Found and cleaned up 8 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1218$453'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:1218$453'.
+Found and cleaned up 22 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:890$190'.
+Found and cleaned up 3 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:841$188'.
+Found and cleaned up 5 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:810$184'.
+Found and cleaned up 48 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:733$183'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:733$183'.
+Found and cleaned up 16 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:597$142'.
+Found and cleaned up 6 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:578$119'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:578$119'.
+Found and cleaned up 19 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:462$90'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:462$90'.
+Found and cleaned up 3 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:433$87'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:433$87'.
+Found and cleaned up 2 empty switches in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:422$82'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:422$82'.
+Found and cleaned up 1 empty switch in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:357$8'.
+Removing empty process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:357$8'.
+Removing empty process `cov_top.$proc$cov_top.v:15$6'.
+Removing empty process `cov_top.$proc$cov_top.v:16$5'.
+Cleaned up 211 empty switches.
+
+4.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module picorv32_regs.
+Optimizing module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+<suppressed ~860 debug messages>
+Optimizing module cov_top.
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module picorv32_regs.
+Optimizing module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Optimizing module cov_top.
+
+4.6. Executing CHECK pass (checking for obvious problems).
+Checking module picorv32_regs...
+Checking module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32...
+Checking module cov_top...
+Found and reported 0 problems.
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \picorv32_regs..
+Finding unused cells or wires in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+Finding unused cells or wires in module \cov_top..
+Removed 239 unused cells and 1862 unused wires.
+<suppressed ~263 debug messages>
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module picorv32_regs.
+Optimizing module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Optimizing module cov_top.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\picorv32_regs'.
+Computing hashes of 9 cells of `\picorv32_regs'.
+Finding duplicate cells in `\picorv32_regs'.
+Finding identical cells in module `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1768 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1320 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1295 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1288 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+<suppressed ~1440 debug messages>
+Finding identical cells in module `\cov_top'.
+Computing hashes of 2 cells of `\cov_top'.
+Finding duplicate cells in `\cov_top'.
+Removed a total of 480 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \picorv32_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/8 on $pmux $procmux$1784.
+    dead port 2/8 on $pmux $procmux$1784.
+    dead port 3/8 on $pmux $procmux$1784.
+    dead port 4/8 on $pmux $procmux$1784.
+    dead port 5/8 on $pmux $procmux$1784.
+    dead port 4/12 on $pmux $procmux$1695.
+    dead port 5/12 on $pmux $procmux$1695.
+    dead port 6/12 on $pmux $procmux$1695.
+    dead port 7/12 on $pmux $procmux$1695.
+    dead port 8/12 on $pmux $procmux$1695.
+    dead port 4/11 on $pmux $procmux$2508.
+    dead port 5/11 on $pmux $procmux$2508.
+    dead port 6/11 on $pmux $procmux$2508.
+    dead port 7/11 on $pmux $procmux$2508.
+    dead port 8/11 on $pmux $procmux$2508.
+    dead port 2/2 on $mux $procmux$1553.
+    dead port 2/2 on $mux $procmux$1540.
+    dead port 2/2 on $mux $procmux$1527.
+    dead port 1/3 on $pmux $procmux$1495.
+    dead port 2/2 on $mux $procmux$1436.
+    dead port 2/2 on $mux $procmux$1433.
+    dead port 2/2 on $mux $procmux$1428.
+    dead port 2/2 on $mux $procmux$1265.
+    dead port 2/2 on $mux $procmux$1262.
+    dead port 2/2 on $mux $procmux$1260.
+    dead port 2/2 on $mux $procmux$1199.
+    dead port 2/2 on $mux $procmux$1196.
+    dead port 2/2 on $mux $procmux$1194.
+    dead port 2/2 on $mux $procmux$1186.
+    dead port 2/2 on $mux $procmux$1183.
+    dead port 2/2 on $mux $procmux$1174.
+    dead port 2/2 on $mux $procmux$1171.
+    dead port 2/2 on $mux $procmux$1147.
+    dead port 2/2 on $mux $procmux$1144.
+    dead port 2/2 on $mux $procmux$1137.
+    dead port 2/2 on $mux $procmux$1125.
+    dead port 2/2 on $mux $procmux$1122.
+    dead port 2/2 on $mux $procmux$1101.
+    dead port 2/2 on $mux $procmux$1095.
+    dead port 2/2 on $mux $procmux$1093.
+    dead port 2/2 on $mux $procmux$1086.
+    dead port 2/2 on $mux $procmux$1080.
+    dead port 2/2 on $mux $procmux$1078.
+    dead port 2/2 on $mux $procmux$1068.
+    dead port 2/2 on $mux $procmux$3296.
+    dead port 4/12 on $pmux $procmux$2322.
+    dead port 5/12 on $pmux $procmux$2322.
+    dead port 6/12 on $pmux $procmux$2322.
+    dead port 7/12 on $pmux $procmux$2322.
+    dead port 8/12 on $pmux $procmux$2322.
+    dead port 2/2 on $mux $procmux$3302.
+    dead port 2/2 on $mux $procmux$3933.
+    dead port 2/2 on $mux $procmux$3940.
+    dead port 2/2 on $mux $procmux$3968.
+    dead port 2/2 on $mux $procmux$3308.
+    dead port 2/2 on $mux $procmux$3973.
+    dead port 2/2 on $mux $procmux$3320.
+    dead port 4/11 on $pmux $procmux$2242.
+    dead port 5/11 on $pmux $procmux$2242.
+    dead port 6/11 on $pmux $procmux$2242.
+    dead port 7/11 on $pmux $procmux$2242.
+    dead port 8/11 on $pmux $procmux$2242.
+    dead port 2/2 on $mux $procmux$3326.
+    dead port 4/11 on $pmux $procmux$1828.
+    dead port 5/11 on $pmux $procmux$1828.
+    dead port 6/11 on $pmux $procmux$1828.
+    dead port 7/11 on $pmux $procmux$1828.
+    dead port 8/11 on $pmux $procmux$1828.
+    dead port 1/8 on $pmux $procmux$2560.
+    dead port 2/8 on $pmux $procmux$2560.
+    dead port 3/8 on $pmux $procmux$2560.
+    dead port 4/8 on $pmux $procmux$2560.
+    dead port 5/8 on $pmux $procmux$2560.
+    dead port 4/11 on $pmux $procmux$2192.
+    dead port 5/11 on $pmux $procmux$2192.
+    dead port 6/11 on $pmux $procmux$2192.
+    dead port 7/11 on $pmux $procmux$2192.
+    dead port 8/11 on $pmux $procmux$2192.
+    dead port 1/8 on $pmux $procmux$2725.
+    dead port 2/8 on $pmux $procmux$2725.
+    dead port 2/2 on $mux $procmux$2710.
+    dead port 4/12 on $pmux $procmux$2122.
+    dead port 5/12 on $pmux $procmux$2122.
+    dead port 6/12 on $pmux $procmux$2122.
+    dead port 7/12 on $pmux $procmux$2122.
+    dead port 8/12 on $pmux $procmux$2122.
+    dead port 1/5 on $pmux $procmux$2705.
+    dead port 2/5 on $pmux $procmux$2705.
+    dead port 2/2 on $mux $procmux$2701.
+    dead port 1/5 on $pmux $procmux$2696.
+    dead port 2/5 on $pmux $procmux$2696.
+    dead port 1/8 on $pmux $procmux$2035.
+    dead port 2/8 on $pmux $procmux$2035.
+    dead port 3/8 on $pmux $procmux$2035.
+    dead port 4/8 on $pmux $procmux$2035.
+    dead port 5/8 on $pmux $procmux$2035.
+Running muxtree optimizer on module \cov_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 96 multiplexer ports.
+<suppressed ~1215 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \picorv32_regs.
+    Consolidated identical input bits for $mux cell $procmux$981:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0]
+      New connections: $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [31:1] = { $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] $0$memwr$\regs$picorv32_fv.v:83$967_EN[31:0]$971 [0] }
+  Optimizing cells in module \picorv32_regs.
+  Optimizing cells in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+    New ctrl vector for $pmux cell $procmux$3833: { $procmux$2787_CMP $auto$opt_reduce.cc:137:opt_pmux$4151 $procmux$2795_CMP $procmux$2801_CMP }
+    New ctrl vector for $pmux cell $procmux$1695: $auto$opt_reduce.cc:137:opt_pmux$4153
+    New ctrl vector for $pmux cell $procmux$2786: { $auto$opt_reduce.cc:137:opt_pmux$4155 $procmux$2795_CMP $procmux$2801_CMP $procmux$2802_CMP }
+    New ctrl vector for $pmux cell $procmux$3252: $auto$opt_reduce.cc:137:opt_pmux$4157
+    New ctrl vector for $pmux cell $procmux$2508: { $auto$opt_reduce.cc:137:opt_pmux$4161 $auto$opt_reduce.cc:137:opt_pmux$4159 }
+    New ctrl vector for $pmux cell $procmux$3860: { $auto$opt_reduce.cc:137:opt_pmux$4163 $procmux$2802_CMP }
+    New ctrl vector for $pmux cell $procmux$1543: { $auto$opt_reduce.cc:137:opt_pmux$4165 $procmux$2301_CMP }
+    New ctrl vector for $pmux cell $procmux$2872: { $auto$opt_reduce.cc:137:opt_pmux$4167 $procmux$2795_CMP $procmux$2801_CMP $procmux$2802_CMP }
+    New ctrl vector for $pmux cell $procmux$1530: { $procmux$2531_CMP $auto$opt_reduce.cc:137:opt_pmux$4169 }
+    New ctrl vector for $pmux cell $procmux$1517: { $auto$opt_reduce.cc:137:opt_pmux$4171 $procmux$2538_CMP }
+    New ctrl vector for $pmux cell $procmux$2938: { $procmux$2795_CMP $procmux$2801_CMP $auto$opt_reduce.cc:137:opt_pmux$4173 }
+    New ctrl vector for $pmux cell $procmux$1764: { $procmux$2531_CMP $procmux$2555_CMP $procmux$2301_CMP $procmux$2647_CMP $procmux$2686_CMP }
+    New ctrl vector for $pmux cell $procmux$3873: $auto$opt_reduce.cc:137:opt_pmux$4175
+    New ctrl vector for $pmux cell $procmux$2322: { $auto$opt_reduce.cc:137:opt_pmux$4179 $auto$opt_reduce.cc:137:opt_pmux$4177 $logic_and$picorv32_fv.v:1728$606_Y \instr_trap }
+    New ctrl vector for $pmux cell $procmux$3899: { $auto$opt_reduce.cc:137:opt_pmux$4183 $procmux$2795_CMP $procmux$2801_CMP $auto$opt_reduce.cc:137:opt_pmux$4181 }
+    New ctrl vector for $pmux cell $procmux$2959: $auto$opt_reduce.cc:137:opt_pmux$4185
+    New ctrl vector for $pmux cell $procmux$3918: { $auto$opt_reduce.cc:137:opt_pmux$4187 $procmux$2802_CMP }
+    New ctrl vector for $pmux cell $procmux$2296: { $procmux$2555_CMP $procmux$2647_CMP $procmux$2686_CMP $procmux$2690_CMP }
+    New ctrl vector for $pmux cell $procmux$2890: { $auto$opt_reduce.cc:137:opt_pmux$4189 $procmux$2802_CMP }
+    New ctrl vector for $pmux cell $procmux$2274: $auto$opt_reduce.cc:137:opt_pmux$4191
+    New ctrl vector for $pmux cell $procmux$3818: { $auto$opt_reduce.cc:137:opt_pmux$4193 $procmux$2795_CMP $procmux$2802_CMP }
+    New ctrl vector for $pmux cell $procmux$3712: { $auto$opt_reduce.cc:137:opt_pmux$4195 $procmux$2795_CMP }
+    New ctrl vector for $pmux cell $procmux$2242: $auto$opt_reduce.cc:137:opt_pmux$4197
+    New ctrl vector for $pmux cell $procmux$3783: { $procmux$2795_CMP $procmux$2801_CMP $auto$opt_reduce.cc:137:opt_pmux$4199 }
+    New ctrl vector for $pmux cell $procmux$2804: $auto$opt_reduce.cc:137:opt_pmux$4201
+    New ctrl vector for $pmux cell $procmux$1828: { $auto$opt_reduce.cc:137:opt_pmux$4203 \is_slli_srli_srai }
+    New ctrl vector for $pmux cell $procmux$2224: $auto$opt_reduce.cc:137:opt_pmux$4205
+    New ctrl vector for $pmux cell $procmux$2192: $auto$opt_reduce.cc:137:opt_pmux$4207
+    New ctrl vector for $pmux cell $procmux$3727: { $auto$opt_reduce.cc:137:opt_pmux$4209 $procmux$2795_CMP }
+    New ctrl vector for $pmux cell $procmux$3080: { $procmux$2795_CMP $procmux$2801_CMP $auto$opt_reduce.cc:137:opt_pmux$4211 $procmux$3254_CMP }
+    New ctrl vector for $pmux cell $procmux$3092: $auto$opt_reduce.cc:137:opt_pmux$4213
+    New ctrl vector for $pmux cell $procmux$2122: { $auto$opt_reduce.cc:137:opt_pmux$4215 \is_slli_srli_srai $logic_and$picorv32_fv.v:1728$606_Y \is_rdcycle_rdcycleh_rdinstr_rdinstrh \instr_trap }
+    New ctrl vector for $pmux cell $procmux$3745: $auto$opt_reduce.cc:137:opt_pmux$4217
+    New ctrl vector for $pmux cell $procmux$2696: $auto$opt_reduce.cc:137:opt_pmux$4219
+    New ctrl vector for $pmux cell $procmux$3758: $auto$opt_reduce.cc:137:opt_pmux$4221
+    New ctrl vector for $pmux cell $procmux$2012: { $auto$opt_reduce.cc:137:opt_pmux$4223 $procmux$2301_CMP $procmux$2647_CMP $procmux$2686_CMP $procmux$2690_CMP }
+    New ctrl vector for $pmux cell $procmux$1969: { $procmux$2301_CMP $procmux$2690_CMP }
+    New ctrl vector for $pmux cell $procmux$1872: { $procmux$2301_CMP $procmux$2690_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$4152: { $logic_and$picorv32_fv.v:1728$606_Y \is_jalr_addi_slti_sltiu_xori_ori_andi \is_slli_srli_srai \is_lui_auipc_jal \instr_trap \instr_rdinstrh \instr_rdinstr \instr_rdcycleh \instr_rdcycle }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$4158: { $logic_and$picorv32_fv.v:1728$606_Y \is_slli_srli_srai \instr_rdinstrh \instr_rdinstr \instr_rdcycleh \instr_rdcycle }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$4176: { \is_slli_srli_srai \instr_rdinstrh \instr_rdinstr \instr_rdcycleh \instr_rdcycle }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$4190: { \is_lui_auipc_jal \instr_rdinstrh \instr_rdinstr \instr_rdcycleh \instr_rdcycle }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$4196: { $logic_and$picorv32_fv.v:1728$606_Y \is_jalr_addi_slti_sltiu_xori_ori_andi \is_slli_srli_srai \is_lui_auipc_jal \instr_rdinstrh \instr_rdinstr \instr_rdcycleh \instr_rdcycle }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$4202: { $logic_and$picorv32_fv.v:1728$606_Y \is_jalr_addi_slti_sltiu_xori_ori_andi \is_lui_auipc_jal \instr_rdinstrh \instr_rdinstr \instr_rdcycleh \instr_rdcycle }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$4204: { \is_lui_auipc_jal \instr_rdinstrh \instr_rdinstr \instr_rdcycleh \instr_rdcycle }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$4206: { $logic_and$picorv32_fv.v:1728$606_Y \is_jalr_addi_slti_sltiu_xori_ori_andi \is_slli_srli_srai \is_lui_auipc_jal \instr_rdinstrh \instr_rdinstr \instr_rdcycleh \instr_rdcycle }
+  Optimizing cells in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+  Optimizing cells in module \cov_top.
+Performed a total of 58 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\picorv32_regs'.
+Computing hashes of 9 cells of `\picorv32_regs'.
+Finding duplicate cells in `\picorv32_regs'.
+Finding identical cells in module `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1275 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1230 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1219 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1218 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+<suppressed ~171 debug messages>
+Finding identical cells in module `\cov_top'.
+Computing hashes of 2 cells of `\cov_top'.
+Finding duplicate cells in `\cov_top'.
+Removed a total of 57 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \picorv32_regs..
+Finding unused cells or wires in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+Finding unused cells or wires in module \cov_top..
+Removed 14 unused cells and 600 unused wires.
+<suppressed ~19 debug messages>
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module picorv32_regs.
+Optimizing module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Optimizing module cov_top.
+
+4.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \picorv32_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \cov_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~1105 debug messages>
+
+4.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \picorv32_regs.
+  Optimizing cells in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+    New ctrl vector for $pmux cell $procmux$1634: $auto$opt_reduce.cc:137:opt_pmux$4225
+    New ctrl vector for $pmux cell $procmux$1651: { $auto$opt_reduce.cc:137:opt_pmux$4227 $eq$picorv32_fv.v:1224$458_Y }
+    New ctrl vector for $pmux cell $procmux$2974: $auto$opt_reduce.cc:137:opt_pmux$4229
+    New ctrl vector for $pmux cell $procmux$2081: { $auto$opt_reduce.cc:137:opt_pmux$4231 $eq$picorv32_fv.v:1225$459_Y $eq$picorv32_fv.v:1224$458_Y $eq$picorv32_fv.v:1223$457_Y $eq$picorv32_fv.v:1222$456_Y $eq$picorv32_fv.v:1221$455_Y }
+    New ctrl vector for $pmux cell $procmux$3756: { $auto$opt_reduce.cc:137:opt_pmux$4233 $eq$picorv32_fv.v:2160$761_Y }
+    New ctrl vector for $pmux cell $procmux$2646: $auto$opt_reduce.cc:137:opt_pmux$4235
+  Optimizing cells in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+  Optimizing cells in module \cov_top.
+Performed a total of 6 changes.
+
+4.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\picorv32_regs'.
+Computing hashes of 9 cells of `\picorv32_regs'.
+Finding duplicate cells in `\picorv32_regs'.
+Finding identical cells in module `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1210 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1207 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `\cov_top'.
+Computing hashes of 2 cells of `\cov_top'.
+Finding duplicate cells in `\cov_top'.
+Removed a total of 3 cells.
+
+4.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \picorv32_regs..
+Finding unused cells or wires in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+Finding unused cells or wires in module \cov_top..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+4.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module picorv32_regs.
+Optimizing module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Optimizing module cov_top.
+
+4.8.14. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.15. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \picorv32_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \cov_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~1071 debug messages>
+
+4.8.16. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \picorv32_regs.
+  Optimizing cells in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+  Optimizing cells in module \cov_top.
+Performed a total of 0 changes.
+
+4.8.17. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\picorv32_regs'.
+Computing hashes of 9 cells of `\picorv32_regs'.
+Finding duplicate cells in `\picorv32_regs'.
+Finding identical cells in module `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1207 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding identical cells in module `\cov_top'.
+Computing hashes of 2 cells of `\cov_top'.
+Finding duplicate cells in `\cov_top'.
+Removed a total of 0 cells.
+
+4.8.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \picorv32_regs..
+Finding unused cells or wires in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+Finding unused cells or wires in module \cov_top..
+
+4.8.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module picorv32_regs.
+Optimizing module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Optimizing module cov_top.
+
+4.8.20. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 3 bits (of 4) from port A of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$shl$picorv32_fv.v:451$89 ($shl).
+Removed top 1 bits (of 2) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:510$96 ($eq).
+Removed top 1 bits (of 2) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:520$100 ($eq).
+Removed top 1 bits (of 7) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ternary$picorv32_fv.v:523$104 ($mux).
+Removed top 30 bits (of 32) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ternary$picorv32_fv.v:649$173 ($mux).
+Removed top 1 bits (of 7) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:899$198 ($eq).
+Removed top 2 bits (of 7) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:900$199 ($eq).
+Removed top 5 bits (of 7) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:907$213 ($eq).
+Removed top 1 bits (of 7) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:908$214 ($eq).
+Removed top 2 bits (of 7) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:909$215 ($eq).
+Removed top 1 bits (of 7) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:910$216 ($eq).
+Removed top 3 bits (of 5) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:972$235 ($eq).
+Removed top 1 bits (of 3) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:995$244 ($eq).
+Removed top 28 bits (of 32) from port A of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:999$247 ($add).
+Removed top 27 bits (of 32) from port Y of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:999$247 ($add).
+Removed top 28 bits (of 32) from port A of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:1012$249 ($add).
+Removed top 27 bits (of 32) from port Y of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:1012$249 ($add).
+Removed top 3 bits (of 7) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:1120$396 ($eq).
+Removed top 1 bits (of 3) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:1136$432 ($eq).
+Removed top 1 bits (of 3) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:1135$433 ($eq).
+Removed top 1 bits (of 7) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:1145$439 ($eq).
+Removed top 2 bits (of 3) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$eq$picorv32_fv.v:1143$444 ($eq).
+Removed top 29 bits (of 32) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ternary$picorv32_fv.v:1349$495 ($mux).
+Removed top 29 bits (of 32) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:1349$496 ($add).
+Removed top 31 bits (of 32) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1458$526 ($sub).
+Removed top 28 bits (of 32) from port Y of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1458$526 ($sub).
+Removed top 31 bits (of 32) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:1465$528 ($add).
+Removed top 29 bits (of 32) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ternary$picorv32_fv.v:1592$579 ($mux).
+Removed top 29 bits (of 32) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:1592$580 ($add).
+Removed top 31 bits (of 32) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:1596$581 ($add).
+Removed top 29 bits (of 32) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ge$picorv32_fv.v:1867$635 ($ge).
+Removed top 29 bits (of 32) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1874$643 ($sub).
+Removed top 27 bits (of 32) from port Y of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1874$643 ($sub).
+Removed top 31 bits (of 32) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1882$650 ($sub).
+Removed top 27 bits (of 32) from port Y of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1882$650 ($sub).
+Removed top 4 bits (of 8) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2118 ($pmux).
+Removed top 4 bits (of 8) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2301_CMP0 ($eq).
+Removed top 7 bits (of 8) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2531_CMP0 ($eq).
+Removed top 6 bits (of 8) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2538_CMP0 ($eq).
+Removed top 5 bits (of 8) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2555_CMP0 ($eq).
+Removed top 3 bits (of 8) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2647_CMP0 ($eq).
+Removed top 2 bits (of 8) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2686_CMP0 ($eq).
+Removed top 1 bits (of 8) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2690_CMP0 ($eq).
+Removed top 97 bits (of 128) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2763 ($mux).
+Removed top 1 bits (of 3) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2801_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2803_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2806_CMP0 ($eq).
+Removed top 2 bits (of 4) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2864 ($mux).
+Removed top 2 bits (of 3) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$3254_CMP0 ($eq).
+Removed top 41 bits (of 64) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$3510 ($mux).
+Removed top 1 bits (of 2) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$3594_CMP0 ($eq).
+Removed top 2 bits (of 6) from mux cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$3912 ($mux).
+Removed top 1 bits (of 2) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$3931_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$3941_CMP0 ($eq).
+Removed top 27 bits (of 32) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1882$650_Y.
+Removed top 27 bits (of 32) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1874$643_Y.
+Removed top 29 bits (of 32) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ternary$picorv32_fv.v:1592$579_Y.
+Removed top 28 bits (of 32) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$sub$picorv32_fv.v:1458$526_Y.
+Removed top 29 bits (of 32) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ternary$picorv32_fv.v:1349$495_Y.
+Removed top 97 bits (of 128) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$1\dbg_ascii_state[127:0].
+Removed top 2 bits (of 4) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2864_Y.
+Removed top 27 bits (of 32) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:1007$248_Y.
+Removed top 27 bits (of 32) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$add$picorv32_fv.v:940$229_Y.
+Removed top 41 bits (of 64) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$1\new_ascii_instr[63:0].
+Removed top 30 bits (of 32) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ternary$picorv32_fv.v:649$173_Y.
+Removed top 1 bits (of 7) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$ternary$picorv32_fv.v:523$104_Y.
+Removed top 4 bits (of 8) from wire $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$procmux$2118_Y.
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \picorv32_regs..
+Finding unused cells or wires in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+Finding unused cells or wires in module \cov_top..
+Removed 0 unused cells and 13 unused wires.
+<suppressed ~1 debug messages>
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module picorv32_regs.
+Optimizing module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.
+Optimizing module cov_top.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\picorv32_regs'.
+Computing hashes of 7 cells of `\picorv32_regs'.
+Finding duplicate cells in `\picorv32_regs'.
+Finding identical cells in module `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Computing hashes of 1207 cells of `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding duplicate cells in `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32'.
+Finding identical cells in module `\cov_top'.
+Computing hashes of 2 cells of `\cov_top'.
+Finding duplicate cells in `\cov_top'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \picorv32_regs..
+Finding unused cells or wires in module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32..
+Finding unused cells or wires in module \cov_top..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Executing SORT pass.
+
+4.14. Printing statistics.
+
+=== $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1201 wires
+    10662 wire bits
+      256 public wires
+     2324 public wire bits
+       27 ports
+      409 port bits
+     1206 cells
+       11   $add
+        2   $and
+       63   $check
+      142   $dff
+       64   $eq
+        1   $ge
+        1   $initstate
+      149   $logic_and
+       47   $logic_not
+       36   $logic_or
+        2   $lt
+      552   $mux
+        2   $ne
+        2   $not
+        1   $or
+       81   $pmux
+        3   $reduce_and
+        7   $reduce_bool
+       34   $reduce_or
+        1   $shl
+        4   $sub
+        1   $xor
+        1 submodules
+        1   picorv32_regs
+
+=== cov_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+      302 wire bits
+       20 public wires
+      302 public wire bits
+        8 ports
+      101 port bits
+        1 cells
+        1   $dff
+        1 submodules
+        1   $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32
+
+=== picorv32_regs ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+      200 wire bits
+        8 public wires
+      116 public wire bits
+        8 ports
+      116 port bits
+        7 cells
+        1   $mem_v2
+        3   $mux
+        3   $not
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     1214 cov_top
+     1206 $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32
+        7   picorv32_regs
+
+        +----------Count including submodules.
+        | 
+     1235 wires
+    11164 wire bits
+      284 public wires
+     2742 public wire bits
+       43 ports
+      626 port bits
+        - memories
+        - memory bits
+        - processes
+     1214 cells
+       11   $add
+        2   $and
+       63   $check
+      143   $dff
+       64   $eq
+        1   $ge
+        1   $initstate
+      149   $logic_and
+       47   $logic_not
+       36   $logic_or
+        2   $lt
+        1   $mem_v2
+      555   $mux
+        2   $ne
+        5   $not
+        1   $or
+       81   $pmux
+        3   $reduce_and
+        7   $reduce_bool
+       34   $reduce_or
+        1   $shl
+        4   $sub
+        1   $xor
+        1 submodules
+        1   $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32
+
+4.15. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32...
+Checking module cov_top...
+Checking module picorv32_regs...
+Found and reported 0 problems.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `cov_top'. Setting top module to cov_top.
+
+5.1. Analyzing design hierarchy..
+Top module:  \cov_top
+Used module:     $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32
+Used module:         \picorv32_regs
+
+5.2. Analyzing design hierarchy..
+Top module:  \cov_top
+Used module:     $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32
+Used module:         \picorv32_regs
+Removed 0 unused modules.
+Module $paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32 directly or indirectly contains formal properties -> setting "keep" attribute.
+Module cov_top directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+Warnings: 1 unique messages, 1 total
+End of script. Logfile hash: a069d9415a, time: 0.22s, user: 0.22s, system: 0.01s, MEM: 36.18 MB peak
+Yosys 0.69+260 (git sha1 dcd59343b, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 20% 6x opt_clean (0 sec), 17% 2x hierarchy (0 sec), ...

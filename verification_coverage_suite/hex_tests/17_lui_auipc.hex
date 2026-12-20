@@ -1,0 +1,38 @@
+// Test 17: Comprehensive LUI and AUIPC Testing
+// Upper immediate instructions with various patterns
+
+// LUI - Load Upper Immediate
+12345137  // lui x2, 0x12345      # x2 = 0x12345000
+fedcb1b7  // lui x3, 0xfedcb      # x3 = 0xFEDCB000
+000012b7  // lui x5, 0x00001      # x5 = 0x00001000
+fffff337  // lui x6, 0xfffff      # x6 = 0xFFFFF000
+
+// AUIPC - Add Upper Immediate to PC
+123453b7  // auipc x7, 0x12345    # x7 = PC + 0x12345000
+00000417  // auipc x8, 0          # x8 = PC (get current PC)
+00001497  // auipc x9, 1          # x9 = PC + 0x1000
+fffff517  // auipc x10, 0xfffff   # x10 = PC + 0xFFFFF000
+
+// Combine LUI with immediate for full 32-bit value
+123455b7  // lui x11, 0x12345     # x11 = 0x12345000
+67858593  // addi x11, x11, 0x678 # x11 = 0x12345678
+
+// AUIPC for PC-relative addressing
+00000617  // auipc x12, 0         # Get PC
+01060613  // addi x12, x12, 16    # x12 = PC + 16
+
+// LUI with all patterns
+00000637  // lui x12, 0           # x12 = 0
+800006b7  // lui x13, 0x80000     # x13 = 0x80000000 (sign bit)
+7ffff737  // lui x14, 0x7ffff     # x14 = 0x7FFFF000
+
+// AUIPC chain
+000007b7  // auipc x15, 0         # x15 = PC
+00001837  // auipc x16, 1         # x16 = PC + 0x1000
+000018b7  // auipc x17, 1         # x17 = PC + 0x1000
+
+// LUI to x0 (discard result)
+12345037  // lui x0, 0x12345      # No effect
+
+00000000  // nop
+00000013  // nop

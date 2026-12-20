@@ -1,0 +1,42 @@
+// Test 13: Trap Handling - Illegal Instructions and System Calls
+// Tests trap, EBREAK, ECALL, illegal opcodes
+
+// Valid instructions first
+00100093  // addi x1, x0, 1
+00200113  // addi x2, x0, 2
+00208233  // add x4, x1, x2
+
+// EBREAK instruction (debugger breakpoint)
+00100073  // ebreak               # System call - breakpoint
+
+// More valid code after trap
+00300293  // addi x5, x0, 3
+00400313  // addi x6, x0, 4
+
+// ECALL instruction (environment call)
+00000073  // ecall                # System call - environment
+
+// More operations
+00500393  // addi x7, x0, 5
+00600413  // addi x8, x0, 6
+
+// FENCE instruction (memory ordering)
+0ff0000f  // fence iorw, iorw     # Full fence
+
+// Continue execution
+00700493  // addi x9, x0, 7
+00800513  // addi x10, x0, 8
+
+// Another EBREAK
+00100073  // ebreak
+
+// Illegal instruction (reserved opcode pattern)
+// Note: Depending on CATCH_ILLINSN, this may trap
+0000000b  // Illegal (custom-0 with invalid fields)
+
+// Try to continue
+00900593  // addi x11, x0, 9
+
+00000000  // nop
+00000000  // nop
+00000013  // nop

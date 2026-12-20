@@ -1,0 +1,115 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+260 (git sha1 dcd59343b, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module $paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32.
+Found 0 SCCs in module cov_top.
+Found 0 SCCs in module picorv32_pcpi_div.
+Found 0 SCCs in module picorv32_pcpi_mul.
+Found 0 SCCs in module picorv32_regs.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32..
+Finding unused cells or wires in module \cov_top..
+Finding unused cells or wires in module \picorv32_pcpi_div..
+Finding unused cells or wires in module \picorv32_pcpi_mul..
+Finding unused cells or wires in module \picorv32_regs..
+Removed 147 unused cells and 147 unused wires.
+<suppressed ~148 debug messages>
+
+7. Executing FORMALFF pass.
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32..
+Finding unused cells or wires in module \cov_top..
+Finding unused cells or wires in module \picorv32_pcpi_div..
+Finding unused cells or wires in module \picorv32_pcpi_mul..
+Finding unused cells or wires in module \picorv32_regs..
+Removed 96 unused cells and 96 unused wires.
+<suppressed ~105 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32...
+Checking module cov_top...
+Checking module picorv32_pcpi_div...
+Checking module picorv32_pcpi_mul...
+Checking module picorv32_regs...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32.
+Optimizing module cov_top.
+Optimizing module picorv32_pcpi_div.
+Optimizing module picorv32_pcpi_mul.
+Optimizing module picorv32_regs.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32'.
+Computing hashes of 1385 cells of `$paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32'.
+Finding duplicate cells in `$paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32'.
+Computing hashes of 1332 cells of `$paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32'.
+Finding duplicate cells in `$paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32'.
+<suppressed ~159 debug messages>
+Finding identical cells in module `\cov_top'.
+Computing hashes of 2 cells of `\cov_top'.
+Finding duplicate cells in `\cov_top'.
+Finding identical cells in module `\picorv32_pcpi_div'.
+Computing hashes of 147 cells of `\picorv32_pcpi_div'.
+Finding duplicate cells in `\picorv32_pcpi_div'.
+Finding identical cells in module `\picorv32_pcpi_mul'.
+Computing hashes of 121 cells of `\picorv32_pcpi_mul'.
+Finding duplicate cells in `\picorv32_pcpi_mul'.
+Finding identical cells in module `\picorv32_regs'.
+Computing hashes of 9 cells of `\picorv32_regs'.
+Finding duplicate cells in `\picorv32_regs'.
+Removed a total of 53 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32..
+Finding unused cells or wires in module \cov_top..
+Finding unused cells or wires in module \picorv32_pcpi_div..
+Finding unused cells or wires in module \picorv32_pcpi_mul..
+Finding unused cells or wires in module \picorv32_regs..
+Removed 137 unused cells and 191 unused wires.
+<suppressed ~141 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32..
+Finding unused cells or wires in module \cov_top..
+Finding unused cells or wires in module \picorv32_pcpi_div..
+Finding unused cells or wires in module \picorv32_pcpi_mul..
+Finding unused cells or wires in module \picorv32_regs..
+Removed 0 unused cells and 47 unused wires.
+<suppressed ~3 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: 95ef402587, time: 0.08s, user: 0.07s, system: 0.01s, MEM: 26.06 MB peak
+Yosys 0.69+260 (git sha1 dcd59343b, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 43% 4x opt_clean (0 sec), 22% 1x check (0 sec), ...

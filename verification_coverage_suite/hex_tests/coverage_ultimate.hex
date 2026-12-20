@@ -1,0 +1,112 @@
+// Ultimate PicoRV32 Coverage Test
+// Target: >80% line coverage
+// Combines: Compressed ISA, PCPI, IRQ, State Machine, Traps
+
+// === Initialization ===
+00004137  // lui x2, 0x4  // sp = 0x4000
+00000093  // addi x1, x0, 0  // x1 = 0
+
+// === State Machine Coverage ===
+00100093  // addi x1, x0, 1
+00200113  // addi x2, x0, 2
+002081b3  // add x3, x1, x2
+00000297  // auipc x5, 0
+00a28293  // addi x5, x5, 10
+0002a303  // lw x6, 0(x5)
+00129383  // lh x7, 1(x5)
+00028403  // lb x8, 0(x5)
+0062a023  // sw x6, 0(x5)
+00729123  // sh x7, 2(x5)
+008281a3  // sb x8, 3(x5)
+00209493  // slli x9, x1, 2
+0020d513  // srli x10, x1, 2
+40205593  // srai x11, x0, 2
+00209633  // sll x12, x1, x2
+0020d6b3  // srl x13, x1, x2
+40215733  // sra x14, x2, x2
+
+// === Compressed Instructions (Quadrant 0) ===
+00001820  // C.ADDI4SPN x8, sp, 64
+20000537  // lui x10, 0x20000
+00004288  // C.LW x9, 0(x10)
+0000c288  // C.SW x9, 0(x10)
+// === Compressed Instructions (Quadrant 1) ===
+00000595  // C.ADDI x11, 5
+00004629  // C.LI x12, 10
+00006101  // C.ADDI16SP 16
+00006685  // C.LUI x13, 1
+00008009  // C.SRLI x8, 2
+0000848d  // C.SRAI x9, 3
+00008911  // C.ANDI x10, 4
+00008c05  // C.SUB x8, x9
+00008c25  // C.XOR x8, x9
+00008c45  // C.OR x8, x9
+00008c65  // C.AND x8, x9
+// === Compressed Instructions (Quadrant 2) ===
+00000412  // C.SLLI x8, 4
+00004482  // C.LWSP x9, 0(sp)
+00008506  // C.MV x10, x1
+00009522  // C.ADD x10, x8
+0000c406  // C.SWSP x1, 0(sp)
+// === Compressed Control Flow ===
+0000a001  // C.J .+2
+00002081  // C.JAL .+16
+00008402  // C.JR x8
+00009482  // C.JALR x9
+0000c001  // C.BEQZ x8, .+2
+0000e481  // C.BNEZ x9, .+16
+
+// === PCPI Co-processor Tests ===
+00003137  // lui x2, 0x3
+07b00513  // addi x10, x0, 123
+1c800593  // addi x11, x0, 456
+02b50633  // mul x12, x10, x11  // PCPI multiply
+02b51633  // mulh x12, x10, x11
+02b52633  // mulhsu x12, x10, x11
+02b53633  // mulhu x12, x10, x11
+3e800513  // addi x10, x0, 1000
+00700593  // addi x11, x0, 7
+02b54633  // div x12, x10, x11  // PCPI divide
+02b55633  // divu x12, x10, x11
+02b56633  // rem x12, x10, x11
+02b57633  // remu x12, x10, x11
+00000513  // addi x10, x0, 0
+fff00593  // addi x11, x0, -1
+02b50633  // mul x12, x10, x11  // multiply by -1
+02b54633  // div x12, x10, x11  // divide by -1
+
+// === IRQ Handling Tests ===
+00004137  // lui x2, 0x4  // sp = 0x4000
+00100093  // addi x1, x0, 1
+0200800b  // getq x0, q2  // read IRQ mask
+0200850b  // setq q2, x1  // enable IRQ bit 0
+0200860b  // getq x4, q2  // verify mask
+00500193  // addi x3, x0, 5
+0200018b  // timer x3, x3  // set timer to 5 cycles
+0200020b  // timer x4, x0  // read timer
+00000297  // auipc x5, 0
+02028293  // addi x5, x5, 32
+0200558b  // setq q0, x5  // save return PC
+0200008b  // getq x1, q0  // read epc
+0200840b  // getq x8, q1  // read status
+00300113  // addi x2, x0, 3
+0060010b  // maskirq x2, x0, x2  // mask IRQ bits
+0200000b  // waitirq  // wait for interrupt
+0020000b  // retirq  // return from interrupt
+00000013  // nop
+00000013  // nop
+
+// === Trap Coverage ===
+ffffffff  // illegal instruction
+00100073  // ebreak
+00000073  // ecall
+00100293  // addi x5, x0, 1
+0002a303  // lw x6, 0(x5)  // misaligned load
+
+// === Test Pass Signal ===
+00100513  // addi x10, x0, 1  // x10 = 1 (PASS)
+ffff0537  // lui x10, 0xffff0
+00152023  // sw x1, 0(x10)  // write to test result address
+
+// Infinite loop
+0000006f  // j . (infinite loop)

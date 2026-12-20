@@ -1,0 +1,45 @@
+// Test 10: Fibonacci Sequence (Algorithmic Test)
+// Tests: Loops, branches, memory, register usage
+// Target coverage: Real program flow, state transitions, backward branches
+
+// Initialize
+00100093  // addi x1, x0, 1       # x1 = fib(1) = 1
+00100113  // addi x2, x0, 1       # x2 = fib(2) = 1
+00a00193  // addi x3, x0, 10      # x3 = counter (10 iterations)
+20000237  // lui  x4, 0x20000     # x4 = result base
+10020213  // addi x4, x4, 256     # x4 = 0x20000100
+
+// Store initial values
+00122023  // sw   x1, 0(x4)       # mem[0] = 1
+00222223  // sw   x2, 4(x4)       # mem[4] = 1
+
+// Loop: compute next Fibonacci
+00208293  // addi x5, x1, 2       # idx = 2 (start index)
+
+// fib_loop:
+00110333  // add  x6, x2, x1      # x6 = fib(n) = fib(n-1) + fib(n-2)
+
+// Shift values
+00010093  // addi x1, x2, 0       # x1 = fib(n-1)
+00030113  // addi x2, x6, 0       # x2 = fib(n)
+
+// Store result (mem[idx*4] = fib(n))
+00229393  // slli x7, x5, 2       # x7 = idx * 4
+00720433  // add  x8, x4, x7      # x8 = base + offset
+00642023  // sw   x6, 0(x8)       # mem[base+idx*4] = fib(n)
+
+// Increment index
+00128293  // addi x5, x5, 1       # idx++
+
+// Loop condition
+fe32cae3  // blt  x5, x3, -12     # if idx < 10, continue
+
+// Read back some values
+00022483  // lw   x9, 0(x4)       # fib(1)
+00422503  // lw   x10, 4(x4)      # fib(2)
+00822583  // lw   x11, 8(x4)      # fib(3)
+01022603  // lw   x12, 16(x4)     # fib(5)
+02022683  // lw   x13, 32(x4)     # fib(9)
+
+// Success
+00100073  // ebreak

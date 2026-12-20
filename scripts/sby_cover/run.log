@@ -1,0 +1,1453 @@
+SBY  3:43:09 [cover_full] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_full'.
+SBY  3:43:09 [cover_full] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_full/src/picorv32_fv.v'.
+SBY  3:43:09 [cover_full] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_full/src/cov_top.v'.
+SBY  3:43:09 [cover_full] engine_0: smtbmc yices
+SBY  3:43:09 [cover_nodual] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nodual'.
+SBY  3:43:09 [cover_nodual] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nodual/src/picorv32_fv.v'.
+SBY  3:43:09 [cover_nodual] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nodual/src/cov_top.v'.
+SBY  3:43:09 [cover_nodual] engine_0: smtbmc yices
+SBY  3:43:09 [cover_norvc] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_norvc'.
+SBY  3:43:09 [cover_norvc] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_norvc/src/picorv32_fv.v'.
+SBY  3:43:09 [cover_norvc] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_norvc/src/cov_top.v'.
+SBY  3:43:09 [cover_norvc] engine_0: smtbmc yices
+SBY  3:43:09 [cover_nopcpi] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nopcpi'.
+SBY  3:43:09 [cover_nopcpi] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nopcpi/src/picorv32_fv.v'.
+SBY  3:43:09 [cover_nopcpi] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_nopcpi/src/cov_top.v'.
+SBY  3:43:09 [cover_nopcpi] engine_0: smtbmc yices
+SBY  3:43:09 [cover_noirq] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_noirq'.
+SBY  3:43:09 [cover_noirq] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_noirq/src/picorv32_fv.v'.
+SBY  3:43:09 [cover_noirq] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_noirq/src/cov_top.v'.
+SBY  3:43:09 [cover_noirq] engine_0: smtbmc yices
+SBY  3:43:09 [cover_noillmis] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_noillmis'.
+SBY  3:43:09 [cover_noillmis] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_noillmis/src/picorv32_fv.v'.
+SBY  3:43:09 [cover_noillmis] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_noillmis/src/cov_top.v'.
+SBY  3:43:09 [cover_noillmis] engine_0: smtbmc yices
+SBY  3:43:09 [cover_twocycle] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_twocycle'.
+SBY  3:43:09 [cover_twocycle] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_twocycle/src/picorv32_fv.v'.
+SBY  3:43:09 [cover_twocycle] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_twocycle/src/cov_top.v'.
+SBY  3:43:09 [cover_twocycle] engine_0: smtbmc yices
+SBY  3:43:09 [cover_twocmp] Removing directory '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_twocmp'.
+SBY  3:43:09 [cover_twocmp] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/build/picorv32_fv.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_twocmp/src/picorv32_fv.v'.
+SBY  3:43:09 [cover_twocmp] Copy '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cov_top.v' to '/home/sandeep/src/agents/picorv32/scripts/sby_cover/cover_twocmp/src/cov_top.v'.
+SBY  3:43:09 [cover_twocmp] engine_0: smtbmc yices
+SBY  3:43:09 [cover_full] base: starting process "cd cover_full/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:43:09 [cover_nodual] base: starting process "cd cover_nodual/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:43:09 [cover_norvc] base: starting process "cd cover_norvc/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:43:09 [cover_nopcpi] base: starting process "cd cover_nopcpi/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:43:09 [cover_nopcpi] base: Warning: Latch inferred for signal `$paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32.\ok' from process `$paramod$c4d425ccb8700dc7fd1aa891328918f2f18be109\picorv32.$proc$picorv32_fv.v:2225$913': $auto$proc_dlatch.cc:559:proc_dlatch$3759
+SBY  3:43:09 [cover_nodual] base: Warning: Latch inferred for signal `$paramod$3719e726bae00ddc405d702a8d0eeafba67ba2fa\picorv32.\ok' from process `$paramod$3719e726bae00ddc405d702a8d0eeafba67ba2fa\picorv32.$proc$picorv32_fv.v:2225$917': $auto$proc_dlatch.cc:559:proc_dlatch$3979
+SBY  3:43:09 [cover_norvc] base: Warning: Latch inferred for signal `$paramod$384f4de5cfaa84053367083c93a1d38c86c23995\picorv32.\ok' from process `$paramod$384f4de5cfaa84053367083c93a1d38c86c23995\picorv32.$proc$picorv32_fv.v:2225$931': $auto$proc_dlatch.cc:559:proc_dlatch$4290
+SBY  3:43:09 [cover_full] base: Warning: Latch inferred for signal `$paramod$64704e8f0f4d32337b75569296aed01acb8ba136\picorv32.\ok' from process `$paramod$64704e8f0f4d32337b75569296aed01acb8ba136\picorv32.$proc$picorv32_fv.v:2225$929': $auto$proc_dlatch.cc:559:proc_dlatch$4288
+SBY  3:43:09 [cover_nopcpi] base: finished (returncode=0)
+SBY  3:43:09 [cover_noirq] base: starting process "cd cover_noirq/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:43:09 [cover_norvc] base: finished (returncode=0)
+SBY  3:43:09 [cover_noillmis] base: starting process "cd cover_noillmis/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:43:09 [cover_nodual] base: finished (returncode=0)
+SBY  3:43:09 [cover_full] base: finished (returncode=0)
+SBY  3:43:09 [cover_twocycle] base: starting process "cd cover_twocycle/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:43:09 [cover_twocmp] base: starting process "cd cover_twocmp/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:43:09 [cover_noirq] base: Warning: Latch inferred for signal `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.\ok' from process `$paramod$d636db04da8dcc89fb8f923bf8e194adfb821394\picorv32.$proc$picorv32_fv.v:2225$923': $auto$proc_dlatch.cc:559:proc_dlatch$3985
+SBY  3:43:09 [cover_noillmis] base: Warning: Latch inferred for signal `$paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32.\ok' from process `$paramod$4b4dea7fd685468ad11c7df51234c9b3e6ef1e24\picorv32.$proc$picorv32_fv.v:2225$922': $auto$proc_dlatch.cc:559:proc_dlatch$4276
+SBY  3:43:09 [cover_twocycle] base: Warning: Latch inferred for signal `$paramod$a31fe66de2a28d53f2d2e7a6385fc93141ba7e3c\picorv32.\ok' from process `$paramod$a31fe66de2a28d53f2d2e7a6385fc93141ba7e3c\picorv32.$proc$picorv32_fv.v:2225$913': $auto$proc_dlatch.cc:559:proc_dlatch$3850
+SBY  3:43:09 [cover_twocmp] base: Warning: Latch inferred for signal `$paramod$bfe7140f1ee175df25fa8498d8019f1a61294b0c\picorv32.\ok' from process `$paramod$bfe7140f1ee175df25fa8498d8019f1a61294b0c\picorv32.$proc$picorv32_fv.v:2225$913': $auto$proc_dlatch.cc:559:proc_dlatch$3850
+SBY  3:43:09 [cover_noirq] base: finished (returncode=0)
+SBY  3:43:09 [cover_nopcpi] prep: starting process "cd cover_nopcpi/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:43:09 [cover_twocycle] base: finished (returncode=0)
+SBY  3:43:09 [cover_twocmp] base: finished (returncode=0)
+SBY  3:43:09 [cover_norvc] prep: starting process "cd cover_norvc/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:43:09 [cover_nodual] prep: starting process "cd cover_nodual/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:43:09 [cover_nopcpi] prep: finished (returncode=0)
+SBY  3:43:09 [cover_full] prep: starting process "cd cover_full/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:43:10 [cover_noillmis] base: finished (returncode=0)
+SBY  3:43:10 [cover_noirq] prep: starting process "cd cover_noirq/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:43:10 [cover_norvc] prep: finished (returncode=0)
+SBY  3:43:10 [cover_twocycle] prep: starting process "cd cover_twocycle/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:43:10 [cover_nodual] prep: finished (returncode=0)
+SBY  3:43:10 [cover_twocmp] prep: starting process "cd cover_twocmp/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:43:10 [cover_noirq] prep: finished (returncode=0)
+SBY  3:43:10 [cover_nopcpi] smt2: starting process "cd cover_nopcpi/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:43:10 [cover_full] prep: finished (returncode=0)
+SBY  3:43:10 [cover_noillmis] prep: starting process "cd cover_noillmis/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:43:10 [cover_twocycle] prep: finished (returncode=0)
+SBY  3:43:10 [cover_norvc] smt2: starting process "cd cover_norvc/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:43:10 [cover_twocmp] prep: finished (returncode=0)
+SBY  3:43:10 [cover_nodual] smt2: starting process "cd cover_nodual/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:43:10 [cover_nopcpi] smt2: finished (returncode=0)
+SBY  3:43:10 [cover_noirq] smt2: starting process "cd cover_noirq/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:43:10 [cover_norvc] smt2: finished (returncode=0)
+SBY  3:43:10 [cover_full] smt2: starting process "cd cover_full/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:43:10 [cover_nodual] smt2: finished (returncode=0)
+SBY  3:43:10 [cover_twocycle] smt2: starting process "cd cover_twocycle/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:43:10 [cover_noirq] smt2: finished (returncode=0)
+SBY  3:43:10 [cover_twocmp] smt2: starting process "cd cover_twocmp/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:43:10 [cover_full] smt2: finished (returncode=0)
+SBY  3:43:10 [cover_nopcpi] engine_0: starting process "cd cover_nopcpi; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:43:10 [cover_twocycle] smt2: finished (returncode=0)
+SBY  3:43:10 [cover_norvc] engine_0: starting process "cd cover_norvc; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:43:10 [cover_noillmis] prep: finished (returncode=0)
+SBY  3:43:10 [cover_nodual] engine_0: starting process "cd cover_nodual; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:43:10 [cover_twocmp] smt2: finished (returncode=0)
+SBY  3:43:10 [cover_noirq] engine_0: starting process "cd cover_noirq; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Solver: yices
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Solver: yices
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Solver: yices
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Solver: yices
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1393_singleport_rs_x0
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1384_dualport_rs1_x0
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1384_dualport_rs1_x0
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1393_singleport_rs_x0
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1020_slli_bit12_set
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 6 at cov_top.cpu: L1640_ebreak_irq_masked
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b2
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1020_slli_bit12_set
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Reached cover statement in step 6 at cov_top.cpu: L1640_ebreak_irq_masked
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1970_misal_insn_trap
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1972_misal_insn_masked
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b4
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b2
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b3
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1827_plain_exec
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1970_misal_insn_trap
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1972_misal_insn_masked
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b4
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b4
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b5
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b3
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1827_plain_exec
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 9 at cov_top.cpu: L1578_irqstate0_noq
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_imm_b4
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b4
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_reserved_zero
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  3:43:10 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b5
+SBY  3:43:10 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  3:43:10 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  3:43:10 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L984_srli_bit12_set
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 10 at cov_top.cpu: L1578_irqstate1_noq
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_imm_b4
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:00  Reached cover statement in step 10 at cov_top.cpu: L1640_ebreak_irq_taken
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Reached cover statement in step 6 at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_reserved_zero
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 10 at cov_top.cpu: L1640_ebreak_irq_taken
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Reached cover statement in step 10 at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Reached cover statement in step 7 at cov_top.cpu: L1827_plain_exec
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 4..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Reached cover statement in step 4 at cov_top.cpu: L984_srli_bit12_set
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 7..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 4..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 8..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 5..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 9..
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Reached cover statement in step 11 at cov_top.cpu: L1972_misal_insn_irq
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 6..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Reached cover statement in step 11 at cov_top.cpu: L1972_misal_insn_irq
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 7..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Reached cover statement in step 7 at cov_top.cpu: L1827_plain_exec
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 7..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 13..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 8..
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 9..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Reached cover statement in step 12 at cov_top.cpu: L1957_misal_data_irq
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Reached cover statement in step 9 at cov_top.cpu: L1578_irqstate0_noq
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Reached cover statement in step 12 at cov_top.cpu: L1957_misal_data_irq
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY  3:43:11 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 14..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 9..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 13..
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 14..
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Reached cover statement in step 10 at cov_top.cpu: L1578_irqstate1_noq
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Reached cover statement in step 14 at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY  3:43:11 [cover_nodual] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace14.vcd
+SBY  3:43:11 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Checking cover reachability in step 13..
+SBY  3:43:11 [cover_norvc] engine_0: ##   0:00:01  Checking cover reachability in step 14..
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace14.smtc
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:01  Checking cover reachability in step 14..
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY  3:43:12 [cover_noirq] engine_0: ##   0:00:01  Checking cover reachability in step 15..
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:01  Reached cover statement in step 14 at cov_top.cpu: L1640_ebreak_irq_active
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:01  Reached cover statement in step 14 at cov_top.cpu: L1640_ebreak_irq_active
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:02  Reached cover statement in step 12 at cov_top.cpu: L1957_misal_data_irq
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace15.vcd
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 14..
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Checking cover reachability in step 14..
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 15..
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace15_tb.v
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace15.smtc
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace15.yw
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Checking cover reachability in step 15..
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:02  Checking cover reachability in step 12..
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Reached cover statement in step 15 at cov_top.cpu: L1972_misal_insn_active
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:02  Checking cover reachability in step 13..
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 15..
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Reached cover statement in step 15 at cov_top.cpu: L1972_misal_insn_active
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 16..
+SBY  3:43:12 [cover_noirq] engine_0: ##   0:00:02  Checking cover reachability in step 16..
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Reached cover statement in step 16 at cov_top.cpu: L1957_misal_data_active
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace14.vcd
+SBY  3:43:12 [cover_nodual] engine_0: ##   0:00:02  Checking cover reachability in step 14..
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Checking cover reachability in step 15..
+SBY  3:43:12 [cover_norvc] engine_0: ##   0:00:02  Checking cover reachability in step 16..
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace14.smtc
+SBY  3:43:12 [cover_nopcpi] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 16..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 17..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 18..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 19..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 20..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:02  Checking cover reachability in step 21..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:02  Reached cover statement in step 16 at cov_top.cpu: L1957_misal_data_active
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 22..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 23..
+SBY  3:43:13 [cover_nodual] engine_0: ##   0:00:03  Checking cover reachability in step 15..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 24..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 25..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 26..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 16..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 27..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 17..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 28..
+SBY  3:43:13 [cover_noirq] engine_0: ##   0:00:03  Checking cover reachability in step 17..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 18..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 29..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 19..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 30..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 20..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 31..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 21..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 32..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 22..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 33..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 23..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 34..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 24..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 35..
+SBY  3:43:13 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 25..
+SBY  3:43:13 [cover_nodual] engine_0: ##   0:00:03  Checking cover reachability in step 16..
+SBY  3:43:13 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 36..
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 26..
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 37..
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 27..
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 38..
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:03  Checking cover reachability in step 28..
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:03  Checking cover reachability in step 39..
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1020_slli_bit12_set
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b2
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b4
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1384_dualport_rs1_x0
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1637_unsupported_noill
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1705_retirq_nomisalign
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L1998_nomisalign_rvc
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b3
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b4
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b5
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L971_lui_imm_b4
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L971_lui_reserved_zero
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Unreached cover statement at cov_top.cpu: L984_srli_bit12_set
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 29..
+SBY  3:43:14 [cover_nopcpi] engine_0: ##   0:00:04  Status: failed
+SBY  3:43:14 [cover_nopcpi] engine_0: finished (returncode=1)
+SBY  3:43:14 [cover_nopcpi] engine_0: Status returned by engine: FAIL
+SBY  3:43:14 [cover_nopcpi] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY  3:43:14 [cover_nopcpi] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:07 (7)
+SBY  3:43:14 [cover_nopcpi] summary: engine_0 (smtbmc yices) returned FAIL
+SBY  3:43:14 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace0.vcd
+SBY  3:43:14 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136 step 2
+SBY  3:43:14 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace1.vcd
+SBY  3:43:14 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY  3:43:14 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace10.vcd
+SBY  3:43:14 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1957_misal_data_irq at picorv32_fv.v:2198.3-2198.103 step 12
+SBY  3:43:14 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace11.vcd
+SBY  3:43:14 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1651_ebreak_nopcpi_act at picorv32_fv.v:2186.3-2186.132 step 14
+SBY  3:43:14 [cover_nopcpi] summary: cover trace: cover_nopcpi/engine_0/trace12.vcd
+SBY  3:43:14 [cover_nopcpi] summary:   reached cover statement cov_top.cpu.L1640_ebreak_irq_active at picorv32_fv.v:2182.3-2182.113 step 14
+SBY  3:43:14 [cover_nopcpi] summary: and 10 further traces
+SBY  3:43:14 [cover_nopcpi] summary: unreached cover statements:
+SBY  3:43:14 [cover_nopcpi] summary:   cov_top.cpu.L1020_slli_bit12_set at picorv32_fv.v:2163.3-2163.102
+SBY  3:43:14 [cover_nopcpi] summary:   cov_top.cpu.L1028_lwsp_rd_b2 at picorv32_fv.v:2164.3-2164.101
+SBY  3:43:14 [cover_nopcpi] summary:   cov_top.cpu.L1028_lwsp_rd_b4 at picorv32_fv.v:2165.3-2165.102
+SBY  3:43:14 [cover_nopcpi] summary:   cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87
+SBY  3:43:14 [cover_nopcpi] summary:   cov_top.cpu.L1584_waitirq_compressed at picorv32_fv.v:2178.3-2178.176
+SBY  3:43:14 [cover_nopcpi] summary:   and 16 further properties
+SBY  3:43:14 [cover_nopcpi] summary: see cover_nopcpi/FAIL for a complete summary
+SBY  3:43:14 [cover_nopcpi] DONE (FAIL, rc=2)
+SBY  3:43:14 [cover_full] engine_0: starting process "cd cover_full; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Solver: yices
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 30..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 31..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1384_dualport_rs1_x0
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:43:14 [cover_nodual] engine_0: ##   0:00:04  Reached cover statement in step 16 at cov_top.cpu: L1957_misal_data_active
+SBY  3:43:14 [cover_nodual] engine_0: ##   0:00:04  Writing trace to VCD file: engine_0/trace16.vcd
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 32..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:43:14 [cover_noirq] engine_0: ##   0:00:04  Checking cover reachability in step 18..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 33..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:43:14 [cover_nodual] engine_0: ##   0:00:04  Writing trace to Verilog testbench: engine_0/trace16_tb.v
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:14 [cover_nodual] engine_0: ##   0:00:04  Writing trace to constraints file: engine_0/trace16.smtc
+SBY  3:43:14 [cover_nodual] engine_0: ##   0:00:04  Writing trace to Yosys witness file: engine_0/trace16.yw
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 34..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1020_slli_bit12_set
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:43:14 [cover_nodual] engine_0: ##   0:00:04  Checking cover reachability in step 16..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b2
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 35..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b4
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:43:14 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 36..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b3
+SBY  3:43:14 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 37..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b4
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:04  Checking cover reachability in step 38..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b5
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Checking cover reachability in step 39..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_imm_b4
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1020_slli_bit12_set
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b2
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b4
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1393_singleport_rs_x0
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1578_irqstate0_noq
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1578_irqstate1_noq
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1637_unsupported_noill
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1705_retirq_nomisalign
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L1998_nomisalign_rvc
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b3
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b4
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b5
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L971_lui_imm_b4
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L971_lui_reserved_zero
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Unreached cover statement at cov_top.cpu: L984_srli_bit12_set
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_reserved_zero
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  3:43:15 [cover_norvc] engine_0: ##   0:00:05  Status: failed
+SBY  3:43:15 [cover_norvc] engine_0: finished (returncode=1)
+SBY  3:43:15 [cover_norvc] engine_0: Status returned by engine: FAIL
+SBY  3:43:15 [cover_norvc] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:05 (5)
+SBY  3:43:15 [cover_norvc] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:13 (13)
+SBY  3:43:15 [cover_norvc] summary: engine_0 (smtbmc yices) returned FAIL
+SBY  3:43:15 [cover_norvc] summary: cover trace: cover_norvc/engine_0/trace0.vcd
+SBY  3:43:15 [cover_norvc] summary:   reached cover statement cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87 step 2
+SBY  3:43:15 [cover_norvc] summary: cover trace: cover_norvc/engine_0/trace1.vcd
+SBY  3:43:15 [cover_norvc] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY  3:43:15 [cover_norvc] summary: cover trace: cover_norvc/engine_0/trace10.vcd
+SBY  3:43:15 [cover_norvc] summary:   reached cover statement cov_top.cpu.L1972_misal_insn_active at picorv32_fv.v:2201.3-2201.75 step 15
+SBY  3:43:15 [cover_norvc] summary: cover trace: cover_norvc/engine_0/trace11.vcd
+SBY  3:43:15 [cover_norvc] summary:   reached cover statement cov_top.cpu.L1957_misal_data_active at picorv32_fv.v:2199.3-2199.75 step 16
+SBY  3:43:15 [cover_norvc] summary: cover trace: cover_norvc/engine_0/trace2.vcd
+SBY  3:43:15 [cover_norvc] summary:   reached cover statement cov_top.cpu.L1114_rdtimeh at picorv32_fv.v:2169.3-2169.147 step 2
+SBY  3:43:15 [cover_norvc] summary: and 7 further traces
+SBY  3:43:15 [cover_norvc] summary: unreached cover statements:
+SBY  3:43:15 [cover_norvc] summary:   cov_top.cpu.L1020_slli_bit12_set at picorv32_fv.v:2163.3-2163.102
+SBY  3:43:15 [cover_norvc] summary:   cov_top.cpu.L1028_lwsp_rd_b2 at picorv32_fv.v:2164.3-2164.101
+SBY  3:43:15 [cover_norvc] summary:   cov_top.cpu.L1028_lwsp_rd_b4 at picorv32_fv.v:2165.3-2165.102
+SBY  3:43:15 [cover_norvc] summary:   cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136
+SBY  3:43:15 [cover_norvc] summary:   cov_top.cpu.L1578_irqstate0_noq at picorv32_fv.v:2176.3-2176.142
+SBY  3:43:15 [cover_norvc] summary:   and 20 further properties
+SBY  3:43:15 [cover_norvc] summary: see cover_norvc/FAIL for a complete summary
+SBY  3:43:15 [cover_norvc] DONE (FAIL, rc=2)
+SBY  3:43:15 [cover_twocycle] engine_0: starting process "cd cover_twocycle; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Solver: yices
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 4..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Reached cover statement in step 4 at cov_top.cpu: L984_srli_bit12_set
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1384_dualport_rs1_x0
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 4..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 5..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 6..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Reached cover statement in step 6 at cov_top.cpu: L1640_ebreak_irq_masked
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Reached cover statement in step 6 at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 6..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 7..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Reached cover statement in step 7 at cov_top.cpu: L1827_plain_exec
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1778_alu_wait_2
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1970_misal_insn_trap
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 7..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 8..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 9..
+SBY  3:43:15 [cover_nodual] engine_0: ##   0:00:05  Checking cover reachability in step 17..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY  3:43:15 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 11..
+SBY  3:43:15 [cover_noirq] engine_0: ##   0:00:05  Checking cover reachability in step 19..
+SBY  3:43:15 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 12..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 13..
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:01  Reached cover statement in step 10 at cov_top.cpu: L1640_ebreak_irq_taken
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace14.vcd
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 14..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 15..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 16..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 17..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 18..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 19..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 20..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 21..
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 22..
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace14.smtc
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 23..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 24..
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 25..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 26..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 27..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 28..
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 29..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 30..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 31..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 32..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 33..
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 34..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 35..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 36..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 37..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:00  Checking cover reachability in step 38..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Checking cover reachability in step 39..
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1020_slli_bit12_set
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b2
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b4
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1393_singleport_rs_x0
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1578_irqstate0_noq
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1578_irqstate1_noq
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1637_unsupported_noill
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_active
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_masked
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_taken
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1705_retirq_nomisalign
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1827_plain_exec
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1957_misal_data_active
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1957_misal_data_irq
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1972_misal_insn_active
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1972_misal_insn_irq
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1972_misal_insn_masked
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1998_nomisalign_rvc
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b3
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b4
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b5
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L971_lui_imm_b4
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L971_lui_reserved_zero
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L984_srli_bit12_set
+SBY  3:43:16 [cover_twocycle] engine_0: ##   0:00:01  Status: failed
+SBY  3:43:16 [cover_twocycle] engine_0: finished (returncode=1)
+SBY  3:43:16 [cover_twocycle] engine_0: Status returned by engine: FAIL
+SBY  3:43:16 [cover_twocycle] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:06 (6)
+SBY  3:43:16 [cover_twocycle] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:14 (14)
+SBY  3:43:16 [cover_twocycle] summary: engine_0 (smtbmc yices) returned FAIL
+SBY  3:43:16 [cover_twocycle] summary: cover trace: cover_twocycle/engine_0/trace0.vcd
+SBY  3:43:16 [cover_twocycle] summary:   reached cover statement cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87 step 2
+SBY  3:43:16 [cover_twocycle] summary: cover trace: cover_twocycle/engine_0/trace1.vcd
+SBY  3:43:16 [cover_twocycle] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY  3:43:16 [cover_twocycle] summary: cover trace: cover_twocycle/engine_0/trace2.vcd
+SBY  3:43:16 [cover_twocycle] summary:   reached cover statement cov_top.cpu.L1114_rdtimeh at picorv32_fv.v:2169.3-2169.147 step 2
+SBY  3:43:16 [cover_twocycle] summary: cover trace: cover_twocycle/engine_0/trace3.vcd
+SBY  3:43:16 [cover_twocycle] summary:   reached cover statement cov_top.cpu.L1640_ebreak_trap_noirq at picorv32_fv.v:2184.3-2184.74 step 6
+SBY  3:43:16 [cover_twocycle] summary: cover trace: cover_twocycle/engine_0/trace4.vcd
+SBY  3:43:16 [cover_twocycle] summary:   reached cover statement cov_top.cpu.L1778_alu_wait_2 at picorv32_fv.v:2193.3-2193.57 step 7
+SBY  3:43:16 [cover_twocycle] summary: and 1 further trace
+SBY  3:43:16 [cover_twocycle] summary: unreached cover statements:
+SBY  3:43:16 [cover_twocycle] summary:   cov_top.cpu.L1020_slli_bit12_set at picorv32_fv.v:2163.3-2163.102
+SBY  3:43:16 [cover_twocycle] summary:   cov_top.cpu.L1028_lwsp_rd_b2 at picorv32_fv.v:2164.3-2164.101
+SBY  3:43:16 [cover_twocycle] summary:   cov_top.cpu.L1028_lwsp_rd_b4 at picorv32_fv.v:2165.3-2165.102
+SBY  3:43:16 [cover_twocycle] summary:   cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136
+SBY  3:43:16 [cover_twocycle] summary:   cov_top.cpu.L1578_irqstate0_noq at picorv32_fv.v:2176.3-2176.142
+SBY  3:43:16 [cover_twocycle] summary:   and 27 further properties
+SBY  3:43:16 [cover_twocycle] summary: see cover_twocycle/FAIL for a complete summary
+SBY  3:43:16 [cover_twocycle] DONE (FAIL, rc=2)
+SBY  3:43:16 [cover_noillmis] smt2: starting process "cd cover_noillmis/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:43:16 [cover_noillmis] smt2: finished (returncode=0)
+SBY  3:43:16 [cover_twocmp] engine_0: starting process "cd cover_twocmp; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:02  Reached cover statement in step 12 at cov_top.cpu: L1957_misal_data_irq
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace15.vcd
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Solver: yices
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1384_dualport_rs1_x0
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace15_tb.v
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace15.smtc
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace15.yw
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:02  Checking cover reachability in step 12..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Reached cover statement in step 6 at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1778_cmp_only_wait
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:43:16 [cover_full] engine_0: ##   0:00:02  Checking cover reachability in step 13..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Reached cover statement in step 7 at cov_top.cpu: L1970_misal_insn_trap
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:43:16 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 11..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 12..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 13..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 14..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 15..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 16..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 17..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 18..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 19..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 20..
+SBY  3:43:17 [cover_full] engine_0: ##   0:00:02  Checking cover reachability in step 14..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 21..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 22..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 23..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 24..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 25..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 26..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 27..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 28..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 29..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 30..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 31..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 32..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 33..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 34..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 35..
+SBY  3:43:17 [cover_nodual] engine_0: ##   0:00:07  Checking cover reachability in step 18..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 36..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 37..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 38..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:00  Checking cover reachability in step 39..
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1020_slli_bit12_set
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b2
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1028_lwsp_rd_b4
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1393_singleport_rs_x0
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1578_irqstate0_noq
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1578_irqstate1_noq
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1637_unsupported_noill
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_active
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_masked
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_taken
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1705_retirq_nomisalign
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1827_plain_exec
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1957_misal_data_active
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1957_misal_data_irq
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1972_misal_insn_active
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1972_misal_insn_irq
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1972_misal_insn_masked
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L1998_nomisalign_rvc
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b3
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b4
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L938_addi4spn_imm_b5
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L971_lui_imm_b4
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L971_lui_reserved_zero
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Unreached cover statement at cov_top.cpu: L984_srli_bit12_set
+SBY  3:43:17 [cover_twocmp] engine_0: ##   0:00:01  Status: failed
+SBY  3:43:17 [cover_twocmp] engine_0: finished (returncode=1)
+SBY  3:43:17 [cover_twocmp] engine_0: Status returned by engine: FAIL
+SBY  3:43:17 [cover_twocmp] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:08 (8)
+SBY  3:43:17 [cover_twocmp] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:15 (15)
+SBY  3:43:17 [cover_twocmp] summary: engine_0 (smtbmc yices) returned FAIL
+SBY  3:43:17 [cover_twocmp] summary: cover trace: cover_twocmp/engine_0/trace0.vcd
+SBY  3:43:17 [cover_twocmp] summary:   reached cover statement cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87 step 2
+SBY  3:43:17 [cover_twocmp] summary: cover trace: cover_twocmp/engine_0/trace1.vcd
+SBY  3:43:17 [cover_twocmp] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY  3:43:17 [cover_twocmp] summary: cover trace: cover_twocmp/engine_0/trace2.vcd
+SBY  3:43:17 [cover_twocmp] summary:   reached cover statement cov_top.cpu.L1114_rdtimeh at picorv32_fv.v:2169.3-2169.147 step 2
+SBY  3:43:17 [cover_twocmp] summary: cover trace: cover_twocmp/engine_0/trace3.vcd
+SBY  3:43:17 [cover_twocmp] summary:   reached cover statement cov_top.cpu.L1640_ebreak_trap_noirq at picorv32_fv.v:2184.3-2184.74 step 6
+SBY  3:43:17 [cover_twocmp] summary: cover trace: cover_twocmp/engine_0/trace4.vcd
+SBY  3:43:17 [cover_twocmp] summary:   reached cover statement cov_top.cpu.L1778_cmp_only_wait at picorv32_fv.v:2194.3-2194.109 step 7
+SBY  3:43:17 [cover_twocmp] summary: and 1 further trace
+SBY  3:43:17 [cover_twocmp] summary: unreached cover statements:
+SBY  3:43:17 [cover_twocmp] summary:   cov_top.cpu.L1020_slli_bit12_set at picorv32_fv.v:2163.3-2163.102
+SBY  3:43:17 [cover_twocmp] summary:   cov_top.cpu.L1028_lwsp_rd_b2 at picorv32_fv.v:2164.3-2164.101
+SBY  3:43:17 [cover_twocmp] summary:   cov_top.cpu.L1028_lwsp_rd_b4 at picorv32_fv.v:2165.3-2165.102
+SBY  3:43:17 [cover_twocmp] summary:   cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136
+SBY  3:43:17 [cover_twocmp] summary:   cov_top.cpu.L1578_irqstate0_noq at picorv32_fv.v:2176.3-2176.142
+SBY  3:43:17 [cover_twocmp] summary:   and 27 further properties
+SBY  3:43:17 [cover_twocmp] summary: see cover_twocmp/FAIL for a complete summary
+SBY  3:43:17 [cover_twocmp] DONE (FAIL, rc=2)
+SBY  3:43:17 [cover_noillmis] engine_0: starting process "cd cover_noillmis; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Solver: yices
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1384_dualport_rs1_x0
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1998_nomisalign_rvc
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:43:17 [cover_noirq] engine_0: ##   0:00:07  Checking cover reachability in step 20..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1020_slli_bit12_set
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:43:17 [cover_full] engine_0: ##   0:00:03  Reached cover statement in step 14 at cov_top.cpu: L1640_ebreak_irq_active
+SBY  3:43:17 [cover_full] engine_0: ##   0:00:03  Writing trace to VCD file: engine_0/trace16.vcd
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b2
+SBY  3:43:17 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b4
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:43:18 [cover_full] engine_0: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace16_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:43:18 [cover_full] engine_0: ##   0:00:03  Writing trace to constraints file: engine_0/trace16.smtc
+SBY  3:43:18 [cover_full] engine_0: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace16.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b3
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  3:43:18 [cover_full] engine_0: ##   0:00:03  Checking cover reachability in step 14..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b4
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b5
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_imm_b4
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_reserved_zero
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 4..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Reached cover statement in step 4 at cov_top.cpu: L984_srli_bit12_set
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 4..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 5..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 6..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Reached cover statement in step 6 at cov_top.cpu: L1637_unsupported_noill
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 6..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Reached cover statement in step 6 at cov_top.cpu: L1705_retirq_nomisalign
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  3:43:18 [cover_full] engine_0: ##   0:00:04  Checking cover reachability in step 15..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 6..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 7..
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Reached cover statement in step 7 at cov_top.cpu: L1827_plain_exec
+SBY  3:43:18 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace14.vcd
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace14.smtc
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 7..
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 8..
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 9..
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 12..
+SBY  3:43:19 [cover_noirq] engine_0: ##   0:00:09  Checking cover reachability in step 21..
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:01  Checking cover reachability in step 13..
+SBY  3:43:19 [cover_nodual] engine_0: ##   0:00:09  Checking cover reachability in step 19..
+SBY  3:43:19 [cover_noillmis] engine_0: ##   0:00:02  Checking cover reachability in step 14..
+SBY  3:43:19 [cover_full] engine_0: ##   0:00:05  Checking cover reachability in step 16..
+SBY  3:43:20 [cover_noillmis] engine_0: ##   0:00:02  Checking cover reachability in step 15..
+SBY  3:43:21 [cover_noillmis] engine_0: ##   0:00:03  Checking cover reachability in step 16..
+SBY  3:43:21 [cover_noirq] engine_0: ##   0:00:11  Checking cover reachability in step 22..
+SBY  3:43:21 [cover_full] engine_0: ##   0:00:07  Reached cover statement in step 16 at cov_top.cpu: L1957_misal_data_active
+SBY  3:43:21 [cover_full] engine_0: ##   0:00:07  Writing trace to VCD file: engine_0/trace17.vcd
+SBY  3:43:22 [cover_full] engine_0: ##   0:00:07  Writing trace to Verilog testbench: engine_0/trace17_tb.v
+SBY  3:43:22 [cover_full] engine_0: ##   0:00:07  Writing trace to constraints file: engine_0/trace17.smtc
+SBY  3:43:22 [cover_full] engine_0: ##   0:00:07  Writing trace to Yosys witness file: engine_0/trace17.yw
+SBY  3:43:22 [cover_full] engine_0: ##   0:00:07  Checking cover reachability in step 16..
+SBY  3:43:22 [cover_noillmis] engine_0: ##   0:00:04  Checking cover reachability in step 17..
+SBY  3:43:22 [cover_nodual] engine_0: ##   0:00:12  Checking cover reachability in step 20..
+SBY  3:43:23 [cover_noillmis] engine_0: ##   0:00:06  Checking cover reachability in step 18..
+SBY  3:43:23 [cover_full] engine_0: ##   0:00:09  Checking cover reachability in step 17..
+SBY  3:43:24 [cover_noirq] engine_0: ##   0:00:14  Checking cover reachability in step 23..
+SBY  3:43:25 [cover_full] engine_0: ##   0:00:11  Checking cover reachability in step 18..
+SBY  3:43:25 [cover_noillmis] engine_0: ##   0:00:08  Checking cover reachability in step 19..
+SBY  3:43:26 [cover_noirq] engine_0: ##   0:00:16  Checking cover reachability in step 24..
+SBY  3:43:26 [cover_nodual] engine_0: ##   0:00:16  Checking cover reachability in step 21..
+SBY  3:43:27 [cover_full] engine_0: ##   0:00:13  Checking cover reachability in step 19..
+SBY  3:43:28 [cover_noillmis] engine_0: ##   0:00:10  Checking cover reachability in step 20..
+SBY  3:43:29 [cover_noirq] engine_0: ##   0:00:19  Checking cover reachability in step 25..
+SBY  3:43:30 [cover_noillmis] engine_0: ##   0:00:13  Checking cover reachability in step 21..
+SBY  3:43:31 [cover_full] engine_0: ##   0:00:16  Checking cover reachability in step 20..
+SBY  3:43:31 [cover_nodual] engine_0: ##   0:00:21  Checking cover reachability in step 22..
+SBY  3:43:32 [cover_noirq] engine_0: ##   0:00:22  Checking cover reachability in step 26..
+SBY  3:43:34 [cover_noillmis] engine_0: ##   0:00:17  Checking cover reachability in step 22..
+SBY  3:43:34 [cover_full] engine_0: ##   0:00:20  Checking cover reachability in step 21..
+SBY  3:43:35 [cover_noirq] engine_0: ##   0:00:25  Checking cover reachability in step 27..
+SBY  3:43:36 [cover_nodual] engine_0: ##   0:00:26  Checking cover reachability in step 23..
+SBY  3:43:38 [cover_noillmis] engine_0: ##   0:00:21  Checking cover reachability in step 23..
+SBY  3:43:38 [cover_noirq] engine_0: ##   0:00:28  Checking cover reachability in step 28..
+SBY  3:43:39 [cover_full] engine_0: ##   0:00:24  Checking cover reachability in step 22..
+SBY  3:43:42 [cover_noirq] engine_0: ##   0:00:32  Checking cover reachability in step 29..
+SBY  3:43:43 [cover_noillmis] engine_0: ##   0:00:25  Checking cover reachability in step 24..
+SBY  3:43:44 [cover_nodual] engine_0: ##   0:00:33  Checking cover reachability in step 24..
+SBY  3:43:44 [cover_full] engine_0: ##   0:00:29  Checking cover reachability in step 23..
+SBY  3:43:47 [cover_noirq] engine_0: ##   0:00:36  Checking cover reachability in step 30..
+SBY  3:43:48 [cover_noillmis] engine_0: ##   0:00:30  Checking cover reachability in step 25..
+SBY  3:43:49 [cover_nodual] engine_0: ##   0:00:39  Checking cover reachability in step 25..
+SBY  3:43:50 [cover_full] engine_0: ##   0:00:35  Checking cover reachability in step 24..
+SBY  3:43:53 [cover_noirq] engine_0: ##   0:00:42  Checking cover reachability in step 31..
+SBY  3:43:53 [cover_noillmis] engine_0: ##   0:00:36  Checking cover reachability in step 26..
+SBY  3:43:56 [cover_nodual] engine_0: ##   0:00:46  Checking cover reachability in step 26..
+SBY  3:43:56 [cover_full] engine_0: ##   0:00:42  Checking cover reachability in step 25..
+SBY  3:43:57 [cover_noirq] engine_0: ##   0:00:47  Checking cover reachability in step 32..
+SBY  3:43:59 [cover_noillmis] engine_0: ##   0:00:41  Checking cover reachability in step 27..
+SBY  3:44:02 [cover_noirq] engine_0: ##   0:00:52  Checking cover reachability in step 33..
+SBY  3:44:03 [cover_nodual] engine_0: ##   0:00:53  Checking cover reachability in step 27..
+SBY  3:44:03 [cover_full] engine_0: ##   0:00:49  Checking cover reachability in step 26..
+SBY  3:44:04 [cover_noillmis] engine_0: ##   0:00:46  Checking cover reachability in step 28..
+SBY  3:44:08 [cover_noirq] engine_0: ##   0:00:58  Checking cover reachability in step 34..
+SBY  3:44:10 [cover_noillmis] engine_0: ##   0:00:53  Checking cover reachability in step 29..
+SBY  3:44:11 [cover_full] engine_0: ##   0:00:56  Checking cover reachability in step 27..
+SBY  3:44:12 [cover_nodual] engine_0: ##   0:01:02  Checking cover reachability in step 28..
+SBY  3:44:15 [cover_noirq] engine_0: ##   0:01:05  Checking cover reachability in step 35..
+SBY  3:44:18 [cover_noillmis] engine_0: ##   0:01:00  Checking cover reachability in step 30..
+SBY  3:44:19 [cover_full] engine_0: ##   0:01:05  Checking cover reachability in step 28..
+SBY  3:44:21 [cover_nodual] engine_0: ##   0:01:11  Checking cover reachability in step 29..
+SBY  3:44:23 [cover_noirq] engine_0: ##   0:01:13  Checking cover reachability in step 36..
+SBY  3:44:26 [cover_noillmis] engine_0: ##   0:01:09  Checking cover reachability in step 31..
+SBY  3:44:28 [cover_full] engine_0: ##   0:01:13  Checking cover reachability in step 29..
+SBY  3:44:31 [cover_nodual] engine_0: ##   0:01:21  Checking cover reachability in step 30..
+SBY  3:44:32 [cover_noirq] engine_0: ##   0:01:21  Checking cover reachability in step 37..
+SBY  3:44:34 [cover_noillmis] engine_0: ##   0:01:16  Checking cover reachability in step 32..
+SBY  3:44:36 [cover_full] engine_0: ##   0:01:22  Checking cover reachability in step 30..
+SBY  3:44:39 [cover_noirq] engine_0: ##   0:01:29  Checking cover reachability in step 38..
+SBY  3:44:44 [cover_nodual] engine_0: ##   0:01:34  Checking cover reachability in step 31..
+SBY  3:44:44 [cover_noillmis] engine_0: ##   0:01:26  Checking cover reachability in step 33..
+SBY  3:44:47 [cover_full] engine_0: ##   0:01:32  Checking cover reachability in step 31..
+SBY  3:44:47 [cover_noirq] engine_0: ##   0:01:37  Checking cover reachability in step 39..
+SBY  3:44:55 [cover_nodual] engine_0: ##   0:01:44  Checking cover reachability in step 32..
+SBY  3:44:55 [cover_noillmis] engine_0: ##   0:01:38  Checking cover reachability in step 34..
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1393_singleport_rs_x0
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1578_irqstate0_noq
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1578_irqstate1_noq
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1637_unsupported_noill
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_active
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_masked
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_taken
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1705_retirq_nomisalign
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1957_misal_data_active
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1957_misal_data_irq
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1970_misal_insn_trap
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1972_misal_insn_active
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1972_misal_insn_irq
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1972_misal_insn_masked
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L1998_nomisalign_rvc
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY  3:44:57 [cover_noirq] engine_0: ##   0:01:47  Status: failed
+SBY  3:44:57 [cover_noirq] engine_0: finished (returncode=1)
+SBY  3:44:57 [cover_noirq] engine_0: Status returned by engine: FAIL
+SBY  3:44:57 [cover_noirq] summary: Elapsed clock time [H:MM:SS (secs)]: 0:01:48 (108)
+SBY  3:44:57 [cover_noirq] summary: Elapsed process time [H:MM:SS (secs)]: 0:02:03 (123)
+SBY  3:44:57 [cover_noirq] summary: engine_0 (smtbmc yices) returned FAIL
+SBY  3:44:57 [cover_noirq] summary: cover trace: cover_noirq/engine_0/trace0.vcd
+SBY  3:44:57 [cover_noirq] summary:   reached cover statement cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87 step 2
+SBY  3:44:57 [cover_noirq] summary: cover trace: cover_noirq/engine_0/trace1.vcd
+SBY  3:44:57 [cover_noirq] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY  3:44:57 [cover_noirq] summary: cover trace: cover_noirq/engine_0/trace10.vcd
+SBY  3:44:57 [cover_noirq] summary:   reached cover statement cov_top.cpu.L971_lui_reserved_zero at picorv32_fv.v:2160.3-2160.121 step 4
+SBY  3:44:57 [cover_noirq] summary: cover trace: cover_noirq/engine_0/trace11.vcd
+SBY  3:44:57 [cover_noirq] summary:   reached cover statement cov_top.cpu.L984_srli_bit12_set at picorv32_fv.v:2162.3-2162.115 step 4
+SBY  3:44:57 [cover_noirq] summary: cover trace: cover_noirq/engine_0/trace12.vcd
+SBY  3:44:57 [cover_noirq] summary:   reached cover statement cov_top.cpu.L1640_ebreak_trap_noirq at picorv32_fv.v:2184.3-2184.74 step 6
+SBY  3:44:57 [cover_noirq] summary: and 9 further traces
+SBY  3:44:57 [cover_noirq] summary: unreached cover statements:
+SBY  3:44:57 [cover_noirq] summary:   cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136
+SBY  3:44:57 [cover_noirq] summary:   cov_top.cpu.L1578_irqstate0_noq at picorv32_fv.v:2176.3-2176.142
+SBY  3:44:57 [cover_noirq] summary:   cov_top.cpu.L1578_irqstate1_noq at picorv32_fv.v:2177.3-2177.142
+SBY  3:44:57 [cover_noirq] summary:   cov_top.cpu.L1584_waitirq_compressed at picorv32_fv.v:2178.3-2178.176
+SBY  3:44:57 [cover_noirq] summary:   cov_top.cpu.L1637_unsupported_noill at picorv32_fv.v:2187.3-2187.121
+SBY  3:44:57 [cover_noirq] summary:   and 19 further properties
+SBY  3:44:57 [cover_noirq] summary: see cover_noirq/FAIL for a complete summary
+SBY  3:44:57 [cover_noirq] DONE (FAIL, rc=2)
+SBY  3:44:58 [cover_full] engine_0: ##   0:01:44  Checking cover reachability in step 32..
+SBY  3:45:05 [cover_noillmis] engine_0: ##   0:01:48  Checking cover reachability in step 35..
+SBY  3:45:06 [cover_nodual] engine_0: ##   0:01:56  Checking cover reachability in step 33..
+SBY  3:45:08 [cover_full] engine_0: ##   0:01:54  Checking cover reachability in step 33..
+SBY  3:45:16 [cover_noillmis] engine_0: ##   0:01:59  Checking cover reachability in step 36..
+SBY  3:45:19 [cover_nodual] engine_0: ##   0:02:08  Checking cover reachability in step 34..
+SBY  3:45:19 [cover_full] engine_0: ##   0:02:04  Checking cover reachability in step 34..
+SBY  3:45:25 [cover_noillmis] engine_0: ##   0:02:08  Checking cover reachability in step 37..
+SBY  3:45:31 [cover_full] engine_0: ##   0:02:17  Checking cover reachability in step 35..
+SBY  3:45:33 [cover_nodual] engine_0: ##   0:02:23  Checking cover reachability in step 35..
+SBY  3:45:38 [cover_noillmis] engine_0: ##   0:02:20  Checking cover reachability in step 38..
+SBY  3:45:44 [cover_full] engine_0: ##   0:02:30  Checking cover reachability in step 36..
+SBY  3:45:46 [cover_nodual] engine_0: ##   0:02:36  Checking cover reachability in step 36..
+SBY  3:45:49 [cover_noillmis] engine_0: ##   0:02:31  Checking cover reachability in step 39..
+SBY  3:45:57 [cover_full] engine_0: ##   0:02:42  Checking cover reachability in step 37..
+SBY  3:46:02 [cover_nodual] engine_0: ##   0:02:51  Checking cover reachability in step 37..
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1393_singleport_rs_x0
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1578_irqstate0_noq
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1578_irqstate1_noq
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_active
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_masked
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_taken
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1957_misal_data_active
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1957_misal_data_irq
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1970_misal_insn_trap
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1972_misal_insn_active
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1972_misal_insn_irq
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L1972_misal_insn_masked
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY  3:46:03 [cover_noillmis] engine_0: ##   0:02:46  Status: failed
+SBY  3:46:03 [cover_noillmis] engine_0: finished (returncode=1)
+SBY  3:46:03 [cover_noillmis] engine_0: Status returned by engine: FAIL
+SBY  3:46:03 [cover_noillmis] summary: Elapsed clock time [H:MM:SS (secs)]: 0:02:54 (174)
+SBY  3:46:03 [cover_noillmis] summary: Elapsed process time [H:MM:SS (secs)]: 0:04:50 (290)
+SBY  3:46:03 [cover_noillmis] summary: engine_0 (smtbmc yices) returned FAIL
+SBY  3:46:03 [cover_noillmis] summary: cover trace: cover_noillmis/engine_0/trace0.vcd
+SBY  3:46:03 [cover_noillmis] summary:   reached cover statement cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87 step 2
+SBY  3:46:03 [cover_noillmis] summary:   reached cover statement cov_top.cpu.L1998_nomisalign_rvc at picorv32_fv.v:2206.3-2206.112 step 2
+SBY  3:46:03 [cover_noillmis] summary: cover trace: cover_noillmis/engine_0/trace1.vcd
+SBY  3:46:03 [cover_noillmis] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY  3:46:03 [cover_noillmis] summary: cover trace: cover_noillmis/engine_0/trace10.vcd
+SBY  3:46:03 [cover_noillmis] summary:   reached cover statement cov_top.cpu.L971_lui_reserved_zero at picorv32_fv.v:2160.3-2160.121 step 4
+SBY  3:46:03 [cover_noillmis] summary: cover trace: cover_noillmis/engine_0/trace11.vcd
+SBY  3:46:03 [cover_noillmis] summary:   reached cover statement cov_top.cpu.L984_srli_bit12_set at picorv32_fv.v:2162.3-2162.115 step 4
+SBY  3:46:03 [cover_noillmis] summary: cover trace: cover_noillmis/engine_0/trace12.vcd
+SBY  3:46:03 [cover_noillmis] summary:   reached cover statement cov_top.cpu.L1637_unsupported_noill at picorv32_fv.v:2187.3-2187.121 step 6
+SBY  3:46:03 [cover_noillmis] summary: and 10 further traces
+SBY  3:46:03 [cover_noillmis] summary: unreached cover statements:
+SBY  3:46:03 [cover_noillmis] summary:   cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136
+SBY  3:46:03 [cover_noillmis] summary:   cov_top.cpu.L1578_irqstate0_noq at picorv32_fv.v:2176.3-2176.142
+SBY  3:46:03 [cover_noillmis] summary:   cov_top.cpu.L1578_irqstate1_noq at picorv32_fv.v:2177.3-2177.142
+SBY  3:46:03 [cover_noillmis] summary:   cov_top.cpu.L1584_waitirq_compressed at picorv32_fv.v:2178.3-2178.176
+SBY  3:46:03 [cover_noillmis] summary:   cov_top.cpu.L1640_ebreak_irq_active at picorv32_fv.v:2182.3-2182.113
+SBY  3:46:03 [cover_noillmis] summary:   and 17 further properties
+SBY  3:46:03 [cover_noillmis] summary: see cover_noillmis/FAIL for a complete summary
+SBY  3:46:03 [cover_noillmis] DONE (FAIL, rc=2)
+SBY  3:46:12 [cover_full] engine_0: ##   0:02:58  Checking cover reachability in step 38..
+SBY  3:46:16 [cover_nodual] engine_0: ##   0:03:05  Checking cover reachability in step 38..
+SBY  3:46:26 [cover_full] engine_0: ##   0:03:12  Checking cover reachability in step 39..
+SBY  3:46:34 [cover_nodual] engine_0: ##   0:03:24  Checking cover reachability in step 39..
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1393_singleport_rs_x0
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1578_irqstate0_noq
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1578_irqstate1_noq
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1637_unsupported_noill
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1705_retirq_nomisalign
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1970_misal_insn_trap
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1972_misal_insn_active
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1972_misal_insn_irq
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1972_misal_insn_masked
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L1998_nomisalign_rvc
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY  3:46:41 [cover_full] engine_0: ##   0:03:27  Status: failed
+SBY  3:46:41 [cover_full] engine_0: finished (returncode=1)
+SBY  3:46:41 [cover_full] engine_0: Status returned by engine: FAIL
+SBY  3:46:41 [cover_full] summary: Elapsed clock time [H:MM:SS (secs)]: 0:03:32 (212)
+SBY  3:46:41 [cover_full] summary: Elapsed process time [H:MM:SS (secs)]: 0:08:18 (498)
+SBY  3:46:41 [cover_full] summary: engine_0 (smtbmc yices) returned FAIL
+SBY  3:46:41 [cover_full] summary: cover trace: cover_full/engine_0/trace0.vcd
+SBY  3:46:41 [cover_full] summary:   reached cover statement cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87 step 2
+SBY  3:46:41 [cover_full] summary: cover trace: cover_full/engine_0/trace1.vcd
+SBY  3:46:41 [cover_full] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY  3:46:41 [cover_full] summary: cover trace: cover_full/engine_0/trace10.vcd
+SBY  3:46:41 [cover_full] summary:   reached cover statement cov_top.cpu.L971_lui_reserved_zero at picorv32_fv.v:2160.3-2160.121 step 4
+SBY  3:46:41 [cover_full] summary: cover trace: cover_full/engine_0/trace11.vcd
+SBY  3:46:41 [cover_full] summary:   reached cover statement cov_top.cpu.L984_srli_bit12_set at picorv32_fv.v:2162.3-2162.115 step 4
+SBY  3:46:41 [cover_full] summary: cover trace: cover_full/engine_0/trace12.vcd
+SBY  3:46:41 [cover_full] summary:   reached cover statement cov_top.cpu.L1640_ebreak_irq_masked at picorv32_fv.v:2183.3-2183.98 step 6
+SBY  3:46:41 [cover_full] summary: and 13 further traces
+SBY  3:46:41 [cover_full] summary: unreached cover statements:
+SBY  3:46:41 [cover_full] summary:   cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136
+SBY  3:46:41 [cover_full] summary:   cov_top.cpu.L1578_irqstate0_noq at picorv32_fv.v:2176.3-2176.142
+SBY  3:46:41 [cover_full] summary:   cov_top.cpu.L1578_irqstate1_noq at picorv32_fv.v:2177.3-2177.142
+SBY  3:46:41 [cover_full] summary:   cov_top.cpu.L1584_waitirq_compressed at picorv32_fv.v:2178.3-2178.176
+SBY  3:46:41 [cover_full] summary:   cov_top.cpu.L1637_unsupported_noill at picorv32_fv.v:2187.3-2187.121
+SBY  3:46:41 [cover_full] summary:   and 15 further properties
+SBY  3:46:41 [cover_full] summary: see cover_full/FAIL for a complete summary
+SBY  3:46:41 [cover_full] DONE (FAIL, rc=2)
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1384_dualport_rs1_x0
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1637_unsupported_noill
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_active
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_masked
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_taken
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1640_ebreak_trap_noirq
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_act
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_irq
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1705_retirq_nomisalign
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1970_misal_insn_trap
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1972_misal_insn_active
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1972_misal_insn_irq
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1972_misal_insn_masked
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L1998_nomisalign_rvc
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+SBY  3:46:50 [cover_nodual] engine_0: ##   0:03:40  Status: failed
+SBY  3:46:50 [cover_nodual] engine_0: finished (returncode=1)
+SBY  3:46:50 [cover_nodual] engine_0: Status returned by engine: FAIL
+SBY  3:46:50 [cover_nodual] summary: Elapsed clock time [H:MM:SS (secs)]: 0:03:41 (221)
+SBY  3:46:50 [cover_nodual] summary: Elapsed process time [H:MM:SS (secs)]: 0:11:59 (719)
+SBY  3:46:50 [cover_nodual] summary: engine_0 (smtbmc yices) returned FAIL
+SBY  3:46:50 [cover_nodual] summary: cover trace: cover_nodual/engine_0/trace0.vcd
+SBY  3:46:50 [cover_nodual] summary:   reached cover statement cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136 step 2
+SBY  3:46:50 [cover_nodual] summary: cover trace: cover_nodual/engine_0/trace1.vcd
+SBY  3:46:50 [cover_nodual] summary:   reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+SBY  3:46:50 [cover_nodual] summary: cover trace: cover_nodual/engine_0/trace10.vcd
+SBY  3:46:50 [cover_nodual] summary:   reached cover statement cov_top.cpu.L971_lui_reserved_zero at picorv32_fv.v:2160.3-2160.121 step 4
+SBY  3:46:50 [cover_nodual] summary: cover trace: cover_nodual/engine_0/trace11.vcd
+SBY  3:46:50 [cover_nodual] summary:   reached cover statement cov_top.cpu.L984_srli_bit12_set at picorv32_fv.v:2162.3-2162.115 step 4
+SBY  3:46:50 [cover_nodual] summary: cover trace: cover_nodual/engine_0/trace12.vcd
+SBY  3:46:50 [cover_nodual] summary:   reached cover statement cov_top.cpu.L1827_plain_exec at picorv32_fv.v:2195.3-2195.114 step 7
+SBY  3:46:50 [cover_nodual] summary: and 12 further traces
+SBY  3:46:50 [cover_nodual] summary: unreached cover statements:
+SBY  3:46:50 [cover_nodual] summary:   cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87
+SBY  3:46:50 [cover_nodual] summary:   cov_top.cpu.L1584_waitirq_compressed at picorv32_fv.v:2178.3-2178.176
+SBY  3:46:50 [cover_nodual] summary:   cov_top.cpu.L1637_unsupported_noill at picorv32_fv.v:2187.3-2187.121
+SBY  3:46:50 [cover_nodual] summary:   cov_top.cpu.L1640_ebreak_irq_active at picorv32_fv.v:2182.3-2182.113
+SBY  3:46:50 [cover_nodual] summary:   cov_top.cpu.L1640_ebreak_irq_masked at picorv32_fv.v:2183.3-2183.98
+SBY  3:46:50 [cover_nodual] summary:   and 16 further properties
+SBY  3:46:50 [cover_nodual] summary: see cover_nodual/FAIL for a complete summary
+SBY  3:46:50 [cover_nodual] DONE (FAIL, rc=2)
+SBY  3:46:50 The following tasks failed: ['full', 'nodual', 'norvc', 'nopcpi', 'noirq', 'noillmis', 'twocycle', 'twocmp']

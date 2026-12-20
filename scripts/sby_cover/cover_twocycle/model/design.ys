@@ -1,0 +1,10 @@
+# running in cover_twocycle/src/
+read -formal picorv32_fv.v
+read -formal cov_top.v
+chparam -set RVC 0 -set IRQ 0 -set DUAL 1 -set PCPI 0 -set MUL 0 -set DIV 0 -set TWOCMP 1 -set TWOALU 1 cov_top
+prep -top cov_top -nordff
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

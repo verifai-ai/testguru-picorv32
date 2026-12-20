@@ -1,0 +1,57 @@
+// Test 3: Branch and Jump Instructions
+// Tests: BEQ, BNE, BLT, BGE, BLTU, BGEU, JAL, JALR
+// Target coverage: Branch logic, PC updates, control flow
+
+// Initialize registers
+00500093  // addi x1, x0, 5       # x1 = 5
+00a00113  // addi x2, x0, 10      # x2 = 10
+00500193  // addi x3, x0, 5       # x3 = 5
+
+// BEQ - branch if equal
+00308463  // beq  x1, x3, +8      # taken (5 == 5)
+00000013  // nop (skipped)
+00000013  // nop (skipped)
+
+// BNE - branch if not equal
+00209463  // bne  x1, x2, +8      # taken (5 != 10)
+00000013  // nop (skipped)
+00000013  // nop (skipped)
+
+// BLT - branch if less than (signed)
+0020c463  // blt  x1, x2, +8      # taken (5 < 10)
+00000013  // nop (skipped)
+00000013  // nop (skipped)
+
+// BGE - branch if greater or equal (signed)
+0030d463  // bge  x1, x3, +8      # taken (5 >= 5)
+00000013  // nop (skipped)
+00000013  // nop (skipped)
+
+// BLTU - branch if less than (unsigned)
+0020e463  // bltu x1, x2, +8      # taken (5 < 10)
+00000013  // nop (skipped)
+00000013  // nop (skipped)
+
+// BGEU - branch if greater or equal (unsigned)
+0030f463  // bgeu x1, x3, +8      # taken (5 >= 5)
+00000013  // nop (skipped)
+00000013  // nop (skipped)
+
+// JAL - jump and link
+008002ef  // jal  x5, +8          # x5 = PC+4, jump +8
+00000013  // nop (skipped)
+00000013  // nop (skipped)
+
+// JALR - jump and link register
+00000297  // auipc x5, 0          # x5 = PC
+00828367  // jalr x6, 8(x5)       # x6 = PC+4, jump to x5+8
+00000013  // nop (skipped)
+00000013  // nop (skipped)
+
+// Backward branch test
+00400393  // addi x7, x0, 4       # x7 = 4 (counter)
+fff38393  // addi x7, x7, -1      # x7 = x7 - 1
+fe039ce3  // bne  x7, x0, -8      # loop while x7 != 0
+
+// Success
+00100073  // ebreak

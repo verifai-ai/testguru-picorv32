@@ -1,0 +1,18 @@
+# Reachability of the branch/expr points left uncovered by simulation.
+# usage:  python3 gen.py && sby -f -j 4 cover.sby
+[options]
+mode cover
+depth 40
+
+[engines]
+smtbmc yices
+
+[script]
+read -formal picorv32_fv.v
+read -formal cov_top.v
+chparam -set RVC 0 -set IRQ 1 -set QREGS 1 -set DUAL 1 -set PCPI 1 -set MUL 1 -set DIV 1 cov_top
+prep -top cov_top -nordff
+
+[files]
+build/picorv32_fv.v
+cov_top.v

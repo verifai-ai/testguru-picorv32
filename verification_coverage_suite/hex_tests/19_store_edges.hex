@@ -1,0 +1,46 @@
+// Test 19: Store Operation Edge Cases
+// Tests all store sizes, alignments, and patterns
+
+00000093  // addi x1, x0, 0       # x1 = base address 0
+
+// Store word - various patterns
+12345137  // lui x2, 0x12345
+67820213  // addi x4, x4, 0x678   # x4 = 0x678
+0040a223  // sw x4, 4(x1)         # Store word at offset 4
+
+// Store word with zero
+00000293  // addi x5, x0, 0
+0050a323  // sw x5, 6(x1)         # Store 0 at offset 6
+
+// Store word with -1
+fff00313  // addi x6, x0, -1
+0060a423  // sw x6, 8(x1)         # Store 0xFFFFFFFF at offset 8
+
+// Store halfword patterns
+0aa00393  // addi x7, x0, 0xAA
+00709523  // sh x7, 10(x1)        # Store halfword at offset 10
+
+0bb00413  // addi x8, x0, 0xBB
+00809623  // sh x8, 12(x1)        # Store halfword at offset 12
+
+// Store bytes to build a word
+01200493  // addi x9, x0, 0x12
+00908723  // sb x9, 14(x1)        # Byte 0 of word at 14
+
+03400513  // addi x10, x0, 0x34
+00a087a3  // sb x10, 15(x1)       # Byte 1
+
+05600593  // addi x11, x0, 0x56
+00b08823  // sb x11, 16(x1)       # Byte 2
+
+07800613  // addi x12, x0, 0x78
+00c088a3  // sb x12, 17(x1)       # Byte 3
+
+// Store to same location multiple times
+00100693  // addi x13, x0, 1
+00d0a923  // sw x13, 18(x1)       # Store 1
+00200693  // addi x13, x0, 2
+00d0a923  // sw x13, 18(x1)       # Overwrite with 2
+
+00000000  // nop
+00000013  // nop

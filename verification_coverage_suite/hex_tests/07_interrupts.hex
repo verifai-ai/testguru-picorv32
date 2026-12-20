@@ -1,0 +1,44 @@
+// Test 7: Interrupt and CSR Operations
+// Tests: IRQ handling, timer, masked/unmasked interrupts
+// Target coverage: Interrupt logic, maskirq CSR
+
+// Enable interrupts by clearing mask
+// CSR maskirq = 0x664
+// CSR timer = 0xc01
+
+// Clear interrupt mask (enable all IRQs)
+66401073  // csrw maskirq, x0     # maskirq = 0 (all unmasked)
+
+// Set timer value
+00100093  // addi x1, x0, 1
+c01090f3  // csrw timer, x1       # timer = 1
+
+// Read timer
+c0102173  // csrr x2, timer       # x2 = timer
+
+// Mask some interrupts
+01000113  // addi x2, x0, 16      # mask bit 4
+66411073  // csrw maskirq, x2     # maskirq = 16
+
+// Read mask back
+66402273  // csrr x4, maskirq     # x4 = maskirq
+
+// Clear mask again
+66401073  // csrw maskirq, x0
+
+// Do some work while interrupts can occur
+00a00293  // addi x5, x0, 10      # x5 = 10 (counter)
+fff28293  // addi x5, x5, -1      # x5 = x5 - 1
+00000013  // nop
+00000013  // nop
+fe029ee3  // bne  x5, x0, -4      # loop
+
+// Set all interrupt masks
+fff00313  // addi x6, x0, -1      # x6 = 0xffffffff
+66431073  // csrw maskirq, x6     # mask all
+
+// Verify mask
+66402373  // csrr x6, maskirq
+
+// Success
+00100073  // ebreak

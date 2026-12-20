@@ -1,0 +1,78 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:03:13 (193)
+Elapsed process time [H:MM:SS (secs)]: 0:08:19 (499)
+engine_0 (smtbmc yices) returned FAIL
+cover trace: engine_0/trace0.vcd
+cover trace: engine_0/trace0.yw
+  reached cover statement cov_top.cpu.L1384_dualport_rs1_x0 at picorv32_fv.v:2172.3-2172.87 step 2
+cover trace: engine_0/trace1.vcd
+cover trace: engine_0/trace1.yw
+  reached cover statement cov_top.cpu.L1112_rdtime at picorv32_fv.v:2168.3-2168.126 step 2
+cover trace: engine_0/trace10.vcd
+cover trace: engine_0/trace10.yw
+  reached cover statement cov_top.cpu.L971_lui_reserved_zero at picorv32_fv.v:2160.3-2160.121 step 4
+cover trace: engine_0/trace11.vcd
+cover trace: engine_0/trace11.yw
+  reached cover statement cov_top.cpu.L984_srli_bit12_set at picorv32_fv.v:2162.3-2162.115 step 4
+cover trace: engine_0/trace12.vcd
+cover trace: engine_0/trace12.yw
+  reached cover statement cov_top.cpu.L1640_ebreak_irq_masked at picorv32_fv.v:2183.3-2183.98 step 6
+cover trace: engine_0/trace13.vcd
+cover trace: engine_0/trace13.yw
+  reached cover statement cov_top.cpu.L1827_plain_exec at picorv32_fv.v:2195.3-2195.114 step 7
+cover trace: engine_0/trace14.vcd
+cover trace: engine_0/trace14.yw
+  reached cover statement cov_top.cpu.L1640_ebreak_irq_taken at picorv32_fv.v:2181.3-2181.113 step 10
+cover trace: engine_0/trace15.vcd
+cover trace: engine_0/trace15.yw
+  reached cover statement cov_top.cpu.L1957_misal_data_irq at picorv32_fv.v:2198.3-2198.103 step 12
+cover trace: engine_0/trace16.vcd
+cover trace: engine_0/trace16.yw
+  reached cover statement cov_top.cpu.L1640_ebreak_irq_active at picorv32_fv.v:2182.3-2182.113 step 14
+cover trace: engine_0/trace17.vcd
+cover trace: engine_0/trace17.yw
+  reached cover statement cov_top.cpu.L1957_misal_data_active at picorv32_fv.v:2199.3-2199.75 step 16
+cover trace: engine_0/trace2.vcd
+cover trace: engine_0/trace2.yw
+  reached cover statement cov_top.cpu.L1114_rdtimeh at picorv32_fv.v:2169.3-2169.147 step 2
+cover trace: engine_0/trace3.vcd
+cover trace: engine_0/trace3.yw
+  reached cover statement cov_top.cpu.L1020_slli_bit12_set at picorv32_fv.v:2163.3-2163.102 step 4
+cover trace: engine_0/trace4.vcd
+cover trace: engine_0/trace4.yw
+  reached cover statement cov_top.cpu.L1028_lwsp_rd_b2 at picorv32_fv.v:2164.3-2164.101 step 4
+cover trace: engine_0/trace5.vcd
+cover trace: engine_0/trace5.yw
+  reached cover statement cov_top.cpu.L1028_lwsp_rd_b4 at picorv32_fv.v:2165.3-2165.102 step 4
+cover trace: engine_0/trace6.vcd
+cover trace: engine_0/trace6.yw
+  reached cover statement cov_top.cpu.L938_addi4spn_imm_b3 at picorv32_fv.v:2157.3-2157.101 step 4
+cover trace: engine_0/trace7.vcd
+cover trace: engine_0/trace7.yw
+  reached cover statement cov_top.cpu.L938_addi4spn_imm_b4 at picorv32_fv.v:2158.3-2158.101 step 4
+cover trace: engine_0/trace8.vcd
+cover trace: engine_0/trace8.yw
+  reached cover statement cov_top.cpu.L938_addi4spn_imm_b5 at picorv32_fv.v:2159.3-2159.102 step 4
+cover trace: engine_0/trace9.vcd
+cover trace: engine_0/trace9.yw
+  reached cover statement cov_top.cpu.L971_lui_imm_b4 at picorv32_fv.v:2161.3-2161.101 step 4
+unreached cover statements:
+  cov_top.cpu.L1393_singleport_rs_x0 at picorv32_fv.v:2173.3-2173.136
+  cov_top.cpu.L1578_irqstate0_noq at picorv32_fv.v:2176.3-2176.142
+  cov_top.cpu.L1578_irqstate1_noq at picorv32_fv.v:2177.3-2177.142
+  cov_top.cpu.L1584_waitirq_compressed at picorv32_fv.v:2178.3-2178.176
+  cov_top.cpu.L1637_unsupported_noill at picorv32_fv.v:2187.3-2187.121
+  cov_top.cpu.L1640_ebreak_trap_noirq at picorv32_fv.v:2184.3-2184.74
+  cov_top.cpu.L1651_ebreak_nopcpi_act at picorv32_fv.v:2186.3-2186.132
+  cov_top.cpu.L1651_ebreak_nopcpi_irq at picorv32_fv.v:2185.3-2185.158
+  cov_top.cpu.L1705_retirq_nomisalign at picorv32_fv.v:2190.3-2190.125
+  cov_top.cpu.L1778_alu_wait_2 at picorv32_fv.v:2193.3-2193.57
+  cov_top.cpu.L1778_cmp_only_wait at picorv32_fv.v:2194.3-2194.109
+  cov_top.cpu.L1970_misal_insn_trap at picorv32_fv.v:2203.3-2203.106
+  cov_top.cpu.L1972_misal_insn_active at picorv32_fv.v:2201.3-2201.75
+  cov_top.cpu.L1972_misal_insn_irq at picorv32_fv.v:2200.3-2200.103
+  cov_top.cpu.L1972_misal_insn_masked at picorv32_fv.v:2202.3-2202.87
+  cov_top.cpu.L1998_nomisalign_rvc at picorv32_fv.v:2206.3-2206.112
+  cov_top.cpu.L412_prefetched_and_2nd at picorv32_fv.v:2152.3-2152.99
+  cov_top.cpu.L412_prefetched_no_rvc at picorv32_fv.v:2154.3-2154.97
+  cov_top.cpu.L412_secondword_no_req at picorv32_fv.v:2151.3-2151.136
+  cov_top.cpu.L412_state1_and_2nd at picorv32_fv.v:2153.3-2153.80

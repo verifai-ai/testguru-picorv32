@@ -1,0 +1,24 @@
+// Exception and trap handling test
+// Tests: illegal instructions, misaligned access, ecall, ebreak
+
+@00000000 13 00 00 00  // addi x0, x0, 0   (NOP)
+@00000004 93 00 10 00  // addi x1, x0, 1   (x1 = 1)
+
+// Valid instruction before trap
+@00000008 13 01 20 00  // addi x2, x0, 2   (x2 = 2)
+
+// ECALL - environment call
+@0000000C 73 00 00 00  // ecall
+
+// If trap handler returns here
+@00000010 93 01 30 00  // addi x3, x0, 3   (x3 = 3)
+
+// EBREAK - breakpoint
+@00000014 73 00 10 00  // ebreak
+
+// Continue after break
+@00000018 13 02 40 00  // addi x4, x0, 4   (x4 = 4)
+
+// Success marker
+@0000001C 13 0E 10 00  // addi x28, x0, 1  (success)
+@00000020 6F 00 00 00  // jal  x0, 0       (halt)

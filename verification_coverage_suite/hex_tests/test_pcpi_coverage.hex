@@ -1,0 +1,22 @@
+// Simple program to trigger PCPI interface
+// Uses custom instruction that will invoke PCPI
+0200006f  // j start
+00000013  // nop
+00000013  // nop
+00000013  // nop
+// start:
+0000100b  // custom0 x1, x0, x0  (PCPI instruction)
+00000013  // nop
+0001100b  // custom0 x1, x2, x0
+00000013  // nop
+0002100b  // custom0 x1, x4, x0
+00000013  // nop
+// More custom instructions to exercise PCPI
+0003100b  // custom0 x1, x6, x0
+00000013  // nop
+0004100b  // custom0 x1, x8, x0
+00000013  // nop
+0005100b  // custom0 x1, x10, x0
+00000013  // nop
+// Success path
+00100073  // ebreak (trap to signal completion)

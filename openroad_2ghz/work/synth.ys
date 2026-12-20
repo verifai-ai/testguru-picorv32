@@ -1,0 +1,32 @@
+read_verilog -defer rtl/picorv32.v
+hierarchy -check -top picorv32
+synth -top picorv32 -flatten -extra-map /home/sandeep/src/oss-cad-suite/share/yosys/choices/kogge-stone.v
+dfflibmap \
+  -liberty work/lib/asap7sc7p5t_AO_SLVT_FF_nldm_211120.lib \
+  -liberty work/lib/asap7sc7p5t_INVBUF_SLVT_FF_nldm_220122.lib \
+  -liberty work/lib/asap7sc7p5t_OA_SLVT_FF_nldm_211120.lib \
+  -liberty work/lib/asap7sc7p5t_SEQ_SLVT_FF_nldm_220123.lib \
+  -liberty work/lib/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib \
+  -dont_use *x1p*_ASAP7* -dont_use *xp*_ASAP7* -dont_use SDF* -dont_use ICG*
+opt
+abc \
+  -liberty work/lib/asap7sc7p5t_AO_SLVT_FF_nldm_211120.lib \
+  -liberty work/lib/asap7sc7p5t_INVBUF_SLVT_FF_nldm_220122.lib \
+  -liberty work/lib/asap7sc7p5t_OA_SLVT_FF_nldm_211120.lib \
+  -liberty work/lib/asap7sc7p5t_SEQ_SLVT_FF_nldm_220123.lib \
+  -liberty work/lib/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib \
+  -dont_use *x1p*_ASAP7* -dont_use *xp*_ASAP7* -dont_use SDF* -dont_use ICG* \
+  -D 250 -script +strash;ifraig;scorr;dc2;dretime;strash;&get,-n;&dch,-f;&nf,{D};&put;buffer,-c;upsize,{D};dnsize,{D};stime,-p
+splitnets
+opt_clean -purge
+setundef -zero
+hilomap -hicell TIEHIx1_ASAP7_75t_SL H -locell TIELOx1_ASAP7_75t_SL L
+insbuf -buf BUFx2_ASAP7_75t_SL A Y
+opt_clean -purge
+write_verilog -noattr -noexpr -nohex -nodec work/picorv32_netlist.v
+stat \
+  -liberty work/lib/asap7sc7p5t_AO_SLVT_FF_nldm_211120.lib \
+  -liberty work/lib/asap7sc7p5t_INVBUF_SLVT_FF_nldm_220122.lib \
+  -liberty work/lib/asap7sc7p5t_OA_SLVT_FF_nldm_211120.lib \
+  -liberty work/lib/asap7sc7p5t_SEQ_SLVT_FF_nldm_220123.lib \
+  -liberty work/lib/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib

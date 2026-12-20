@@ -1,0 +1,32 @@
+// Memory operations test - loads and stores
+// Tests: LW, SW, LH, LHU, LB, LBU, SH, SB
+
+// Initialize test data
+@00000000 13 00 00 00  // addi x0, x0, 0   (NOP)
+@00000004 93 00 00 10  // addi x1, x0, 256 (base address)
+@00000008 13 01 40 12  // addi x2, x0, 0x124 (test value)
+
+// Word operations
+@0000000C 23 20 20 00  // sw   x2, 0(x1)   (store word)
+@00000010 83 21 00 00  // lw   x3, 0(x1)   (load word)
+
+// Halfword operations
+@00000014 93 01 D0 00  // addi x3, x0, 13  (test byte value)
+@00000018 23 10 30 00  // sh   x3, 0(x1)   (store halfword)
+@0000001C 03 12 00 00  // lh   x4, 0(x1)   (load halfword signed)
+@00000020 83 52 00 00  // lhu  x5, 0(x1)   (load halfword unsigned)
+
+// Byte operations
+@00000024 13 03 50 00  // addi x6, x0, 5   (test byte)
+@00000028 23 00 60 00  // sb   x6, 0(x1)   (store byte)
+@0000002C 83 03 00 00  // lb   x7, 0(x1)   (load byte signed)
+@00000030 03 44 00 00  // lbu  x8, 0(x1)   (load byte unsigned)
+
+// Offset addressing
+@00000034 93 04 80 00  // addi x9, x0, 8   (offset value)
+@00000038 23 24 90 00  // sw   x9, 8(x1)   (store with offset)
+@0000003C 03 25 80 00  // lw   x10, 8(x1)  (load with offset)
+
+// Success
+@00000040 13 0B 10 00  // addi x22, x0, 1  (success)
+@00000044 6F 00 00 00  // jal  x0, 0       (halt)

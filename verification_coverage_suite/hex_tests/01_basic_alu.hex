@@ -1,0 +1,45 @@
+// Test 1: Basic ALU Operations
+// Tests: ADD, SUB, AND, OR, XOR, SLT, SLTU
+// Target coverage: ALU ops, cpu_state_exec, register file
+
+// Start at address 0x00000000
+
+// ADD operations
+00500093  // addi x1, x0, 5      # x1 = 5
+00a00113  // addi x2, x0, 10     # x2 = 10
+002081b3  // add  x3, x1, x2     # x3 = 5 + 10 = 15
+
+// SUB operations
+40208233  // sub  x4, x1, x2     # x4 = 5 - 10 = -5
+
+// AND operations
+002092b3  // and  x5, x1, x2     # x5 = 5 & 10 = 0
+
+// OR operations
+0020e333  // or   x6, x1, x2     # x6 = 5 | 10 = 15
+
+// XOR operations
+0020c3b3  // xor  x7, x1, x2     # x7 = 5 ^ 10 = 15
+
+// SLT (set less than signed)
+00212433  // slt  x8, x2, x2     # x8 = (10 < 10) = 0
+0010a4b3  // slt  x9, x1, x1     # x9 = (5 < 5) = 0
+
+// SLTU (set less than unsigned)
+00213533  // sltu x10, x2, x2    # x10 = 0
+
+// Immediate ALU ops
+01e00593  // addi x11, x0, 30    # x11 = 30
+fff58593  // addi x11, x11, -1   # x11 = 29
+00f5e613  // ori  x12, x11, 15   # x12 = 29 | 15 = 31
+01067693  // andi x13, x12, 16   # x13 = 31 & 16 = 16
+00c6c713  // xori x14, x13, 12   # x14 = 16 ^ 12 = 28
+
+// Shift operations
+00209793  // slli x15, x1, 2     # x15 = 5 << 2 = 20
+00a0d813  // srli x16, x1, 10    # x16 = 5 >> 10 = 0
+fff00893  // addi x17, x0, -1    # x17 = -1
+40a8d893  // srai x17, x17, 10   # x17 = -1 >> 10 (arith) = -1
+
+// Success - infinite loop
+0000006f  // jal x0, 0           # jump to self (trap)

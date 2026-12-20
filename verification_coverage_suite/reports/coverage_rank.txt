@@ -1,0 +1,3 @@
+Tests:
+  Covered,     Rank,  RankPts,  Filename
+     6493,        1,     6493,  "/home/ubuntu/src/tmp/verification_coverage_suite/reports/merged_coverage.dat"

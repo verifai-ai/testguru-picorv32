@@ -1,0 +1,47 @@
+// Test 20: Load Operation Edge Cases
+// Tests all load variants, sign extension, zero extension
+
+00000093  // addi x1, x0, 0       # Base address
+
+// Setup test data in memory
+12345137  // lui x2, 0x12345
+67820213  // addi x4, x4, 0x678
+0040a223  // sw x4, 4(x1)         # Store test word
+
+fff00293  // addi x5, x0, -1      # 0xFFFFFFFF
+0050a323  // sw x5, 6(x1)         # Store -1
+
+// Load word
+0040a303  // lw x6, 4(x1)         # Load word
+0060a383  // lw x7, 6(x1)         # Load -1
+
+// Load halfword signed (LH)
+00409403  // lh x8, 4(x1)         # Load low halfword signed
+00609483  // lh x9, 6(x1)         # Load -1 halfword (0xFFFFFFFF)
+
+// Load halfword unsigned (LHU)
+0040d503  // lhu x10, 4(x1)       # Load low halfword unsigned
+0060d583  // lhu x11, 6(x1)       # Load -1 as unsigned (0x0000FFFF)
+
+// Load byte signed (LB)
+00408603  // lb x12, 4(x1)        # Load byte signed
+00608683  // lb x13, 6(x1)        # Load 0xFF byte signed (0xFFFFFFFF)
+
+// Load byte unsigned (LBU)
+0040c703  // lbu x14, 4(x1)       # Load byte unsigned
+0060c783  // lbu x15, 6(x1)       # Load 0xFF byte unsigned (0x000000FF)
+
+// Load from different byte positions
+00508803  // lb x16, 5(x1)        # Byte at offset 5
+0050c883  // lbu x17, 5(x1)       # Unsigned byte at offset 5
+
+// Load halfword from different alignments
+00609903  // lh x18, 6(x1)        # Halfword at offset 6
+0060d983  // lhu x19, 6(x1)       # Unsigned halfword at offset 6
+
+// Load to x0 (discard)
+0040a003  // lw x0, 4(x1)         # Load but discard
+00408003  // lb x0, 4(x1)         # Load byte but discard
+
+00000000  // nop
+00000013  // nop

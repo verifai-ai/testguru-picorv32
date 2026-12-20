@@ -1,0 +1,155 @@
+##   0:00:00  Solver: yices
+##   0:00:00  Checking cover reachability in step 0..
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1384_dualport_rs1_x0
+##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1998_nomisalign_rvc
+##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1112_rdtime
+##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at cov_top.cpu: L1114_rdtimeh
+##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Checking cover reachability in step 3..
+##   0:00:00  Checking cover reachability in step 4..
+##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1020_slli_bit12_set
+##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+##   0:00:00  Checking cover reachability in step 4..
+##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b2
+##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+##   0:00:00  Checking cover reachability in step 4..
+##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L1028_lwsp_rd_b4
+##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+##   0:00:00  Checking cover reachability in step 4..
+##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b3
+##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+##   0:00:00  Checking cover reachability in step 4..
+##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b4
+##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+##   0:00:00  Checking cover reachability in step 4..
+##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L938_addi4spn_imm_b5
+##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+##   0:00:00  Checking cover reachability in step 4..
+##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_imm_b4
+##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+##   0:00:00  Checking cover reachability in step 4..
+##   0:00:00  Reached cover statement in step 4 at cov_top.cpu: L971_lui_reserved_zero
+##   0:00:00  Writing trace to VCD file: engine_0/trace10.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+##   0:00:01  Checking cover reachability in step 4..
+##   0:00:01  Reached cover statement in step 4 at cov_top.cpu: L984_srli_bit12_set
+##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+##   0:00:01  Checking cover reachability in step 4..
+##   0:00:01  Checking cover reachability in step 5..
+##   0:00:01  Checking cover reachability in step 6..
+##   0:00:01  Reached cover statement in step 6 at cov_top.cpu: L1637_unsupported_noill
+##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace12.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace12.yw
+##   0:00:01  Checking cover reachability in step 6..
+##   0:00:01  Reached cover statement in step 6 at cov_top.cpu: L1705_retirq_nomisalign
+##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+##   0:00:01  Checking cover reachability in step 6..
+##   0:00:01  Checking cover reachability in step 7..
+##   0:00:01  Reached cover statement in step 7 at cov_top.cpu: L1827_plain_exec
+##   0:00:01  Writing trace to VCD file: engine_0/trace14.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace14.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace14.yw
+##   0:00:01  Checking cover reachability in step 7..
+##   0:00:01  Checking cover reachability in step 8..
+##   0:00:01  Checking cover reachability in step 9..
+##   0:00:01  Checking cover reachability in step 10..
+##   0:00:01  Checking cover reachability in step 11..
+##   0:00:01  Checking cover reachability in step 12..
+##   0:00:02  Checking cover reachability in step 13..
+##   0:00:02  Checking cover reachability in step 14..
+##   0:00:02  Checking cover reachability in step 15..
+##   0:00:03  Checking cover reachability in step 16..
+##   0:00:05  Checking cover reachability in step 17..
+##   0:00:06  Checking cover reachability in step 18..
+##   0:00:09  Checking cover reachability in step 19..
+##   0:00:11  Checking cover reachability in step 20..
+##   0:00:14  Checking cover reachability in step 21..
+##   0:00:19  Checking cover reachability in step 22..
+##   0:00:24  Checking cover reachability in step 23..
+##   0:00:29  Checking cover reachability in step 24..
+##   0:00:35  Checking cover reachability in step 25..
+##   0:00:41  Checking cover reachability in step 26..
+##   0:00:47  Checking cover reachability in step 27..
+##   0:00:53  Checking cover reachability in step 28..
+##   0:01:00  Checking cover reachability in step 29..
+##   0:01:09  Checking cover reachability in step 30..
+##   0:01:19  Checking cover reachability in step 31..
+##   0:01:27  Checking cover reachability in step 32..
+##   0:01:39  Checking cover reachability in step 33..
+##   0:01:52  Checking cover reachability in step 34..
+##   0:02:02  Checking cover reachability in step 35..
+##   0:02:12  Checking cover reachability in step 36..
+##   0:02:21  Checking cover reachability in step 37..
+##   0:02:34  Checking cover reachability in step 38..
+##   0:02:45  Checking cover reachability in step 39..
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1393_singleport_rs_x0
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1578_irqstate0_noq
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1578_irqstate1_noq
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1584_waitirq_compressed
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_active
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_masked
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1640_ebreak_irq_taken
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1640_ebreak_trap_noirq
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_act
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1651_ebreak_nopcpi_irq
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1778_alu_wait_2
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1778_cmp_only_wait
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1957_misal_data_active
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1957_misal_data_irq
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1970_misal_insn_trap
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1972_misal_insn_active
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1972_misal_insn_irq
+##   0:02:59  Unreached cover statement at cov_top.cpu: L1972_misal_insn_masked
+##   0:02:59  Unreached cover statement at cov_top.cpu: L412_prefetched_and_2nd
+##   0:02:59  Unreached cover statement at cov_top.cpu: L412_prefetched_no_rvc
+##   0:02:59  Unreached cover statement at cov_top.cpu: L412_secondword_no_req
+##   0:02:59  Unreached cover statement at cov_top.cpu: L412_state1_and_2nd
+##   0:02:59  Status: failed

@@ -1,0 +1,51 @@
+// Test 8: Mixed Operations - Complex Program
+// Tests: Multiple instruction types in realistic sequence
+// Target coverage: State transitions, register dependencies, memory + ALU
+
+// Initialize data pointer
+10000093  // addi x1, x0, 256     # x1 = 256 (data base)
+
+// Create test pattern
+deadc137  // lui  x2, 0xdeadc     # x2 = 0xdeadc000
+eef10113  // addi x2, x2, -273    # x2 = 0xdeadbeef
+
+// Store pattern
+0020a023  // sw   x2, 0(x1)       # mem[256] = 0xdeadbeef
+
+// Read it back
+0000a183  // lw   x3, 0(x1)       # x3 = 0xdeadbeef
+
+// Extract and manipulate bytes
+0ff1f213  // andi x4, x3, 0xff    # x4 = 0xef
+00c1d293  // srli x5, x3, 12      # x5 = 0xdeadb
+0ff2f293  // andi x5, x5, 0xff    # x5 = 0xdb
+
+// Perform calculations
+00420333  // add  x6, x4, x4      # x6 = 0xef + 0xef
+006283b3  // add  x7, x5, x6      # x7 = result
+
+// Store results
+00709223  // sh   x7, 4(x1)       # mem[260] = x7[15:0]
+
+// Loop counter
+00a00413  // addi x8, x0, 10      # x8 = 10
+00140413  // addi x8, x8, 1       # x8 = 11
+00041463  // bne  x8, x0, +8      # skip if x8 != 0
+00000013  // nop
+00000013  // nop
+
+// Nested arithmetic
+00500493  // addi x9, x0, 5       # x9 = 5
+00300513  // addi x10, x0, 3      # x10 = 3
+00a485b3  // add  x11, x9, x10    # x11 = 8
+40a48633  // sub  x12, x9, x10    # x12 = 2
+00b60733  // add  x14, x12, x11   # x14 = 10
+
+// Store final result
+00e0a423  // sw   x14, 8(x1)      # mem[264] = 10
+
+// Load and verify
+0080a783  // lw   x15, 8(x1)      # x15 = mem[264]
+
+// Success
+00100073  // ebreak

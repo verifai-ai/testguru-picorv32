@@ -1,0 +1,46 @@
+# Formal equivalence between pre-PnR synthesized netlist and post-route 2.0 GHz netlist (including useful skew & hold buffers)
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_AO_LVT_FF_nldm_211120.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_AO_SLVT_FF_nldm_211120.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_INVBUF_LVT_FF_nldm_220122.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_INVBUF_SLVT_FF_nldm_220122.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_OA_LVT_FF_nldm_211120.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_OA_SLVT_FF_nldm_211120.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib
+read_liberty -ignore_miss_func work/lib/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib
+read_verilog scripts/dff_behav.v
+design -save libs
+
+# 1. Pre-PnR synthesized netlist (gold)
+design -load libs
+read_verilog work/picorv32_netlist.v
+prep -top picorv32 -flatten
+opt_expr -full
+opt -full
+rename -hide w:*.* w:*.Q %d
+design -stash gold
+
+# 2. Post-route 2.0 GHz netlist (gate)
+design -load libs
+read_verilog work/picorv32_routed.v
+hierarchy -top picorv32
+delete -port picorv32/VDD picorv32/VSS
+prep -top picorv32 -flatten
+opt_expr -full
+opt -full
+rename -hide w:*.* w:*.Q %d
+design -stash gate
+
+# 3. Prove formal equivalence across all 1555 FFs and all outputs
+design -reset
+design -copy-from gold -as gold picorv32
+design -copy-from gate -as gate picorv32
+equiv_make gold gate equiv
+prep -top equiv -flatten
+opt -full
+equiv_simple
+equiv_induct
+equiv_status -assert
