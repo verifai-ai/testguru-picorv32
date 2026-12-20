@@ -230,7 +230,7 @@ Achieving a 500 ps target cycle in a multicycle RISC-V CPU requires tackling the
 
 ---
 
-### 5. Timing Progression Across the Implementation Flow
+## Timing Progression Across the Implementation Flow
 
 | Flow Stage | Setup WNS | Hold WNS | Setup TNS | Hold TNS | Notes |
 |---|---|---|---|---|---|
@@ -244,7 +244,7 @@ Achieving a 500 ps target cycle in a multicycle RISC-V CPU requires tackling the
 
 ---
 
-### 6. Physical, Power, and Electrical Summary
+## Physical, Power, and Electrical Summary
 
 * **Core Dimensions:** 55.67 µm × 55.35 µm (**3,081.56 µm²** core area, 205 cell rows)
 * **Standard Cell Area:** **1,440 µm²** (**46.7%** core utilization)
