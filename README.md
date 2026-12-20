@@ -16,7 +16,7 @@ Connect with us: https://www.verifai.ai email: hello@verifai.ai
 
 # 
 <p align="center">
-    <img src="PicoRV32-Testguru.png" alt="VerifAI" width="300"> 
+    <img src="PicoRV32-Testguru.png" alt="VerifAI" width="400"> 
   </p>
 
 
