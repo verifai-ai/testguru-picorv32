@@ -1,4 +1,6 @@
 # <img src="VerifAI-Logo-128.png" alt="VerifAI]" width="90">  ⚡ testguru-picorv32 (2.0+ GHz)
+# <img src="PicoRV32-Testguru.png" alt="VerifAI]"> 
+
 
 #### A heavily optimized, high-frequency fork of Claire Wolf's famous [picorv32](https://github.com/YosysHQ/picorv32) RISC-V core, achieving **2.0+ GHz $F_{max}$**.
 
@@ -189,13 +191,11 @@ export KOGGE_STONE=<path>oss-cad-suite/share/yosys/choices/kogge-stone.v
 
 ---
 
----
 
 # How TestGuru achieved 2.0+Ghz on PicoRV32
 
 Achieving a 500 ps target cycle in a multicycle RISC-V CPU requires tackling the long arithmetic/branch evaluate paths (ALU carry chains, register operand forwarding, and comparator trees) while maintaining strict hold integrity and low clock skew. TestGuru achieved this through four coupled physical and synthesis techniques:
 
-# <img src="VerifAI-Logo-128.png" alt="VerifAI]"> 
 
 ### A. Arithmetic Path Optimization via Kogge-Stone Fast Adders
 * Standard logic synthesis infers ripple-carry or carry-lookahead adders with depth $O(N)$ or high fanout gates, causing the 32-bit ALU addition and comparison paths to exceed 600 ps.
