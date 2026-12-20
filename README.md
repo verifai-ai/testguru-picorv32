@@ -1,5 +1,5 @@
 # <img src="VerifAI-Logo-128.png" alt="VerifAI]" width="90">  ⚡ testguru-picorv32 (2.0+ GHz)
-# <img src="PicoRV32-Testguru.png" alt="VerifAI] width=300"> 
+# <img src="PicoRV32-Testguru.png" alt="VerifAI] width=200"> 
 
 
 #### A heavily optimized, high-frequency fork of Claire Wolf's famous [picorv32](https://github.com/YosysHQ/picorv32) RISC-V core, achieving **2.0+ GHz $F_{max}$**.
