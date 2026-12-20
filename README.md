@@ -95,7 +95,7 @@ Modular scripts for each stage of the 2 GHz flow:
 
 ---
 
-## 5. Formal Reachability & Coverage (`scripts/sby_cover/`)
+## 5. `scripts/sby_cover/` (Formal Reachability & Coverage)
 
 The `scripts/sby_cover/` directory contains a formal verification suite built on **SymbiYosys (Sby)** and SMT solving (Yices / smtbmc). It targets reachability and corner-case coverage closure for internal branches, multiplexer expressions, and state-machine transitions in `picorv32.v` that are difficult or impractical to trigger via dynamic Verilator/Icarus simulation alone.
 
