@@ -201,25 +201,25 @@ export KOGGE_STONE=<path>oss-cad-suite/share/yosys/choices/kogge-stone.v
 Achieving a 500 ps target cycle in a multicycle RISC-V CPU requires tackling the long arithmetic/branch evaluate paths (ALU carry chains, register operand forwarding, and comparator trees) while maintaining strict hold integrity and low clock skew. TestGuru achieved this through four coupled physical and synthesis techniques:
 
 
-### A. Arithmetic Path Optimization via Kogge-Stone Fast Adders
+### 1. Arithmetic Path Optimization via Kogge-Stone Fast Adders
 * Standard logic synthesis infers ripple-carry or carry-lookahead adders with depth $O(N)$ or high fanout gates, causing the 32-bit ALU addition and comparison paths to exceed 600 ps.
 * **Technique:** TestGuru mapped arithmetic add/subtract operations directly to a logarithmic **Kogge-Stone tree adder** (`kogge-stone.v` mapping via Yosys `-extra-map`).
 * **Effect:** Reduced critical-path logic depth down to $\log_2(32) = 5$ prefix carry levels, realized predominantly in high-speed `MAJx2_ASAP7_75t_SL` (majority-gate carry generation) and complex AOI/OAI cells.
 
-### B. Library Cell Selection & Threshold-Voltage Tuning
+### 2. Library Cell Selection & Threshold-Voltage Tuning
 * **Flavor Allocation:** Leveraged ASAP7 Super-Low-Threshold Voltage (**SLVT**) standard cells for performance-critical logic:
   * **SLVT (`_SL`):** **96.30%** (10,164 instances) to maximize drive current $I_{\text{on}}$ and gate switching speed at low nominal supply voltage.
   * **LVT (`_L`):** **3.26%** (344 instances) for non-critical paths.
   * **RVT (`_R`):** **0.44%** (46 instances) for high-slack tie and control nets.
 * **Cell Filtering:** Excluded high-resistance, weak drive fractional cells (`*x1p*`, `*xp*`), complex scan flops, and clock gates (`dont_use`) to force the mapper into low-delay, robust-slew drive cells (`BUFx4`, `BUFx8`, `DFFHQx4`).
 
-### C. Synthesis Restructuring & Logic Retiming
+### 3. Synthesis Restructuring & Logic Retiming
 * Yosys + ABC synthesis executed aggressive logic restructuring and delay-oriented mapping (`-D 250` target delay in ABC):
   ```tcl
   abc -liberty ... -D 250 -script +strash;ifraig;scorr;dc2;dretime;strash;&get,-n;&dch,-f;&nf,{D};&put;buffer,-c;upsize,{D};dnsize,{D};stime,-p
   ```
 * Integrated `dretime` (delay-driven sequential retiming) and fractional delay-budgeted buffering/resizing (`&nf`, `upsize`, `dnsize`) to rebalance path delays between pipeline stages prior to physical design.
-### D. Placement-Guided Useful Clock Skew Optimization
+### 4. Placement-Guided Useful Clock Skew Optimization
 * In 500 ps signoff, traditional zero-skew CTS leads to negative setup slack on the critical ALU/comparator endpoints due to finite clock tree insertion delay.
 * **TritonCTS Baseline:** Built a 4-level balanced H-tree using 189 SLVT clock buffers (`BUFx8`/`BUFx4`) driving 1,555 sequential sinks and 145 capacitance-balancing dummy loads (`clkload*`).
 * **Algorithmic Useful Skew:** TestGuru developed an automated post-CTS useful skew insertion algorithm in OpenROAD:
@@ -230,7 +230,7 @@ Achieving a 500 ps target cycle in a multicycle RISC-V CPU requires tackling the
 
 ---
 
-## 3. Timing Progression Across the Implementation Flow
+### 5. Timing Progression Across the Implementation Flow
 
 | Flow Stage | Setup WNS | Hold WNS | Setup TNS | Hold TNS | Notes |
 |---|---|---|---|---|---|
@@ -244,7 +244,7 @@ Achieving a 500 ps target cycle in a multicycle RISC-V CPU requires tackling the
 
 ---
 
-## 4. Physical, Power, and Electrical Summary
+### 6. Physical, Power, and Electrical Summary
 
 * **Core Dimensions:** 55.67 µm × 55.35 µm (**3,081.56 µm²** core area, 205 cell rows)
 * **Standard Cell Area:** **1,440 µm²** (**46.7%** core utilization)
