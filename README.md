@@ -14,7 +14,7 @@ Go from Spec to RTL, Spec-to-UVM test plans, testbench generation, run simulatio
 
 Connect with us: https://www.verifai.ai email: hello@verifai.ai
 
-# <img src="PicoRV32-Testguru.png" alt="VerifAI" width="400"> 
+# <img src="PicoRV32-Testguru.png" alt="VerifAI" width="300"> 
 
 
 # TestGuru Achieved 2.0 GHz (500 ps Clock Period) on picorv32:
